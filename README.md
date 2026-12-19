@@ -1,2 +1,92 @@
-# donnees-assurance-tunisie
-Données ouvertes sur l'assurance en Tunisie : marché (FTUSA), branches hors santé, appels d'offres publics. Miroir de tunirisque.com, CC BY-NC 4.0.
+# Données ouvertes sur l'assurance en Tunisie (TuniRisque)
+
+Ce dépôt est le miroir des jeux de données ouverts publiés par [TuniRisque](https://tunirisque.com/), un média indépendant consacré à l'assurance des entreprises en Tunisie. Chaque valeur provient d'une source primaire officielle : FTUSA, CGA ou portail des marchés publics. Elle est datée et renvoie à la page ou à la fiche d'origine.
+
+> TuniRisque est un média indépendant d'information et d'outils métier. Ce n'est pas un intermédiaire d'assurance : il ne présente, ne tarifie ni ne conclut aucun contrat.
+
+**La version de référence est celle du site.** Ce dépôt la recopie chaque semaine, sans la modifier (voir [Mise à jour](#mise-à-jour)). La méthode, les contrôles et les limites de chaque jeu sont détaillés sur la page [Méthodologie & sources](https://tunirisque.com/methodologie-sources/).
+
+## Contenu
+
+| Fichier | Contenu | Source primaire | Page du site |
+|---|---|---|---|
+| [`donnees/marche_tunisie.csv`](donnees/marche_tunisie.csv) | Primes émises, parts de marché, sinistres, ratios, frais et résultats : marché, branches et sociétés, sur les trois derniers exercices | Rapport annuel de la FTUSA | [L'assurance tunisienne en chiffres](https://tunirisque.com/assurance-tunisienne-en-chiffres/) |
+| [`donnees/branches_hors_sante.csv`](donnees/branches_hors_sante.csv) | Incendie, risques techniques et divers, transport : totaux du marché depuis 2018 | Rapports annuels de la FTUSA, contrôlés par le rapport du CGA | [Branches hors santé](https://tunirisque.com/assurance-tunisienne-en-chiffres/#branches-hors-sante) |
+| [`donnees/marches_publics_assurance.csv`](donnees/marches_publics_assurance.csv) | Avis et résultats des appels d'offres publics dont l'objet porte sur l'assurance | Portail national des marchés publics (HAICOP) | [Marchés publics d'assurance](https://tunirisque.com/marches-publics-assurance/) |
+| [`graphiques/`](graphiques/) | Primes émises et sinistres payés depuis 2018, par branche hors santé (SVG, données lisibles dans la balise `<desc>`) | Rapports annuels de la FTUSA | [Branches hors santé](https://tunirisque.com/assurance-tunisienne-en-chiffres/#branches-hors-sante) |
+
+Tous les fichiers CSV sont encodés en UTF-8 avec BOM. Le séparateur est la virgule. Une valeur qui contient une virgule ou un guillemet est placée entre guillemets.
+
+## Que contiennent les colonnes ?
+
+### `marche_tunisie.csv`
+
+Une ligne par observation : une série, pour une branche, une entité et un exercice.
+
+| Colonne | Description |
+|---|---|
+| `serie` | Indicateur : `primes_emises`, `part_de_marche`, `sinistres_regles`, `part_sinistres`, `charge_sinistres`, `primes_acquises`, `ratio_sp_hors_frais`, `ratio_sp_avec_frais`, `frais_gestion`, `resultat_technique`, etc. |
+| `branche` | Branche d'assurance (`automobile`, `groupe_maladie`, `incendie`, `transport`, `vie`, `risques_divers`, `risques_agricoles`, `credit`…). `toutes` désigne l'ensemble des branches. |
+| `entite_slug` | Identifiant de l'entité. `marche` désigne le total du marché ; les autres valeurs désignent une société d'assurance. |
+| `entite_libelle` | Nom de l'entité, normalisé. |
+| `annee` | Exercice comptable. |
+| `valeur` | Valeur numérique, dans l'unité d'origine du rapport. |
+| `unite` | `DT`, `MD` (millions de dinars), `dinars` ou `%`. Les unités d'origine sont conservées : vérifiez-les avant toute somme. |
+| `page` | Page imprimée du rapport de la FTUSA où figure la valeur. |
+| `texte_source` | Nombre tel qu'il est imprimé dans le rapport. |
+
+L'ordre des lignes n'exprime aucun classement. Une part de marché est une donnée publiée par la FTUSA, pas une appréciation de la société.
+
+### `branches_hors_sante.csv`
+
+Une ligne par branche, série et exercice, pour le total du marché uniquement.
+
+| Colonne | Description |
+|---|---|
+| `branche`, `branche_libelle` | Branche (`incendie`, `risques_divers`, `transport`) et son libellé. |
+| `serie` | Indicateur (primes émises, part de la branche, sinistres réglés, charge de sinistres, primes acquises, rapports sinistres/primes, frais de gestion, résultat technique). |
+| `annee` | Exercice comptable. |
+| `valeur`, `unite` | Valeur et unité d'origine. |
+| `rapport_exercice` | Édition du rapport de la FTUSA d'où provient la valeur : la plus récente qui couvre l'exercice. |
+| `page`, `texte_source` | Page imprimée et nombre tel qu'il est imprimé. |
+| `source_url` | Adresse du rapport de la FTUSA (PDF). |
+| `nb_editions` | Nombre d'éditions du rapport qui publient cette valeur. |
+| `revision` | `true` si la valeur a été révisée d'une édition à l'autre. |
+
+Les montants sont en dinars courants, sans correction de l'inflation. La responsabilité civile n'est pas isolée par la FTUSA : elle est incluse dans « risques techniques et divers ».
+
+### `marches_publics_assurance.csv`
+
+Une ligne par avis d'appel d'offres (`type = avis`) ou par résultat (`type = resultat`). Les données sont minimisées : ni pièces jointes, ni identifiant RNE, ni coordonnées.
+
+| Colonne | Description |
+|---|---|
+| `type` | `avis` ou `resultat`. |
+| `id` | Identifiant de l'avis ou du résultat sur le portail. |
+| `avis_id` | Avis auquel se rattache la ligne. |
+| `publie_le` | Date de publication sur le portail (AAAA-MM-JJ). |
+| `acheteur` | Acheteur public. |
+| `objet` | Objet de l'avis ou du lot, dans la langue du portail. |
+| `date_limite` | Date limite de remise des offres (avis uniquement). |
+| `etat_ou_categorie` | État de l'avis, ou catégorie du résultat. |
+| `montant_ht_tnd`, `montant_ttc_tnd` | Montants attribués, en dinars (résultats uniquement, lorsqu'ils sont publiés). |
+| `attributaire` | Titulaire du marché, lorsqu'il est identifié. |
+| `url_source` | Fiche officielle sur marchespublics.gov.tn. |
+
+Ce fichier ne permet pas de compter les marchés par compagnie : une attribution reflète l'offre retenue pour un cahier des charges donné, pas une appréciation de l'assureur.
+
+## Licence et réutilisation
+
+Les données sont diffusées sous licence [Creative Commons Attribution - Pas d'utilisation commerciale 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.fr) (voir [`LICENSE.md`](LICENSE.md)). Toute réutilisation doit citer la source, avec un lien :
+
+> Source : TuniRisque (https://tunirisque.com), d'après la FTUSA.
+
+Remplacez « la FTUSA » par la source primaire du fichier utilisé (CGA, portail des marchés publics). Pour une réutilisation commerciale, écrivez à la rédaction (adresse indiquée sur [tunirisque.com/qui-edite](https://tunirisque.com/qui-edite/)).
+
+Pour citer le jeu de données dans un travail universitaire, utilisez le bouton « Cite this repository » (fichier [`CITATION.cff`](CITATION.cff)).
+
+## Mise à jour
+
+Une [tâche automatique](.github/workflows/sync.yml) recopie chaque mardi les fichiers publiés sur tunirisque.com et enregistre un commit lorsqu'ils ont changé. Elle ne modifie jamais une valeur : toute publication ou correction passe d'abord par le site, après relecture humaine. Les corrections sont listées dans le [journal des modifications](https://tunirisque.com/journal/).
+
+Vous avez repéré une erreur ? Ouvrez une *issue* en indiquant le fichier, la ligne et la source qui la contredit.

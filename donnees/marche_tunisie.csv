@@ -1,0 +1,1707 @@
+﻿serie,branche,entite_slug,entite_libelle,annee,valeur,unite,page,texte_source
+charge_sinistres,automobile,marche,Marché,2023,1033.324,MD,50,"1 033,324"
+charge_sinistres,automobile,marche,Marché,2024,1056.261,MD,50,"1 056,261"
+charge_sinistres,automobile,marche,Marché,2025,1082.288,MD,50,"1 082,288"
+concentration_top3,automobile,marche,Marché,2023,35.14,%,49,"35,14 %"
+concentration_top3,automobile,marche,Marché,2024,34.66,%,49,"34,66 %"
+concentration_top3,automobile,marche,Marché,2025,34.85,%,49,"34,85 %"
+croissance_primes,automobile,marche,Marché,2023,9.25,%,48,"9,25%"
+croissance_primes,automobile,marche,Marché,2024,7.71,%,48,"7,71 %"
+croissance_primes,automobile,marche,Marché,2025,9.55,%,48,"9,55 %"
+frais_gestion,automobile,marche,Marché,2023,391.218,MD,50,"391,218 MD"
+frais_gestion,automobile,marche,Marché,2024,428.368,MD,50,"428,368 MD"
+frais_gestion,automobile,marche,Marché,2025,472.423,MD,50,"472,423 MD"
+part_branche,automobile,marche,Marché,2023,40.8,%,36,"40,80"
+part_branche,automobile,marche,Marché,2024,39.64,%,36,"39,64"
+part_branche,automobile,marche,Marché,2025,39.1,%,36,"39,10"
+part_de_marche,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,2.09,%,48,"2,09"
+part_de_marche,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,2.3,%,48,"2,30"
+part_de_marche,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,2.73,%,48,"2,73"
+part_de_marche,automobile,astree,Astrée,2023,5.73,%,48,"5,73"
+part_de_marche,automobile,astree,Astrée,2024,5.61,%,48,"5,61"
+part_de_marche,automobile,astree,Astrée,2025,5.38,%,48,"5,38"
+part_de_marche,automobile,at-takafulia,At-Takafulia,2023,2.05,%,48,"2,05"
+part_de_marche,automobile,at-takafulia,At-Takafulia,2024,2.03,%,48,"2,03"
+part_de_marche,automobile,at-takafulia,At-Takafulia,2025,2.13,%,48,"2,13"
+part_de_marche,automobile,bh-assurance,BH Assurance,2023,2.61,%,48,"2,61"
+part_de_marche,automobile,bh-assurance,BH Assurance,2024,2.76,%,48,"2,76"
+part_de_marche,automobile,bh-assurance,BH Assurance,2025,3.01,%,48,"3,01"
+part_de_marche,automobile,biat-assurances,Assurances BIAT,2023,2.62,%,48,"2,62"
+part_de_marche,automobile,biat-assurances,Assurances BIAT,2024,2.6,%,48,"2,60"
+part_de_marche,automobile,biat-assurances,Assurances BIAT,2025,2.74,%,48,"2,74"
+part_de_marche,automobile,bna-assurances,BNA Assurances,2023,9.44,%,48,"9,44"
+part_de_marche,automobile,bna-assurances,BNA Assurances,2024,8.72,%,48,"8,72"
+part_de_marche,automobile,bna-assurances,BNA Assurances,2025,7.9,%,48,"7,90"
+part_de_marche,automobile,carte,CARTE Assurances,2023,2.88,%,48,"2,88"
+part_de_marche,automobile,carte,CARTE Assurances,2024,3.29,%,48,"3,29"
+part_de_marche,automobile,carte,CARTE Assurances,2025,3.3,%,48,"3,30"
+part_de_marche,automobile,comar,COMAR,2023,10.07,%,48,"10,07"
+part_de_marche,automobile,comar,COMAR,2024,9.33,%,48,"9,33"
+part_de_marche,automobile,comar,COMAR,2025,8.89,%,48,"8,89"
+part_de_marche,automobile,ctama,CTAMA,2023,10.08,%,48,"10,08"
+part_de_marche,automobile,ctama,CTAMA,2024,9.95,%,48,"9,95"
+part_de_marche,automobile,ctama,CTAMA,2025,10.75,%,48,"10,75"
+part_de_marche,automobile,gat,GAT Assurances,2023,10,%,48,"10,00"
+part_de_marche,automobile,gat,GAT Assurances,2024,10.14,%,48,"10,14"
+part_de_marche,automobile,gat,GAT Assurances,2025,10.22,%,48,"10,22"
+part_de_marche,automobile,lloyd,Lloyd Assurances,2023,7.24,%,48,"7,24"
+part_de_marche,automobile,lloyd,Lloyd Assurances,2024,7.93,%,48,"7,93"
+part_de_marche,automobile,lloyd,Lloyd Assurances,2025,8.34,%,48,"8,34"
+part_de_marche,automobile,mae,MAE Assurances,2023,11.28,%,48,"11,28"
+part_de_marche,automobile,mae,MAE Assurances,2024,11.51,%,48,"11,51"
+part_de_marche,automobile,mae,MAE Assurances,2025,10.77,%,48,"10,77"
+part_de_marche,automobile,maghrebia,Maghrebia,2023,6.26,%,48,"6,26"
+part_de_marche,automobile,maghrebia,Maghrebia,2024,6.37,%,48,"6,37"
+part_de_marche,automobile,maghrebia,Maghrebia,2025,6.39,%,48,"6,39"
+part_de_marche,automobile,star,STAR,2023,13.78,%,48,"13,78"
+part_de_marche,automobile,star,STAR,2024,13.01,%,48,"13,01"
+part_de_marche,automobile,star,STAR,2025,13.33,%,48,"13,33"
+part_de_marche,automobile,zitouna-takaful,Zitouna Takaful,2023,3.87,%,48,"3,87"
+part_de_marche,automobile,zitouna-takaful,Zitouna Takaful,2024,4.45,%,48,"4,45"
+part_de_marche,automobile,zitouna-takaful,Zitouna Takaful,2025,4.14,%,48,"4,14"
+part_sinistres,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,1.79,%,50,"1,79"
+part_sinistres,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,2.24,%,50,"2,24"
+part_sinistres,automobile,astree,Astrée,2024,5.67,%,50,"5,67"
+part_sinistres,automobile,astree,Astrée,2025,5.99,%,50,"5,99"
+part_sinistres,automobile,at-takafulia,At-Takafulia,2024,1.39,%,50,"1,39"
+part_sinistres,automobile,at-takafulia,At-Takafulia,2025,1.51,%,50,"1,51"
+part_sinistres,automobile,bh-assurance,BH Assurance,2024,2.86,%,50,"2,86"
+part_sinistres,automobile,bh-assurance,BH Assurance,2025,2.55,%,50,"2,55"
+part_sinistres,automobile,biat-assurances,Assurances BIAT,2024,2.69,%,50,"2,69"
+part_sinistres,automobile,biat-assurances,Assurances BIAT,2025,2.76,%,50,"2,76"
+part_sinistres,automobile,bna-assurances,BNA Assurances,2024,10.15,%,50,"10,15"
+part_sinistres,automobile,bna-assurances,BNA Assurances,2025,9.13,%,50,"9,13"
+part_sinistres,automobile,carte,CARTE Assurances,2024,3.33,%,50,"3,33"
+part_sinistres,automobile,carte,CARTE Assurances,2025,3.29,%,50,"3,29"
+part_sinistres,automobile,comar,COMAR,2024,9.14,%,50,"9,14"
+part_sinistres,automobile,comar,COMAR,2025,8.12,%,50,"8,12"
+part_sinistres,automobile,ctama,CTAMA,2024,10.58,%,50,"10,58"
+part_sinistres,automobile,ctama,CTAMA,2025,11.75,%,50,"11,75"
+part_sinistres,automobile,gat,GAT Assurances,2024,9.06,%,50,"9,06"
+part_sinistres,automobile,gat,GAT Assurances,2025,9.96,%,50,"9,96"
+part_sinistres,automobile,lloyd,Lloyd Assurances,2024,7.83,%,50,"7,83"
+part_sinistres,automobile,lloyd,Lloyd Assurances,2025,8.28,%,50,"8,28"
+part_sinistres,automobile,mae,MAE Assurances,2024,10.79,%,50,"10,79"
+part_sinistres,automobile,mae,MAE Assurances,2025,11.71,%,50,"11,71"
+part_sinistres,automobile,maghrebia,Maghrebia,2024,5.54,%,50,"5,54"
+part_sinistres,automobile,maghrebia,Maghrebia,2025,5.49,%,50,"5,49"
+part_sinistres,automobile,marche,Marché,2023,46.07,%,37,"46,07"
+part_sinistres,automobile,marche,Marché,2024,40.7,%,37,"40,70"
+part_sinistres,automobile,marche,Marché,2025,43.9,%,37,"43,90"
+part_sinistres,automobile,star,STAR,2024,16.6,%,50,"16,60"
+part_sinistres,automobile,star,STAR,2025,14.39,%,50,"14,39"
+part_sinistres,automobile,zitouna-takaful,Zitouna Takaful,2024,2.58,%,50,"2,58"
+part_sinistres,automobile,zitouna-takaful,Zitouna Takaful,2025,2.85,%,50,"2,85"
+prime_moyenne,automobile,marche,Marché,2023,554.486,dinars,49,"554,486 dinars"
+prime_moyenne,automobile,marche,Marché,2024,584.094,dinars,49,"584,094 dinars"
+prime_moyenne,automobile,marche,Marché,2025,617.693,dinars,49,"617,693 dinars"
+prime_par_habitant,automobile,marche,Marché,2023,117,dinars,35,117 dinars
+prime_par_habitant,automobile,marche,Marché,2024,126,dinars,35,126 dinars
+prime_par_habitant,automobile,marche,Marché,2025,138,dinars,35,138 dinars
+primes_acquises,automobile,marche,Marché,2023,1362.033,MD,50,"1 362,033"
+primes_acquises,automobile,marche,Marché,2024,1472.1,MD,50,"1 472,100"
+primes_acquises,automobile,marche,Marché,2025,1595.343,MD,50,"1 595,343"
+primes_emises,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,29390654,DT,48,29 390 654
+primes_emises,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,34880737,DT,48,34 880 737
+primes_emises,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,45230269,DT,48,45 230 269
+primes_emises,automobile,astree,Astrée,2023,80528677,DT,48,80 528 677
+primes_emises,automobile,astree,Astrée,2024,84922674,DT,48,84 922 674
+primes_emises,automobile,astree,Astrée,2025,89234570,DT,48,89 234 570
+primes_emises,automobile,at-takafulia,At-Takafulia,2023,29020769,DT,48,29 020 769
+primes_emises,automobile,at-takafulia,At-Takafulia,2024,30664060,DT,48,30 664 060
+primes_emises,automobile,at-takafulia,At-Takafulia,2025,35287438,DT,48,35 287 438
+primes_emises,automobile,bh-assurance,BH Assurance,2023,36711282,DT,48,36 711 282
+primes_emises,automobile,bh-assurance,BH Assurance,2024,41793000,DT,48,41 793 000
+primes_emises,automobile,bh-assurance,BH Assurance,2025,49985123,DT,48,49 985 123
+primes_emises,automobile,biat-assurances,Assurances BIAT,2023,36794698,DT,48,36 794 698
+primes_emises,automobile,biat-assurances,Assurances BIAT,2024,39404020,DT,48,39 404 020
+primes_emises,automobile,biat-assurances,Assurances BIAT,2025,45443989,DT,48,45 443 989
+primes_emises,automobile,bna-assurances,BNA Assurances,2023,132724897,DT,48,132 724 897
+primes_emises,automobile,bna-assurances,BNA Assurances,2024,132054742,DT,48,132 054 742
+primes_emises,automobile,bna-assurances,BNA Assurances,2025,131084195,DT,48,131 084 195
+primes_emises,automobile,carte,CARTE Assurances,2023,40464909,DT,48,40 464 909
+primes_emises,automobile,carte,CARTE Assurances,2024,49826274,DT,48,49 826 274
+primes_emises,automobile,carte,CARTE Assurances,2025,54677500,DT,48,54 677 500
+primes_emises,automobile,comar,COMAR,2023,141539341,DT,48,141 539 341
+primes_emises,automobile,comar,COMAR,2024,141353554,DT,48,141 353 554
+primes_emises,automobile,comar,COMAR,2025,147424213,DT,48,147 424 213
+primes_emises,automobile,ctama,CTAMA,2023,141674512,DT,48,141 674 512
+primes_emises,automobile,ctama,CTAMA,2024,150627691,DT,48,150 627 691
+primes_emises,automobile,ctama,CTAMA,2025,178258372,DT,48,178 258 372
+primes_emises,automobile,gat,GAT Assurances,2023,140632557,DT,48,140 632 557
+primes_emises,automobile,gat,GAT Assurances,2024,153615125,DT,48,153 615 125
+primes_emises,automobile,gat,GAT Assurances,2025,169453611,DT,48,169 453 611
+primes_emises,automobile,lloyd,Lloyd Assurances,2023,101741945,DT,48,101 741 945
+primes_emises,automobile,lloyd,Lloyd Assurances,2024,120014226,DT,48,120 014 226
+primes_emises,automobile,lloyd,Lloyd Assurances,2025,138386638,DT,48,138 386 638
+primes_emises,automobile,mae,MAE Assurances,2023,158545631,DT,48,158 545 631
+primes_emises,automobile,mae,MAE Assurances,2024,174326957,DT,48,174 326 957
+primes_emises,automobile,mae,MAE Assurances,2025,178711077,DT,48,178 711 077
+primes_emises,automobile,maghrebia,Maghrebia,2023,88044587,DT,48,88 044 587
+primes_emises,automobile,maghrebia,Maghrebia,2024,96424553,DT,48,96 424 553
+primes_emises,automobile,maghrebia,Maghrebia,2025,105933246,DT,48,105 933 246
+primes_emises,automobile,marche,Marché,2023,1405827218,DT,36,1 405 827 218
+primes_emises,automobile,marche,Marché,2023,1405.827,MD,48,"1 405,827 MD"
+primes_emises,automobile,marche,Marché,2024,1514266611,DT,36,1 514 266 611
+primes_emises,automobile,marche,Marché,2024,1514.267,MD,48,"1 514,267 MD"
+primes_emises,automobile,marche,Marché,2025,1658817913,DT,36,1 658 817 913
+primes_emises,automobile,marche,Marché,2025,1658.818,MD,48,"1 658,818 MD"
+primes_emises,automobile,star,STAR,2023,193659320,DT,48,193 659 320
+primes_emises,automobile,star,STAR,2024,197006533,DT,48,197 006 533
+primes_emises,automobile,star,STAR,2025,221060965,DT,48,221 060 965
+primes_emises,automobile,zitouna-takaful,Zitouna Takaful,2023,54353439,DT,48,54 353 439
+primes_emises,automobile,zitouna-takaful,Zitouna Takaful,2024,67352465,DT,48,67 352 465
+primes_emises,automobile,zitouna-takaful,Zitouna Takaful,2025,68646707,DT,48,68 646 707
+provisions_techniques,automobile,marche,Marché,2023,177.866,MD,50,"177,866 MD"
+provisions_techniques,automobile,marche,Marché,2024,149.917,MD,50,"149,917 MD"
+provisions_techniques,automobile,marche,Marché,2025,48.262,MD,50,"48,262 MD"
+ratio_sp_avec_frais,automobile,marche,Marché,2023,104.59,%,51,"104,59 %"
+ratio_sp_avec_frais,automobile,marche,Marché,2024,100.85,%,51,"100,85%"
+ratio_sp_avec_frais,automobile,marche,Marché,2025,97.45,%,51,"97,45 %"
+ratio_sp_hors_frais,automobile,marche,Marché,2023,75.87,%,50,"75,87 %"
+ratio_sp_hors_frais,automobile,marche,Marché,2024,71.75,%,50,"71,75 %"
+ratio_sp_hors_frais,automobile,marche,Marché,2025,67.84,%,50,"67,84 %"
+resultat_technique,automobile,marche,Marché,2023,84.901,MD,51,"84,901 MD"
+resultat_technique,automobile,marche,Marché,2024,183.7,MD,51,"183,700 MD"
+resultat_technique,automobile,marche,Marché,2025,257.327,MD,51,"257,327 MD"
+sinistres_regles,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,16879939,DT,50,16 879 939
+sinistres_regles,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,16215225,DT,50,16 215 225
+sinistres_regles,automobile,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,23202668,DT,50,23 202 668
+sinistres_regles,automobile,astree,Astrée,2023,42142274,DT,50,42 142 274
+sinistres_regles,automobile,astree,Astrée,2024,51396571,DT,50,51 396 571
+sinistres_regles,automobile,astree,Astrée,2025,61918255,DT,50,61 918 255
+sinistres_regles,automobile,at-takafulia,At-Takafulia,2023,14118270,DT,50,14 118 270
+sinistres_regles,automobile,at-takafulia,At-Takafulia,2024,12595468,DT,50,12 595 468
+sinistres_regles,automobile,at-takafulia,At-Takafulia,2025,15568657,DT,50,15 568 657
+sinistres_regles,automobile,bh-assurance,BH Assurance,2023,20072170,DT,50,20 072 170
+sinistres_regles,automobile,bh-assurance,BH Assurance,2024,25883231,DT,50,25 883 231
+sinistres_regles,automobile,bh-assurance,BH Assurance,2025,26323416,DT,50,26 323 416
+sinistres_regles,automobile,biat-assurances,Assurances BIAT,2023,22708995,DT,50,22 708 995
+sinistres_regles,automobile,biat-assurances,Assurances BIAT,2024,24368173,DT,50,24 368 173
+sinistres_regles,automobile,biat-assurances,Assurances BIAT,2025,28489096,DT,50,28 489 096
+sinistres_regles,automobile,bna-assurances,BNA Assurances,2023,89794549,DT,50,89 794 549
+sinistres_regles,automobile,bna-assurances,BNA Assurances,2024,92028307,DT,50,92 028 307
+sinistres_regles,automobile,bna-assurances,BNA Assurances,2025,94438821,DT,50,94 438 821
+sinistres_regles,automobile,carte,CARTE Assurances,2023,30267507,DT,50,30 267 507
+sinistres_regles,automobile,carte,CARTE Assurances,2024,30196523,DT,50,30 196 523
+sinistres_regles,automobile,carte,CARTE Assurances,2025,34011659,DT,50,34 011 659
+sinistres_regles,automobile,comar,COMAR,2023,84198485,DT,50,84 198 485
+sinistres_regles,automobile,comar,COMAR,2024,82820794,DT,50,82 820 794
+sinistres_regles,automobile,comar,COMAR,2025,83955805,DT,50,83 955 805
+sinistres_regles,automobile,ctama,CTAMA,2023,74625561,DT,50,74 625 561
+sinistres_regles,automobile,ctama,CTAMA,2024,95869121,DT,50,95 869 121
+sinistres_regles,automobile,ctama,CTAMA,2025,121453039,DT,50,121 453 039
+sinistres_regles,automobile,gat,GAT Assurances,2023,81659963,DT,50,81 659 963
+sinistres_regles,automobile,gat,GAT Assurances,2024,82073618,DT,50,82 073 618
+sinistres_regles,automobile,gat,GAT Assurances,2025,103013090,DT,50,103 013 090
+sinistres_regles,automobile,lloyd,Lloyd Assurances,2023,53870910,DT,50,53 870 910
+sinistres_regles,automobile,lloyd,Lloyd Assurances,2024,71011197,DT,50,71 011 197
+sinistres_regles,automobile,lloyd,Lloyd Assurances,2025,85585913,DT,50,85 585 913
+sinistres_regles,automobile,mae,MAE Assurances,2023,100183514,DT,50,100 183 514
+sinistres_regles,automobile,mae,MAE Assurances,2024,97782366,DT,50,97 782 366
+sinistres_regles,automobile,mae,MAE Assurances,2025,121129493,DT,50,121 129 493
+sinistres_regles,automobile,maghrebia,Maghrebia,2023,47250889,DT,50,47 250 889
+sinistres_regles,automobile,maghrebia,Maghrebia,2024,50250989,DT,50,50 250 989
+sinistres_regles,automobile,maghrebia,Maghrebia,2025,56763256,DT,50,56 763 256
+sinistres_regles,automobile,marche,Marché,2023,855458649,DT,37,855 458 649
+sinistres_regles,automobile,marche,Marché,2023,855.459,MD,49,"855,459 MD"
+sinistres_regles,automobile,marche,Marché,2024,906343996,DT,37,906 343 996
+sinistres_regles,automobile,marche,Marché,2024,906.344,MD,49,"906,344 MD"
+sinistres_regles,automobile,marche,Marché,2025,1034026436,DT,37,1 034 026 436
+sinistres_regles,automobile,marche,Marché,2025,1034.026,MD,49,"1 034,026 MD"
+sinistres_regles,automobile,star,STAR,2023,154356748,DT,50,154 356 748
+sinistres_regles,automobile,star,STAR,2024,150424219,DT,50,150 424 219
+sinistres_regles,automobile,star,STAR,2025,148749522,DT,50,148 749 522
+sinistres_regles,automobile,zitouna-takaful,Zitouna Takaful,2023,23319875,DT,50,23 319 875
+sinistres_regles,automobile,zitouna-takaful,Zitouna Takaful,2024,23428194,DT,50,23 428 194
+sinistres_regles,automobile,zitouna-takaful,Zitouna Takaful,2025,29423746,DT,50,29 423 746
+charge_sinistres,credit,marche,Marché,2023,13.896,MD,70,"13,896"
+charge_sinistres,credit,marche,Marché,2024,4.284,MD,70,"4,284"
+charge_sinistres,credit,marche,Marché,2025,9.511,MD,70,"9,511"
+croissance_primes,credit,marche,Marché,2023,-4.98,%,69,"- 4,98"
+croissance_primes,credit,marche,Marché,2024,3.58,%,69,"3,58"
+croissance_primes,credit,marche,Marché,2025,11.64,%,69,"11,64 %"
+frais_gestion,credit,marche,Marché,2023,6.916,MD,70,"6,916 MD"
+frais_gestion,credit,marche,Marché,2024,6.492,MD,70,"6,492 MD"
+frais_gestion,credit,marche,Marché,2025,10.903,MD,70,"10,903 MD"
+part_branche,credit,marche,Marché,2023,0.57,%,69,"0,57%"
+part_branche,credit,marche,Marché,2024,0.53,%,69,"0,53 %"
+part_branche,credit,marche,Marché,2025,0.53,%,69,"0,53 %"
+part_de_marche,credit,astree,Astrée,2023,12.62,%,69,"12,62"
+part_de_marche,credit,astree,Astrée,2024,11.39,%,69,"11,39"
+part_de_marche,credit,astree,Astrée,2025,10.18,%,69,"10,18"
+part_de_marche,credit,carte,CARTE Assurances,2023,20.99,%,69,"20,99"
+part_de_marche,credit,carte,CARTE Assurances,2024,21.5,%,69,"21,50"
+part_de_marche,credit,carte,CARTE Assurances,2025,24.58,%,69,"24,58"
+part_de_marche,credit,comar,COMAR,2023,0.55,%,69,"0,55"
+part_de_marche,credit,comar,COMAR,2024,0.56,%,69,"0,56"
+part_de_marche,credit,comar,COMAR,2025,0.52,%,69,"0,52"
+part_de_marche,credit,cotunace,COTUNACE,2023,65.83,%,69,"65,83"
+part_de_marche,credit,cotunace,COTUNACE,2024,66.55,%,69,"66,55"
+part_de_marche,credit,cotunace,COTUNACE,2025,64.73,%,69,"64,73"
+part_sinistres,credit,astree,Astrée,2024,3.06,%,70,"3,06"
+part_sinistres,credit,astree,Astrée,2025,5.39,%,70,"5,39"
+part_sinistres,credit,carte,CARTE Assurances,2024,39.07,%,70,"39,07"
+part_sinistres,credit,carte,CARTE Assurances,2025,42.45,%,70,"42,45"
+part_sinistres,credit,comar,COMAR,2024,0.51,%,70,"0,51"
+part_sinistres,credit,comar,COMAR,2025,0.45,%,70,"0,45"
+part_sinistres,credit,cotunace,COTUNACE,2024,57.35,%,70,"57,35"
+part_sinistres,credit,cotunace,COTUNACE,2025,51.71,%,70,"51,71"
+part_sinistres,credit,marche,Marché,2023,0.37,%,37,"0,37"
+part_sinistres,credit,marche,Marché,2024,0.59,%,37,"0,59"
+part_sinistres,credit,marche,Marché,2025,0.31,%,37,"0,31"
+primes_acquises,credit,marche,Marché,2023,19.335,MD,70,"19,335"
+primes_acquises,credit,marche,Marché,2024,19.877,MD,70,"19,877"
+primes_acquises,credit,marche,Marché,2025,22.22,MD,70,"22,220"
+primes_emises,credit,astree,Astrée,2023,2458327,DT,69,2 458 327
+primes_emises,credit,astree,Astrée,2024,2298389,DT,69,2 298 389
+primes_emises,credit,astree,Astrée,2025,2292720,DT,69,2 292 720
+primes_emises,credit,carte,CARTE Assurances,2023,4089434,DT,69,4 089 434
+primes_emises,credit,carte,CARTE Assurances,2024,4337589,DT,69,4 337 589
+primes_emises,credit,carte,CARTE Assurances,2025,5535929,DT,69,5 535 929
+primes_emises,credit,comar,COMAR,2023,107782,DT,69,107 782
+primes_emises,credit,comar,COMAR,2024,112028,DT,69,112 028
+primes_emises,credit,comar,COMAR,2025,116367,DT,69,116 367
+primes_emises,credit,cotunace,COTUNACE,2023,12823217,DT,69,12 823 217
+primes_emises,credit,cotunace,COTUNACE,2024,13428244,DT,69,13 428 244
+primes_emises,credit,cotunace,COTUNACE,2025,14579683,DT,69,14 579 683
+primes_emises,credit,marche,Marché,2023,19.479,MD,69,"19,479 MD"
+primes_emises,credit,marche,Marché,2023,19478760,DT,69,19 478 760
+primes_emises,credit,marche,Marché,2024,20.176,MD,69,"20 ,176 MD"
+primes_emises,credit,marche,Marché,2024,20176250,DT,69,20 176 250
+primes_emises,credit,marche,Marché,2025,22.525,MD,69,"22,525 MD"
+primes_emises,credit,marche,Marché,2025,22524699,DT,69,22 524 699
+ratio_sp_avec_frais,credit,marche,Marché,2023,35.77,%,70,"35,77 %"
+ratio_sp_avec_frais,credit,marche,Marché,2024,32.66,%,70,"32,66 %"
+ratio_sp_avec_frais,credit,marche,Marché,2025,49.07,%,70,"49,07 %"
+ratio_sp_hors_frais,credit,marche,Marché,2023,71.87,%,70,"71,87"
+ratio_sp_hors_frais,credit,marche,Marché,2024,21.55,%,70,"21,55"
+ratio_sp_hors_frais,credit,marche,Marché,2025,42.8,%,70,"42,80"
+resultat_technique,credit,marche,Marché,2023,2.145,MD,71,"2,145 MD"
+resultat_technique,credit,marche,Marché,2024,2.491,MD,71,"2,491 MD"
+resultat_technique,credit,marche,Marché,2025,2.371,MD,71,"2,371 MD"
+resultat_technique,credit,marche,Marché,2025,2370649,DT,71,2 370 649
+sinistres_regles,credit,astree,Astrée,2023,183364,DT,70,183 364
+sinistres_regles,credit,astree,Astrée,2024,404067,DT,70,404 067
+sinistres_regles,credit,astree,Astrée,2025,389322,DT,70,389 322
+sinistres_regles,credit,carte,CARTE Assurances,2023,1562690,DT,70,1 562 690
+sinistres_regles,credit,carte,CARTE Assurances,2024,5153410,DT,70,5 153 410
+sinistres_regles,credit,carte,CARTE Assurances,2025,3065307,DT,70,3 065 307
+sinistres_regles,credit,comar,COMAR,2024,67256,DT,70,67 256
+sinistres_regles,credit,comar,COMAR,2025,32409,DT,70,32 409
+sinistres_regles,credit,cotunace,COTUNACE,2023,5043489,DT,70,5 043 489
+sinistres_regles,credit,cotunace,COTUNACE,2024,7564841,DT,70,7 564 841
+sinistres_regles,credit,cotunace,COTUNACE,2025,3733397,DT,70,3 733 397
+sinistres_regles,credit,marche,Marché,2023,6.79,MD,69,"6,790 MD"
+sinistres_regles,credit,marche,Marché,2023,6789543,DT,70,6 789 543
+sinistres_regles,credit,marche,Marché,2024,13.19,MD,69,"13,190 MD"
+sinistres_regles,credit,marche,Marché,2024,13189574,DT,70,13 189 574
+sinistres_regles,credit,marche,Marché,2025,7.22,MD,69,"7,220 MD"
+sinistres_regles,credit,marche,Marché,2025,7220435,DT,70,7 220 435
+charge_sinistres,groupe_maladie,marche,Marché,2023,475.106,MD,55,"475,106"
+charge_sinistres,groupe_maladie,marche,Marché,2024,531.908,MD,55,"531,908"
+charge_sinistres,groupe_maladie,marche,Marché,2025,568.627,MD,55,"568,627"
+concentration_top3,groupe_maladie,marche,Marché,2023,52.41,%,54,"52,41"
+concentration_top3,groupe_maladie,marche,Marché,2024,50.89,%,54,"50,89"
+concentration_top3,groupe_maladie,marche,Marché,2025,50.53,%,54,"50,53"
+croissance_primes,groupe_maladie,marche,Marché,2023,13.86,%,53,"13,86"
+croissance_primes,groupe_maladie,marche,Marché,2024,9.65,%,53,"9,65"
+croissance_primes,groupe_maladie,marche,Marché,2025,10.37,%,53,"10,37"
+frais_gestion,groupe_maladie,marche,Marché,2023,85.376,MD,55,"85,376 MD"
+frais_gestion,groupe_maladie,marche,Marché,2024,88.54,MD,55,"88,540 MD"
+frais_gestion,groupe_maladie,marche,Marché,2025,107.728,MD,55,"107,728 MD"
+part_branche,groupe_maladie,marche,Marché,2023,15.37,%,53,"15,37"
+part_branche,groupe_maladie,marche,Marché,2024,15.2,%,53,"15,20"
+part_branche,groupe_maladie,marche,Marché,2025,15.11,%,53,"15,11"
+part_de_marche,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,0.88,%,53,"0,88"
+part_de_marche,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,0.74,%,53,"0,74"
+part_de_marche,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,0.92,%,53,"0,92"
+part_de_marche,groupe_maladie,astree,Astrée,2023,6.05,%,53,"6,05"
+part_de_marche,groupe_maladie,astree,Astrée,2024,5.94,%,53,"5,94"
+part_de_marche,groupe_maladie,astree,Astrée,2025,6.23,%,53,"6,23"
+part_de_marche,groupe_maladie,at-takafulia,At-Takafulia,2023,0.74,%,53,"0,74"
+part_de_marche,groupe_maladie,at-takafulia,At-Takafulia,2024,0.72,%,53,"0,72"
+part_de_marche,groupe_maladie,at-takafulia,At-Takafulia,2025,0.74,%,53,"0,74"
+part_de_marche,groupe_maladie,bh-assurance,BH Assurance,2023,8.46,%,53,"8,46"
+part_de_marche,groupe_maladie,bh-assurance,BH Assurance,2024,7.8,%,53,"7,80"
+part_de_marche,groupe_maladie,bh-assurance,BH Assurance,2025,6.49,%,53,"6,49"
+part_de_marche,groupe_maladie,biat-assurances,Assurances BIAT,2023,4.26,%,53,"4,26"
+part_de_marche,groupe_maladie,biat-assurances,Assurances BIAT,2024,4.7,%,53,"4,70"
+part_de_marche,groupe_maladie,biat-assurances,Assurances BIAT,2025,4.95,%,53,"4,95"
+part_de_marche,groupe_maladie,bna-assurances,BNA Assurances,2023,1.28,%,53,"1,28"
+part_de_marche,groupe_maladie,bna-assurances,BNA Assurances,2024,1.33,%,53,"1,33"
+part_de_marche,groupe_maladie,bna-assurances,BNA Assurances,2025,1.04,%,53,"1,04"
+part_de_marche,groupe_maladie,carte,CARTE Assurances,2023,7.94,%,53,"7,94"
+part_de_marche,groupe_maladie,carte,CARTE Assurances,2024,8.08,%,53,"8,08"
+part_de_marche,groupe_maladie,carte,CARTE Assurances,2025,8.16,%,53,"8,16"
+part_de_marche,groupe_maladie,comar,COMAR,2023,9.18,%,53,"9,18"
+part_de_marche,groupe_maladie,comar,COMAR,2024,9.56,%,53,"9,56"
+part_de_marche,groupe_maladie,comar,COMAR,2025,9.55,%,53,"9,55"
+part_de_marche,groupe_maladie,ctama,CTAMA,2023,2.44,%,53,"2,44"
+part_de_marche,groupe_maladie,ctama,CTAMA,2024,3.92,%,53,"3,92"
+part_de_marche,groupe_maladie,ctama,CTAMA,2025,3.86,%,53,"3,86"
+part_de_marche,groupe_maladie,gat,GAT Assurances,2023,12.16,%,53,"12,16"
+part_de_marche,groupe_maladie,gat,GAT Assurances,2024,8.71,%,53,"8,71"
+part_de_marche,groupe_maladie,gat,GAT Assurances,2025,9.6,%,53,"9,60"
+part_de_marche,groupe_maladie,lloyd,Lloyd Assurances,2023,5.02,%,53,"5,02"
+part_de_marche,groupe_maladie,lloyd,Lloyd Assurances,2024,4.85,%,53,"4,85"
+part_de_marche,groupe_maladie,lloyd,Lloyd Assurances,2025,5.1,%,53,"5,10"
+part_de_marche,groupe_maladie,mae,MAE Assurances,2023,0.71,%,53,"0,71"
+part_de_marche,groupe_maladie,mae,MAE Assurances,2024,0.71,%,53,"0,71"
+part_de_marche,groupe_maladie,mae,MAE Assurances,2025,0.71,%,53,"0,71"
+part_de_marche,groupe_maladie,maghrebia,Maghrebia,2023,19.7,%,53,"19,70"
+part_de_marche,groupe_maladie,maghrebia,Maghrebia,2024,19.53,%,53,"19,53"
+part_de_marche,groupe_maladie,maghrebia,Maghrebia,2025,19.58,%,53,"19,58"
+part_de_marche,groupe_maladie,star,STAR,2023,20.11,%,53,"20,11"
+part_de_marche,groupe_maladie,star,STAR,2024,21.8,%,53,"21,80"
+part_de_marche,groupe_maladie,star,STAR,2025,21.35,%,53,"21,35"
+part_de_marche,groupe_maladie,zitouna-takaful,Zitouna Takaful,2023,1.08,%,53,"1,08"
+part_de_marche,groupe_maladie,zitouna-takaful,Zitouna Takaful,2024,1.61,%,53,"1,61"
+part_de_marche,groupe_maladie,zitouna-takaful,Zitouna Takaful,2025,1.71,%,53,"1,71"
+part_sinistres,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,0.7,%,54,"0,70"
+part_sinistres,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,1.03,%,54,"1,03"
+part_sinistres,groupe_maladie,astree,Astrée,2024,6.96,%,54,"6,96"
+part_sinistres,groupe_maladie,astree,Astrée,2025,7.19,%,54,"7,19"
+part_sinistres,groupe_maladie,at-takafulia,At-Takafulia,2024,0.63,%,54,"0,63"
+part_sinistres,groupe_maladie,at-takafulia,At-Takafulia,2025,0.59,%,54,"0,59"
+part_sinistres,groupe_maladie,bh-assurance,BH Assurance,2024,7.66,%,54,"7,66"
+part_sinistres,groupe_maladie,bh-assurance,BH Assurance,2025,6.98,%,54,"6,98"
+part_sinistres,groupe_maladie,biat-assurances,Assurances BIAT,2024,4.33,%,54,"4,33"
+part_sinistres,groupe_maladie,biat-assurances,Assurances BIAT,2025,4.39,%,54,"4,39"
+part_sinistres,groupe_maladie,bna-assurances,BNA Assurances,2024,1.1,%,54,"1,10"
+part_sinistres,groupe_maladie,bna-assurances,BNA Assurances,2025,1.07,%,54,"1,07"
+part_sinistres,groupe_maladie,carte,CARTE Assurances,2024,7.16,%,54,"7,16"
+part_sinistres,groupe_maladie,carte,CARTE Assurances,2025,7.08,%,54,"7,08"
+part_sinistres,groupe_maladie,comar,COMAR,2024,8.32,%,54,"8,32"
+part_sinistres,groupe_maladie,comar,COMAR,2025,7.91,%,54,"7,91"
+part_sinistres,groupe_maladie,ctama,CTAMA,2024,3.5,%,54,"3,50"
+part_sinistres,groupe_maladie,ctama,CTAMA,2025,4.9,%,54,"4,90"
+part_sinistres,groupe_maladie,gat,GAT Assurances,2024,9.58,%,54,"9,58"
+part_sinistres,groupe_maladie,gat,GAT Assurances,2025,9.91,%,54,"9,91"
+part_sinistres,groupe_maladie,lloyd,Lloyd Assurances,2024,5.35,%,54,"5,35"
+part_sinistres,groupe_maladie,lloyd,Lloyd Assurances,2025,5.46,%,54,"5,46"
+part_sinistres,groupe_maladie,mae,MAE Assurances,2024,0.49,%,54,"0,49"
+part_sinistres,groupe_maladie,mae,MAE Assurances,2025,0.44,%,54,"0,44"
+part_sinistres,groupe_maladie,maghrebia,Maghrebia,2024,20.32,%,54,"20,32"
+part_sinistres,groupe_maladie,maghrebia,Maghrebia,2025,19.61,%,54,"19,61"
+part_sinistres,groupe_maladie,marche,Marché,2023,24.96,%,37,"24,96"
+part_sinistres,groupe_maladie,marche,Marché,2024,23.38,%,37,"23,38"
+part_sinistres,groupe_maladie,marche,Marché,2025,23.83,%,37,"23,83"
+part_sinistres,groupe_maladie,star,STAR,2024,22.52,%,54,"22,52"
+part_sinistres,groupe_maladie,star,STAR,2025,21.74,%,54,"21,74"
+part_sinistres,groupe_maladie,zitouna-takaful,Zitouna Takaful,2024,1.4,%,54,"1,40"
+part_sinistres,groupe_maladie,zitouna-takaful,Zitouna Takaful,2025,1.7,%,54,"1,70"
+primes_acquises,groupe_maladie,marche,Marché,2023,528.356,MD,55,"528,356"
+primes_acquises,groupe_maladie,marche,Marché,2024,575.222,MD,55,"575,222"
+primes_acquises,groupe_maladie,marche,Marché,2025,642.06,MD,55,"642,060"
+primes_emises,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,4664840,DT,53,4 664 840
+primes_emises,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,4279476,DT,53,4 279 476
+primes_emises,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,5911282,DT,53,5 911 282
+primes_emises,groupe_maladie,astree,Astrée,2023,32043248,DT,53,32 043 248
+primes_emises,groupe_maladie,astree,Astrée,2024,34503323,DT,53,34 503 323
+primes_emises,groupe_maladie,astree,Astrée,2025,39904060,DT,53,39 904 060
+primes_emises,groupe_maladie,at-takafulia,At-Takafulia,2023,3923637,DT,53,3 923 637
+primes_emises,groupe_maladie,at-takafulia,At-Takafulia,2024,4167130,DT,53,4 167 130
+primes_emises,groupe_maladie,at-takafulia,At-Takafulia,2025,4758949,DT,53,4 758 949
+primes_emises,groupe_maladie,bh-assurance,BH Assurance,2023,44798287,DT,53,44 798 287
+primes_emises,groupe_maladie,bh-assurance,BH Assurance,2024,45326470,DT,53,45 326 470
+primes_emises,groupe_maladie,bh-assurance,BH Assurance,2025,41625814,DT,53,41 625 814
+primes_emises,groupe_maladie,biat-assurances,Assurances BIAT,2023,22548284,DT,53,22 548 284
+primes_emises,groupe_maladie,biat-assurances,Assurances BIAT,2024,27297814,DT,53,27 297 814
+primes_emises,groupe_maladie,biat-assurances,Assurances BIAT,2025,31756306,DT,53,31 756 306
+primes_emises,groupe_maladie,bna-assurances,BNA Assurances,2023,6781912,DT,53,6 781 912
+primes_emises,groupe_maladie,bna-assurances,BNA Assurances,2024,7698460,DT,53,7 698 460
+primes_emises,groupe_maladie,bna-assurances,BNA Assurances,2025,6694891,DT,53,6 694 891
+primes_emises,groupe_maladie,carte,CARTE Assurances,2023,42037040,DT,53,42 037 040
+primes_emises,groupe_maladie,carte,CARTE Assurances,2024,46942040,DT,53,46 942 040
+primes_emises,groupe_maladie,carte,CARTE Assurances,2025,52329005,DT,53,52 329 005
+primes_emises,groupe_maladie,comar,COMAR,2023,48602290,DT,53,48 602 290
+primes_emises,groupe_maladie,comar,COMAR,2024,55516211,DT,53,55 516 211
+primes_emises,groupe_maladie,comar,COMAR,2025,61201635,DT,53,61 201 635
+primes_emises,groupe_maladie,ctama,CTAMA,2023,12945043,DT,53,12 945 043
+primes_emises,groupe_maladie,ctama,CTAMA,2024,22740600,DT,53,22 740 600
+primes_emises,groupe_maladie,ctama,CTAMA,2025,24717217,DT,53,24 717 217
+primes_emises,groupe_maladie,gat,GAT Assurances,2023,64411310,DT,53,64 411 310
+primes_emises,groupe_maladie,gat,GAT Assurances,2024,50574988,DT,53,50 574 988
+primes_emises,groupe_maladie,gat,GAT Assurances,2025,61521284,DT,53,61 521 284
+primes_emises,groupe_maladie,lloyd,Lloyd Assurances,2023,26565475,DT,53,26 565 475
+primes_emises,groupe_maladie,lloyd,Lloyd Assurances,2024,28146459,DT,53,28 146 459
+primes_emises,groupe_maladie,lloyd,Lloyd Assurances,2025,32697601,DT,53,32 697 601
+primes_emises,groupe_maladie,mae,MAE Assurances,2023,3781153,DT,53,3 781 153
+primes_emises,groupe_maladie,mae,MAE Assurances,2024,4146405,DT,53,4 146 405
+primes_emises,groupe_maladie,mae,MAE Assurances,2025,4561191,DT,53,4 561 191
+primes_emises,groupe_maladie,maghrebia,Maghrebia,2023,104323993,DT,53,104 323 993
+primes_emises,groupe_maladie,maghrebia,Maghrebia,2024,113430581,DT,53,113 430 581
+primes_emises,groupe_maladie,maghrebia,Maghrebia,2025,125487991,DT,53,125 487 991
+primes_emises,groupe_maladie,marche,Marché,2023,529646679,DT,53,529 646 679
+primes_emises,groupe_maladie,marche,Marché,2024,580746583,DT,53,580 746 583
+primes_emises,groupe_maladie,marche,Marché,2025,640961998,DT,53,640 961 998
+primes_emises,groupe_maladie,star,STAR,2023,106516130,DT,53,106 516 130
+primes_emises,groupe_maladie,star,STAR,2024,126611436,DT,53,126 611 436
+primes_emises,groupe_maladie,star,STAR,2025,136846427,DT,53,136 846 427
+primes_emises,groupe_maladie,zitouna-takaful,Zitouna Takaful,2023,5704037,DT,53,5 704 037
+primes_emises,groupe_maladie,zitouna-takaful,Zitouna Takaful,2024,9365190,DT,53,9 365 190
+primes_emises,groupe_maladie,zitouna-takaful,Zitouna Takaful,2025,10948345,DT,53,10 948 345
+ratio_sp_avec_frais,groupe_maladie,marche,Marché,2023,106.08,%,56,"106,08%"
+ratio_sp_avec_frais,groupe_maladie,marche,Marché,2024,107.86,%,56,"107,86 %"
+ratio_sp_avec_frais,groupe_maladie,marche,Marché,2025,105.34,%,56,"105,34 %"
+ratio_sp_hors_frais,groupe_maladie,marche,Marché,2023,89.92,%,55,"89,92 %"
+ratio_sp_hors_frais,groupe_maladie,marche,Marché,2024,92.47,%,55,"92,47 %"
+ratio_sp_hors_frais,groupe_maladie,marche,Marché,2025,88.56,%,55,"88,56 %"
+resultat_technique,groupe_maladie,marche,Marché,2023,-33.504,MD,56,"33,504 MD"
+resultat_technique,groupe_maladie,marche,Marché,2024,-54.023,MD,56,"54,023 MD"
+resultat_technique,groupe_maladie,marche,Marché,2025,-37.581,MD,56,"37,581 MD"
+sinistres_regles,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,4206664,DT,54,4 206 664
+sinistres_regles,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,3630055,DT,54,3 630 055
+sinistres_regles,groupe_maladie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,5806292,DT,54,5 806 292
+sinistres_regles,groupe_maladie,astree,Astrée,2023,32084068,DT,54,32 084 068
+sinistres_regles,groupe_maladie,astree,Astrée,2024,36229462,DT,54,36 229 462
+sinistres_regles,groupe_maladie,astree,Astrée,2025,40347799,DT,54,40 347 799
+sinistres_regles,groupe_maladie,at-takafulia,At-Takafulia,2023,2859400,DT,54,2 859 400
+sinistres_regles,groupe_maladie,at-takafulia,At-Takafulia,2024,3256514,DT,54,3 256 514
+sinistres_regles,groupe_maladie,at-takafulia,At-Takafulia,2025,3294521,DT,54,3 294 521
+sinistres_regles,groupe_maladie,bh-assurance,BH Assurance,2023,35839985,DT,54,35 839 985
+sinistres_regles,groupe_maladie,bh-assurance,BH Assurance,2024,39865978,DT,54,39 865 978
+sinistres_regles,groupe_maladie,bh-assurance,BH Assurance,2025,39187828,DT,54,39 187 828
+sinistres_regles,groupe_maladie,biat-assurances,Assurances BIAT,2023,19410256,DT,54,19 410 256
+sinistres_regles,groupe_maladie,biat-assurances,Assurances BIAT,2024,22551567,DT,54,22 551 567
+sinistres_regles,groupe_maladie,biat-assurances,Assurances BIAT,2025,24640575,DT,54,24 640 575
+sinistres_regles,groupe_maladie,bna-assurances,BNA Assurances,2023,6028550,DT,54,6 028 550
+sinistres_regles,groupe_maladie,bna-assurances,BNA Assurances,2024,5740993,DT,54,5 740 993
+sinistres_regles,groupe_maladie,bna-assurances,BNA Assurances,2025,6015115,DT,54,6 015 115
+sinistres_regles,groupe_maladie,carte,CARTE Assurances,2023,35269574,DT,54,35 269 574
+sinistres_regles,groupe_maladie,carte,CARTE Assurances,2024,37256683,DT,54,37 256 683
+sinistres_regles,groupe_maladie,carte,CARTE Assurances,2025,39745014,DT,54,39 745 014
+sinistres_regles,groupe_maladie,comar,COMAR,2023,40168173,DT,54,40 168 173
+sinistres_regles,groupe_maladie,comar,COMAR,2024,43310294,DT,54,43 310 294
+sinistres_regles,groupe_maladie,comar,COMAR,2025,44369909,DT,54,44 369 909
+sinistres_regles,groupe_maladie,ctama,CTAMA,2023,11747468,DT,54,11 747 468
+sinistres_regles,groupe_maladie,ctama,CTAMA,2024,18222132,DT,54,18 222 132
+sinistres_regles,groupe_maladie,ctama,CTAMA,2025,27516443,DT,54,27 516 443
+sinistres_regles,groupe_maladie,gat,GAT Assurances,2023,63246888,DT,54,63 246 888
+sinistres_regles,groupe_maladie,gat,GAT Assurances,2024,49900562,DT,54,49 900 562
+sinistres_regles,groupe_maladie,gat,GAT Assurances,2025,55603455,DT,54,55 603 455
+sinistres_regles,groupe_maladie,lloyd,Lloyd Assurances,2023,23821327,DT,54,23 821 327
+sinistres_regles,groupe_maladie,lloyd,Lloyd Assurances,2024,27839024,DT,54,27 839 024
+sinistres_regles,groupe_maladie,lloyd,Lloyd Assurances,2025,30650463,DT,54,30 650 463
+sinistres_regles,groupe_maladie,mae,MAE Assurances,2023,2407935,DT,54,2 407 935
+sinistres_regles,groupe_maladie,mae,MAE Assurances,2024,2545139,DT,54,2 545 139
+sinistres_regles,groupe_maladie,mae,MAE Assurances,2025,2451888,DT,54,2 451 888
+sinistres_regles,groupe_maladie,maghrebia,Maghrebia,2023,84549816,DT,54,84 549 816
+sinistres_regles,groupe_maladie,maghrebia,Maghrebia,2024,105797658,DT,54,105 797 658
+sinistres_regles,groupe_maladie,maghrebia,Maghrebia,2025,110073241,DT,54,110 073 241
+sinistres_regles,groupe_maladie,marche,Marché,2023,463531969,DT,54,463 531 969
+sinistres_regles,groupe_maladie,marche,Marché,2024,520693153,DT,54,520 693 153
+sinistres_regles,groupe_maladie,marche,Marché,2025,561211566,DT,54,561 211 566
+sinistres_regles,groupe_maladie,star,STAR,2023,97152356,DT,54,97 152 356
+sinistres_regles,groupe_maladie,star,STAR,2024,117255867,DT,54,117 255 867
+sinistres_regles,groupe_maladie,star,STAR,2025,121984123,DT,54,121 984 123
+sinistres_regles,groupe_maladie,zitouna-takaful,Zitouna Takaful,2023,4739509,DT,54,4 739 509
+sinistres_regles,groupe_maladie,zitouna-takaful,Zitouna Takaful,2024,7291225,DT,54,7 291 225
+sinistres_regles,groupe_maladie,zitouna-takaful,Zitouna Takaful,2025,9524900,DT,54,9 524 900
+charge_sinistres,incendie,marche,Marché,2023,132.119,MD,63,"132,119"
+charge_sinistres,incendie,marche,Marché,2024,71.033,MD,63,"71,033"
+charge_sinistres,incendie,marche,Marché,2025,83.453,MD,63,"83,453"
+concentration_top3,incendie,marche,Marché,2023,42.53,%,62,"42,53"
+concentration_top3,incendie,marche,Marché,2024,42.36,%,62,"42,36"
+concentration_top3,incendie,marche,Marché,2025,41.41,%,62,"41,41"
+croissance_primes,incendie,marche,Marché,2023,10.27,%,61,"10,27"
+croissance_primes,incendie,marche,Marché,2024,6.75,%,61,"6,75"
+croissance_primes,incendie,marche,Marché,2025,8.9,%,61,"8,90"
+frais_gestion,incendie,marche,Marché,2023,52.113,MD,63,"52,113 MD"
+frais_gestion,incendie,marche,Marché,2024,56.094,MD,63,"56,094 MD"
+frais_gestion,incendie,marche,Marché,2025,67.234,MD,63,"67,234 MD"
+part_branche,incendie,marche,Marché,2023,5.55,%,61,"5,55"
+part_branche,incendie,marche,Marché,2024,5.34,%,61,"5,34"
+part_branche,incendie,marche,Marché,2025,5.24,%,61,"5,24"
+part_de_marche,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,1.15,%,61,"1,15"
+part_de_marche,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,1.33,%,61,"1,33"
+part_de_marche,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,2.1,%,61,"2,10"
+part_de_marche,incendie,astree,Astrée,2023,11.26,%,61,"11,26"
+part_de_marche,incendie,astree,Astrée,2024,12.28,%,61,"12,28"
+part_de_marche,incendie,astree,Astrée,2025,11.83,%,61,"11,83"
+part_de_marche,incendie,at-takafulia,At-Takafulia,2023,1.18,%,61,"1,18"
+part_de_marche,incendie,at-takafulia,At-Takafulia,2024,0.95,%,61,"0,95"
+part_de_marche,incendie,at-takafulia,At-Takafulia,2025,0.96,%,61,"0,96"
+part_de_marche,incendie,bh-assurance,BH Assurance,2023,4.95,%,61,"4,95"
+part_de_marche,incendie,bh-assurance,BH Assurance,2024,4.57,%,61,"4,57"
+part_de_marche,incendie,bh-assurance,BH Assurance,2025,6.22,%,61,"6,22"
+part_de_marche,incendie,biat-assurances,Assurances BIAT,2023,9.22,%,61,"9,22"
+part_de_marche,incendie,biat-assurances,Assurances BIAT,2024,8.61,%,61,"8,61"
+part_de_marche,incendie,biat-assurances,Assurances BIAT,2025,6.18,%,61,"6,18"
+part_de_marche,incendie,bna-assurances,BNA Assurances,2023,0.92,%,61,"0,92"
+part_de_marche,incendie,bna-assurances,BNA Assurances,2024,1.43,%,61,"1,43"
+part_de_marche,incendie,bna-assurances,BNA Assurances,2025,1.32,%,61,"1,32"
+part_de_marche,incendie,carte,CARTE Assurances,2023,9.36,%,61,"9,36"
+part_de_marche,incendie,carte,CARTE Assurances,2024,11.94,%,61,"11,94"
+part_de_marche,incendie,carte,CARTE Assurances,2025,12.75,%,61,"12,75"
+part_de_marche,incendie,comar,COMAR,2023,15.04,%,61,"15,04"
+part_de_marche,incendie,comar,COMAR,2024,15.04,%,61,"15,04"
+part_de_marche,incendie,comar,COMAR,2025,13.28,%,61,"13,28"
+part_de_marche,incendie,ctama,CTAMA,2023,0.92,%,61,"0,92"
+part_de_marche,incendie,ctama,CTAMA,2024,0.91,%,61,"0,91"
+part_de_marche,incendie,ctama,CTAMA,2025,0.73,%,61,"0,73"
+part_de_marche,incendie,gat,GAT Assurances,2023,9.76,%,61,"9,76"
+part_de_marche,incendie,gat,GAT Assurances,2024,8.72,%,61,"8,72"
+part_de_marche,incendie,gat,GAT Assurances,2025,8.37,%,61,"8,37"
+part_de_marche,incendie,lloyd,Lloyd Assurances,2023,11.14,%,61,"11,14"
+part_de_marche,incendie,lloyd,Lloyd Assurances,2024,9.12,%,61,"9,12"
+part_de_marche,incendie,lloyd,Lloyd Assurances,2025,11.55,%,61,"11,55"
+part_de_marche,incendie,mae,MAE Assurances,2023,0.18,%,61,"0,18"
+part_de_marche,incendie,mae,MAE Assurances,2024,0.65,%,61,"0,65"
+part_de_marche,incendie,mae,MAE Assurances,2025,0.72,%,61,"0,72"
+part_de_marche,incendie,maghrebia,Maghrebia,2023,16.23,%,61,"16,23"
+part_de_marche,incendie,maghrebia,Maghrebia,2024,15.04,%,61,"15,04"
+part_de_marche,incendie,maghrebia,Maghrebia,2025,15.38,%,61,"15,38"
+part_de_marche,incendie,star,STAR,2023,6.84,%,61,"6,84"
+part_de_marche,incendie,star,STAR,2024,7.19,%,61,"7,19"
+part_de_marche,incendie,star,STAR,2025,6.51,%,61,"6,51"
+part_de_marche,incendie,zitouna-takaful,Zitouna Takaful,2023,1.84,%,61,"1,84"
+part_de_marche,incendie,zitouna-takaful,Zitouna Takaful,2024,2.21,%,61,"2,21"
+part_de_marche,incendie,zitouna-takaful,Zitouna Takaful,2025,2.11,%,61,"2,11"
+part_sinistres,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,0.12,%,62,"0,12"
+part_sinistres,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,0.88,%,62,"0,88"
+part_sinistres,incendie,astree,Astrée,2024,4.94,%,62,"4,94"
+part_sinistres,incendie,astree,Astrée,2025,11.44,%,62,"11,44"
+part_sinistres,incendie,at-takafulia,At-Takafulia,2024,0.41,%,62,"0,41"
+part_sinistres,incendie,at-takafulia,At-Takafulia,2025,0.31,%,62,"0,31"
+part_sinistres,incendie,bh-assurance,BH Assurance,2024,18.66,%,62,"18,66"
+part_sinistres,incendie,bh-assurance,BH Assurance,2025,3.61,%,62,"3,61"
+part_sinistres,incendie,biat-assurances,Assurances BIAT,2024,4.16,%,62,"4,16"
+part_sinistres,incendie,biat-assurances,Assurances BIAT,2025,11.72,%,62,"11,72"
+part_sinistres,incendie,bna-assurances,BNA Assurances,2024,0.57,%,62,"0,57"
+part_sinistres,incendie,bna-assurances,BNA Assurances,2025,1.01,%,62,"1,01"
+part_sinistres,incendie,carte,CARTE Assurances,2024,21.9,%,62,"21,90"
+part_sinistres,incendie,carte,CARTE Assurances,2025,19.59,%,62,"19,59"
+part_sinistres,incendie,comar,COMAR,2024,17.38,%,62,"17,38"
+part_sinistres,incendie,comar,COMAR,2025,13.81,%,62,"13,81"
+part_sinistres,incendie,ctama,CTAMA,2024,0.36,%,62,"0,36"
+part_sinistres,incendie,ctama,CTAMA,2025,0.26,%,62,"0,26"
+part_sinistres,incendie,gat,GAT Assurances,2024,4.52,%,62,"4,52"
+part_sinistres,incendie,gat,GAT Assurances,2025,11.96,%,62,"11,96"
+part_sinistres,incendie,lloyd,Lloyd Assurances,2024,9.64,%,62,"9,64"
+part_sinistres,incendie,lloyd,Lloyd Assurances,2025,7.78,%,62,"7,78"
+part_sinistres,incendie,mae,MAE Assurances,2025,0.02,%,62,"0,02"
+part_sinistres,incendie,maghrebia,Maghrebia,2024,12.58,%,62,"12,58"
+part_sinistres,incendie,maghrebia,Maghrebia,2025,7.79,%,62,"7,79"
+part_sinistres,incendie,marche,Marché,2023,5.62,%,37,"5,62"
+part_sinistres,incendie,marche,Marché,2024,4.82,%,37,"4,82"
+part_sinistres,incendie,marche,Marché,2025,3.94,%,37,"3,94"
+part_sinistres,incendie,star,STAR,2024,4.48,%,62,"4,48"
+part_sinistres,incendie,star,STAR,2025,9.21,%,62,"9,21"
+part_sinistres,incendie,zitouna-takaful,Zitouna Takaful,2024,0.27,%,62,"0,27"
+part_sinistres,incendie,zitouna-takaful,Zitouna Takaful,2025,0.62,%,62,"0,62"
+primes_acquises,incendie,marche,Marché,2023,187.824,MD,63,"187,824"
+primes_acquises,incendie,marche,Marché,2024,203.568,MD,63,"203,568"
+primes_acquises,incendie,marche,Marché,2025,219.416,MD,63,"219,416"
+primes_emises,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,2204866,DT,61,2 204 866
+primes_emises,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,2705365,DT,61,2 705 365
+primes_emises,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,4673745,DT,61,4 673 745
+primes_emises,incendie,astree,Astrée,2023,21524097,DT,61,21 524 097
+primes_emises,incendie,astree,Astrée,2024,25070215,DT,61,25 070 215
+primes_emises,incendie,astree,Astrée,2025,26285625,DT,61,26 285 625
+primes_emises,incendie,at-takafulia,At-Takafulia,2023,2250868,DT,61,2 250 868
+primes_emises,incendie,at-takafulia,At-Takafulia,2024,1932244,DT,61,1 932 244
+primes_emises,incendie,at-takafulia,At-Takafulia,2025,2124879,DT,61,2 124 879
+primes_emises,incendie,bh-assurance,BH Assurance,2023,9468867,DT,61,9 468 867
+primes_emises,incendie,bh-assurance,BH Assurance,2024,9333998,DT,61,9 333 998
+primes_emises,incendie,bh-assurance,BH Assurance,2025,13818565,DT,61,13 818 565
+primes_emises,incendie,biat-assurances,Assurances BIAT,2023,17623793,DT,61,17 623 793
+primes_emises,incendie,biat-assurances,Assurances BIAT,2024,17575423,DT,61,17 575 423
+primes_emises,incendie,biat-assurances,Assurances BIAT,2025,13743491,DT,61,13 743 491
+primes_emises,incendie,bna-assurances,BNA Assurances,2023,1759921,DT,61,1 759 921
+primes_emises,incendie,bna-assurances,BNA Assurances,2024,2928203,DT,61,2 928 203
+primes_emises,incendie,bna-assurances,BNA Assurances,2025,2941292,DT,61,2 941 292
+primes_emises,incendie,carte,CARTE Assurances,2023,17905620,DT,61,17 905 620
+primes_emises,incendie,carte,CARTE Assurances,2024,24376080,DT,61,24 376 080
+primes_emises,incendie,carte,CARTE Assurances,2025,28343543,DT,61,28 343 543
+primes_emises,incendie,comar,COMAR,2023,28751642,DT,61,28 751 642
+primes_emises,incendie,comar,COMAR,2024,30705339,DT,61,30 705 339
+primes_emises,incendie,comar,COMAR,2025,29520282,DT,61,29 520 282
+primes_emises,incendie,ctama,CTAMA,2023,1767130,DT,61,1 767 130
+primes_emises,incendie,ctama,CTAMA,2024,1867033,DT,61,1 867 033
+primes_emises,incendie,ctama,CTAMA,2025,1612671,DT,61,1 612 671
+primes_emises,incendie,gat,GAT Assurances,2023,18659548,DT,61,18 659 548
+primes_emises,incendie,gat,GAT Assurances,2024,17794831,DT,61,17 794 831
+primes_emises,incendie,gat,GAT Assurances,2025,18602149,DT,61,18 602 149
+primes_emises,incendie,lloyd,Lloyd Assurances,2023,21303843,DT,61,21 303 843
+primes_emises,incendie,lloyd,Lloyd Assurances,2024,18609760,DT,61,18 609 760
+primes_emises,incendie,lloyd,Lloyd Assurances,2025,25680423,DT,61,25 680 423
+primes_emises,incendie,mae,MAE Assurances,2023,348768,DT,61,348 768
+primes_emises,incendie,mae,MAE Assurances,2024,1336794,DT,61,1 336 794
+primes_emises,incendie,mae,MAE Assurances,2025,1605119,DT,61,1 605 119
+primes_emises,incendie,maghrebia,Maghrebia,2023,31033611,DT,61,31 033 611
+primes_emises,incendie,maghrebia,Maghrebia,2024,30696020,DT,61,30 696 020
+primes_emises,incendie,maghrebia,Maghrebia,2025,34178481,DT,61,34 178 481
+primes_emises,incendie,marche,Marché,2023,191210749,DT,61,191210749
+primes_emises,incendie,marche,Marché,2024,204113779,DT,61,204 113 779
+primes_emises,incendie,marche,Marché,2025,222271240,DT,61,222 271 240
+primes_emises,incendie,star,STAR,2023,13083363,DT,61,13 083 363
+primes_emises,incendie,star,STAR,2024,14675703,DT,61,14 675 703
+primes_emises,incendie,star,STAR,2025,14465236,DT,61,14 465 236
+primes_emises,incendie,zitouna-takaful,Zitouna Takaful,2023,3524712,DT,61,3 524 712
+primes_emises,incendie,zitouna-takaful,Zitouna Takaful,2024,4506771,DT,61,4 506 771
+primes_emises,incendie,zitouna-takaful,Zitouna Takaful,2025,4684739,DT,61,4 684 739
+ratio_sp_avec_frais,incendie,marche,Marché,2023,98.09,%,64,"98,09 %"
+ratio_sp_avec_frais,incendie,marche,Marché,2024,62.45,%,64,"62,45%"
+ratio_sp_avec_frais,incendie,marche,Marché,2025,68.68,%,64,"68,68 %"
+ratio_sp_hors_frais,incendie,marche,Marché,2023,70.34,%,63,"70,34 %"
+ratio_sp_hors_frais,incendie,marche,Marché,2024,34.89,%,63,"34,89 %"
+ratio_sp_hors_frais,incendie,marche,Marché,2025,38.03,%,63,"38,03 %"
+resultat_technique,incendie,marche,Marché,2025,12964818,DT,64,12 964 818
+sinistres_regles,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,1587027,DT,62,1 587 027
+sinistres_regles,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,128286,DT,62,128 286
+sinistres_regles,incendie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,813542,DT,62,813 542
+sinistres_regles,incendie,astree,Astrée,2023,5226674,DT,62,5 226 674
+sinistres_regles,incendie,astree,Astrée,2024,5310332,DT,62,5 310 332
+sinistres_regles,incendie,astree,Astrée,2025,10615139,DT,62,10 615 139
+sinistres_regles,incendie,at-takafulia,At-Takafulia,2023,733363,DT,62,733 363
+sinistres_regles,incendie,at-takafulia,At-Takafulia,2024,438906,DT,62,438 906
+sinistres_regles,incendie,at-takafulia,At-Takafulia,2025,285890,DT,62,285 890
+sinistres_regles,incendie,bh-assurance,BH Assurance,2023,1744651,DT,62,1 744 651
+sinistres_regles,incendie,bh-assurance,BH Assurance,2024,20039666,DT,62,20 039 666
+sinistres_regles,incendie,bh-assurance,BH Assurance,2025,3353553,DT,62,3 353 553
+sinistres_regles,incendie,biat-assurances,Assurances BIAT,2023,11486457,DT,62,11 486 457
+sinistres_regles,incendie,biat-assurances,Assurances BIAT,2024,4469203,DT,62,4 469 203
+sinistres_regles,incendie,biat-assurances,Assurances BIAT,2025,10876097,DT,62,10 876 097
+sinistres_regles,incendie,bna-assurances,BNA Assurances,2023,252367,DT,62,252 367
+sinistres_regles,incendie,bna-assurances,BNA Assurances,2024,614791,DT,62,614 791
+sinistres_regles,incendie,bna-assurances,BNA Assurances,2025,935865,DT,62,935 865
+sinistres_regles,incendie,carte,CARTE Assurances,2023,57171818,DT,62,57 171 818
+sinistres_regles,incendie,carte,CARTE Assurances,2024,23520167,DT,62,23 520 167
+sinistres_regles,incendie,carte,CARTE Assurances,2025,18173725,DT,62,18 173 725
+sinistres_regles,incendie,comar,COMAR,2023,3690331,DT,62,3 690 331
+sinistres_regles,incendie,comar,COMAR,2024,18668065,DT,62,18 668 065
+sinistres_regles,incendie,comar,COMAR,2025,12809015,DT,62,12 809 015
+sinistres_regles,incendie,ctama,CTAMA,2023,189967,DT,62,189 967
+sinistres_regles,incendie,ctama,CTAMA,2024,381535,DT,62,381 535
+sinistres_regles,incendie,ctama,CTAMA,2025,241525,DT,62,241 525
+sinistres_regles,incendie,gat,GAT Assurances,2023,4125307,DT,62,4 125 307
+sinistres_regles,incendie,gat,GAT Assurances,2024,4853842,DT,62,4 853 842
+sinistres_regles,incendie,gat,GAT Assurances,2025,11097710,DT,62,11 097 710
+sinistres_regles,incendie,lloyd,Lloyd Assurances,2023,7571922,DT,62,7 571 922
+sinistres_regles,incendie,lloyd,Lloyd Assurances,2024,10349952,DT,62,10 349 952
+sinistres_regles,incendie,lloyd,Lloyd Assurances,2025,7213625,DT,62,7 213 625
+sinistres_regles,incendie,mae,MAE Assurances,2023,91703,DT,62,91 703
+sinistres_regles,incendie,mae,MAE Assurances,2024,3559,DT,62,3 559
+sinistres_regles,incendie,mae,MAE Assurances,2025,17456,DT,62,17 456
+sinistres_regles,incendie,maghrebia,Maghrebia,2023,3261915,DT,62,3 261 915
+sinistres_regles,incendie,maghrebia,Maghrebia,2024,13510250,DT,62,13 510 250
+sinistres_regles,incendie,maghrebia,Maghrebia,2025,7226704,DT,62,7 226 704
+sinistres_regles,incendie,marche,Marché,2023,104327980,DT,62,104 327 980
+sinistres_regles,incendie,marche,Marché,2024,107394398,DT,62,107 394 398
+sinistres_regles,incendie,marche,Marché,2025,92771546,DT,62,92 771 546
+sinistres_regles,incendie,star,STAR,2023,4855899,DT,62,4 855 899
+sinistres_regles,incendie,star,STAR,2024,4814013,DT,62,4 814 013
+sinistres_regles,incendie,star,STAR,2025,8540517,DT,62,8 540 517
+sinistres_regles,incendie,zitouna-takaful,Zitouna Takaful,2023,2338579,DT,62,2 338 579
+sinistres_regles,incendie,zitouna-takaful,Zitouna Takaful,2024,291831,DT,62,291 831
+sinistres_regles,incendie,zitouna-takaful,Zitouna Takaful,2025,571183,DT,62,571 183
+part_branche,non_vie,marche,Marché,2023,72.29,%,44,"72,29 %"
+part_branche,non_vie,marche,Marché,2024,69.94,%,44,"69,94 %"
+part_branche,non_vie,marche,Marché,2025,69.5,%,44,"69,50 %"
+part_sinistres,non_vie,marche,Marché,2023,81.85,%,44,"81,85 %"
+part_sinistres,non_vie,marche,Marché,2024,74.59,%,44,"74,59 %"
+part_sinistres,non_vie,marche,Marché,2025,75.77,%,44,"75,77 %"
+prime_par_habitant,non_vie,marche,Marché,2023,208,DT,35,208 DT
+prime_par_habitant,non_vie,marche,Marché,2024,223,DT,35,223 DT
+prime_par_habitant,non_vie,marche,Marché,2025,242,DT,35,242 DT
+primes_emises,non_vie,marche,Marché,2023,2490.87,MD,44,"2 490,870 MD"
+primes_emises,non_vie,marche,Marché,2024,2671.446,MD,44,"2 671,446 MD"
+primes_emises,non_vie,marche,Marché,2025,2906.138,MD,44,"2 906,138 MD"
+sinistres_regles,non_vie,marche,Marché,2023,1519.787,MD,44,"1 519,787 MD"
+sinistres_regles,non_vie,marche,Marché,2024,1661.27,MD,44,"1 661,270 MD"
+sinistres_regles,non_vie,marche,Marché,2025,1784.645,MD,44,"1 784,645 MD"
+charge_sinistres,risques_agricoles,marche,Marché,2023,9.264,MD,73,"9,264"
+charge_sinistres,risques_agricoles,marche,Marché,2024,4.964,MD,73,"4,964"
+charge_sinistres,risques_agricoles,marche,Marché,2025,8.052,MD,73,"8,052"
+concentration_top3,risques_agricoles,marche,Marché,2023,67.43,%,72,"67,43 %"
+concentration_top3,risques_agricoles,marche,Marché,2024,56.99,%,72,"56,99 %"
+concentration_top3,risques_agricoles,marche,Marché,2025,68.77,%,72,"68,77 %"
+croissance_primes,risques_agricoles,marche,Marché,2023,8.98,%,72,"8,98"
+croissance_primes,risques_agricoles,marche,Marché,2024,-5.48,%,72,"-5,48"
+croissance_primes,risques_agricoles,marche,Marché,2025,47.63,%,72,"47,63 %"
+frais_gestion,risques_agricoles,marche,Marché,2023,3.192,MD,73,"3,192 MD"
+frais_gestion,risques_agricoles,marche,Marché,2023,32.19,%,73,"32,19 %"
+frais_gestion,risques_agricoles,marche,Marché,2024,3.383,MD,73,"3,383 MD"
+frais_gestion,risques_agricoles,marche,Marché,2024,30.28,%,73,"30,28 %"
+frais_gestion,risques_agricoles,marche,Marché,2025,4.799,MD,73,"4,799 MD"
+frais_gestion,risques_agricoles,marche,Marché,2025,31.71,%,73,"31,71 %"
+part_branche,risques_agricoles,marche,Marché,2023,0.32,%,36,"0,32"
+part_branche,risques_agricoles,marche,Marché,2024,0.28,%,36,"0,28"
+part_branche,risques_agricoles,marche,Marché,2025,0.37,%,36,"0,37"
+part_de_marche,risques_agricoles,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,0.33,%,72,"0,33"
+part_de_marche,risques_agricoles,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,0.03,%,72,"0,03"
+part_de_marche,risques_agricoles,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,0.36,%,72,"0,36"
+part_de_marche,risques_agricoles,astree,Astrée,2023,5.73,%,72,"5,73"
+part_de_marche,risques_agricoles,astree,Astrée,2024,7.55,%,72,"7,55"
+part_de_marche,risques_agricoles,astree,Astrée,2025,4.1,%,72,"4,10"
+part_de_marche,risques_agricoles,comar,COMAR,2023,10.06,%,72,"10,06"
+part_de_marche,risques_agricoles,comar,COMAR,2024,12.54,%,72,"12,54"
+part_de_marche,risques_agricoles,comar,COMAR,2025,6.67,%,72,"6,67"
+part_de_marche,risques_agricoles,ctama,CTAMA,2023,34.09,%,72,"34,09"
+part_de_marche,risques_agricoles,ctama,CTAMA,2024,32.67,%,72,"32,67"
+part_de_marche,risques_agricoles,ctama,CTAMA,2025,47.2,%,72,"47,20"
+part_de_marche,risques_agricoles,gat,GAT Assurances,2023,2.34,%,72,"2,34"
+part_de_marche,risques_agricoles,gat,GAT Assurances,2024,3.28,%,72,"3,28"
+part_de_marche,risques_agricoles,gat,GAT Assurances,2025,2.44,%,72,"2,44"
+part_de_marche,risques_agricoles,lloyd,Lloyd Assurances,2023,33.34,%,72,"33,34"
+part_de_marche,risques_agricoles,lloyd,Lloyd Assurances,2024,19.38,%,72,"19,38"
+part_de_marche,risques_agricoles,lloyd,Lloyd Assurances,2025,21.58,%,72,"21,58"
+part_de_marche,risques_agricoles,mae,MAE Assurances,2023,0.02,%,72,"0,02"
+part_de_marche,risques_agricoles,marche,Marché,2023,0.33,%,72,"0,33 %"
+part_de_marche,risques_agricoles,marche,Marché,2024,0.28,%,72,"0,28 %"
+part_de_marche,risques_agricoles,marche,Marché,2025,0.37,%,72,"0,37 %"
+part_de_marche,risques_agricoles,star,STAR,2023,13.98,%,72,"13,98"
+part_de_marche,risques_agricoles,star,STAR,2024,24.32,%,72,"24,32"
+part_de_marche,risques_agricoles,star,STAR,2025,17.49,%,72,"17,49"
+part_de_marche,risques_agricoles,zitouna-takaful,Zitouna Takaful,2023,0.11,%,72,"0,11"
+part_de_marche,risques_agricoles,zitouna-takaful,Zitouna Takaful,2024,0.24,%,72,"0,24"
+part_de_marche,risques_agricoles,zitouna-takaful,Zitouna Takaful,2025,0.16,%,72,"0,16"
+part_sinistres,risques_agricoles,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,0.25,%,73,"0,25"
+part_sinistres,risques_agricoles,astree,Astrée,2024,3.11,%,73,"3,11"
+part_sinistres,risques_agricoles,astree,Astrée,2025,1.16,%,73,"1,16"
+part_sinistres,risques_agricoles,comar,COMAR,2024,6.03,%,73,"6,03"
+part_sinistres,risques_agricoles,comar,COMAR,2025,4.75,%,73,"4,75"
+part_sinistres,risques_agricoles,ctama,CTAMA,2024,38.77,%,73,"38,77"
+part_sinistres,risques_agricoles,ctama,CTAMA,2025,49.27,%,73,"49,27"
+part_sinistres,risques_agricoles,gat,GAT Assurances,2024,14.29,%,73,"14,29"
+part_sinistres,risques_agricoles,gat,GAT Assurances,2025,5.15,%,73,"5,15"
+part_sinistres,risques_agricoles,lloyd,Lloyd Assurances,2024,4.17,%,73,"4,17"
+part_sinistres,risques_agricoles,lloyd,Lloyd Assurances,2025,2.01,%,73,"2,01"
+part_sinistres,risques_agricoles,marche,Marché,2023,0.44,%,37,"0,44"
+part_sinistres,risques_agricoles,marche,Marché,2024,0.21,%,37,"0,21"
+part_sinistres,risques_agricoles,marche,Marché,2025,0.36,%,37,"0,36"
+part_sinistres,risques_agricoles,star,STAR,2024,32.68,%,73,"32,68"
+part_sinistres,risques_agricoles,star,STAR,2025,37.53,%,73,"37,53"
+part_sinistres,risques_agricoles,zitouna-takaful,Zitouna Takaful,2024,0.7,%,73,"0,70"
+part_sinistres,risques_agricoles,zitouna-takaful,Zitouna Takaful,2025,0.13,%,73,"0,13"
+primes_acquises,risques_agricoles,marche,Marché,2023,9.915,MD,73,"9,915"
+primes_acquises,risques_agricoles,marche,Marché,2024,11.174,MD,73,"11,174"
+primes_acquises,risques_agricoles,marche,Marché,2025,15.131,MD,73,"15,131"
+primes_acquises,risques_agricoles,marche,Marché,2025,15131496,DT,75,15 131 496
+primes_emises,risques_agricoles,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,36930,DT,72,36 930
+primes_emises,risques_agricoles,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,2819,DT,72,2 819
+primes_emises,risques_agricoles,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,56580,DT,72,56 580
+primes_emises,risques_agricoles,astree,Astrée,2023,640298,DT,72,640 298
+primes_emises,risques_agricoles,astree,Astrée,2024,797045,DT,72,797 045
+primes_emises,risques_agricoles,astree,Astrée,2025,638882,DT,72,638 882
+primes_emises,risques_agricoles,comar,COMAR,2023,1123413,DT,72,1 123 413
+primes_emises,risques_agricoles,comar,COMAR,2024,1324538,DT,72,1 324 538
+primes_emises,risques_agricoles,comar,COMAR,2025,1039872,DT,72,1 039 872
+primes_emises,risques_agricoles,ctama,CTAMA,2023,3808683,DT,72,3 808 683
+primes_emises,risques_agricoles,ctama,CTAMA,2024,3450354,DT,72,3 450 354
+primes_emises,risques_agricoles,ctama,CTAMA,2025,7357941,DT,72,7 357 941
+primes_emises,risques_agricoles,gat,GAT Assurances,2023,261425,DT,72,261 425
+primes_emises,risques_agricoles,gat,GAT Assurances,2024,345996,DT,72,345 996
+primes_emises,risques_agricoles,gat,GAT Assurances,2025,381028,DT,72,381 028
+primes_emises,risques_agricoles,lloyd,Lloyd Assurances,2023,3724520,DT,72,3 724 520
+primes_emises,risques_agricoles,lloyd,Lloyd Assurances,2024,2046541,DT,72,2 046 541
+primes_emises,risques_agricoles,lloyd,Lloyd Assurances,2025,3363803,DT,72,3 363 803
+primes_emises,risques_agricoles,mae,MAE Assurances,2023,2202,DT,72,2 202
+primes_emises,risques_agricoles,marche,Marché,2023,11172252,DT,36,11 172 252
+primes_emises,risques_agricoles,marche,Marché,2023,11.172,MD,72,"11,172 MD"
+primes_emises,risques_agricoles,marche,Marché,2024,10560162,DT,36,10 560 162
+primes_emises,risques_agricoles,marche,Marché,2024,10.56,MD,72,"10,560 MD"
+primes_emises,risques_agricoles,marche,Marché,2025,15590133,DT,36,15 590 133
+primes_emises,risques_agricoles,marche,Marché,2025,15.59,MD,72,"15,590 MD"
+primes_emises,risques_agricoles,star,STAR,2023,1562346,DT,72,1 562 346
+primes_emises,risques_agricoles,star,STAR,2024,2567964,DT,72,2 567 964
+primes_emises,risques_agricoles,star,STAR,2025,2727112,DT,72,2 727 112
+primes_emises,risques_agricoles,zitouna-takaful,Zitouna Takaful,2023,12435,DT,72,12 435
+primes_emises,risques_agricoles,zitouna-takaful,Zitouna Takaful,2024,24905,DT,72,24 905
+primes_emises,risques_agricoles,zitouna-takaful,Zitouna Takaful,2025,24915,DT,72,24 915
+ratio_sp_avec_frais,risques_agricoles,marche,Marché,2023,125.63,%,74,"125,63 %"
+ratio_sp_avec_frais,risques_agricoles,marche,Marché,2024,74.7,%,74,"74,70%"
+ratio_sp_avec_frais,risques_agricoles,marche,Marché,2025,84.93,%,74,"84,93 %"
+ratio_sp_hors_frais,risques_agricoles,marche,Marché,2023,93.43,%,73,"93,43"
+ratio_sp_hors_frais,risques_agricoles,marche,Marché,2024,44.43,%,73,"44,43"
+ratio_sp_hors_frais,risques_agricoles,marche,Marché,2025,53.22,%,73,"53,22"
+resultat_technique,risques_agricoles,marche,Marché,2023,-3.419,MD,74,"3,419 MD"
+resultat_technique,risques_agricoles,marche,Marché,2024,0.524,MD,74,"0,524 MD"
+resultat_technique,risques_agricoles,marche,Marché,2025,1.749,MD,74,"1,749 MD"
+resultat_technique,risques_agricoles,marche,Marché,2025,1749231,DT,75,1 749 231
+sinistres_regles,risques_agricoles,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,21448,DT,73,21 448
+sinistres_regles,risques_agricoles,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,11899,DT,73,11 899
+sinistres_regles,risques_agricoles,astree,Astrée,2023,645099,DT,73,645 099
+sinistres_regles,risques_agricoles,astree,Astrée,2024,147330,DT,73,147 330
+sinistres_regles,risques_agricoles,astree,Astrée,2025,97795,DT,73,97 795
+sinistres_regles,risques_agricoles,comar,COMAR,2023,229509,DT,73,229 509
+sinistres_regles,risques_agricoles,comar,COMAR,2024,285849,DT,73,285 849
+sinistres_regles,risques_agricoles,comar,COMAR,2025,402297,DT,73,402 297
+sinistres_regles,risques_agricoles,ctama,CTAMA,2023,4108386,DT,73,4 108 386
+sinistres_regles,risques_agricoles,ctama,CTAMA,2024,1838724,DT,73,1 838 724
+sinistres_regles,risques_agricoles,ctama,CTAMA,2025,4168656,DT,73,4 168 656
+sinistres_regles,risques_agricoles,gat,GAT Assurances,2023,456119,DT,73,456 119
+sinistres_regles,risques_agricoles,gat,GAT Assurances,2024,677899,DT,73,677 899
+sinistres_regles,risques_agricoles,gat,GAT Assurances,2025,436165,DT,73,436 165
+sinistres_regles,risques_agricoles,lloyd,Lloyd Assurances,2023,1126826,DT,73,1 126 826
+sinistres_regles,risques_agricoles,lloyd,Lloyd Assurances,2024,197724,DT,73,197 724
+sinistres_regles,risques_agricoles,lloyd,Lloyd Assurances,2025,169701,DT,73,169 701
+sinistres_regles,risques_agricoles,marche,Marché,2023,8235889,DT,37,8 235 889
+sinistres_regles,risques_agricoles,marche,Marché,2023,8.236,MD,72,"8,236 MD"
+sinistres_regles,risques_agricoles,marche,Marché,2024,4742310,DT,37,4 742 310
+sinistres_regles,risques_agricoles,marche,Marché,2024,4.742,MD,72,"4,742 MD"
+sinistres_regles,risques_agricoles,marche,Marché,2025,8461202,DT,37,8 461 202
+sinistres_regles,risques_agricoles,marche,Marché,2025,8.461,MD,72,"8,461 MD"
+sinistres_regles,risques_agricoles,star,STAR,2023,1648502,DT,73,1 648 502
+sinistres_regles,risques_agricoles,star,STAR,2024,1549735,DT,73,1 549 735
+sinistres_regles,risques_agricoles,star,STAR,2025,3175388,DT,73,3 175 388
+sinistres_regles,risques_agricoles,zitouna-takaful,Zitouna Takaful,2024,33150,DT,73,33 150
+sinistres_regles,risques_agricoles,zitouna-takaful,Zitouna Takaful,2025,11200,DT,73,11 200
+charge_sinistres,risques_divers,marche,Marché,2023,66.542,MD,67,"66,542"
+charge_sinistres,risques_divers,marche,Marché,2024,60.609,MD,67,"60,609"
+charge_sinistres,risques_divers,marche,Marché,2025,54.402,MD,67,"54,402"
+charge_sinistres,risques_divers,marche,Marché,2025,-50145493,DT,68,-50 145 493
+concentration_top3,risques_divers,marche,Marché,2023,45.12,%,66,"45,12%"
+concentration_top3,risques_divers,marche,Marché,2024,39.39,%,66,"39,39 %"
+concentration_top3,risques_divers,marche,Marché,2025,39.76,%,66,"39,76 %"
+croissance_primes,risques_divers,marche,Marché,2023,0.52,%,65,"0,52"
+croissance_primes,risques_divers,marche,Marché,2024,1.53,%,65,"1,53"
+croissance_primes,risques_divers,marche,Marché,2025,2.07,%,65,"2,07"
+frais_gestion,risques_divers,marche,Marché,2023,60.8,MD,67,"60,800 MD"
+frais_gestion,risques_divers,marche,Marché,2023,30,%,67,"30,00 %"
+frais_gestion,risques_divers,marche,Marché,2024,67.66,MD,67,"67,660 MD"
+frais_gestion,risques_divers,marche,Marché,2024,32.65,%,67,"32,65 %"
+frais_gestion,risques_divers,marche,Marché,2025,88.391,MD,67,"88,391 MD"
+frais_gestion,risques_divers,marche,Marché,2025,42.21,%,67,"42,21 %"
+part_branche,risques_divers,marche,Marché,2023,6.11,%,36,"6,11"
+part_branche,risques_divers,marche,Marché,2024,5.6,%,36,"5,60"
+part_branche,risques_divers,marche,Marché,2025,5.15,%,36,"5,15"
+part_de_marche,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,1.4,%,65,"1,40"
+part_de_marche,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,0.95,%,65,"0,95"
+part_de_marche,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,1.62,%,65,"1,62"
+part_de_marche,risques_divers,astree,Astrée,2023,7.44,%,65,"7,44"
+part_de_marche,risques_divers,astree,Astrée,2024,7,%,65,"7,00"
+part_de_marche,risques_divers,astree,Astrée,2025,7.4,%,65,"7,40"
+part_de_marche,risques_divers,at-takafulia,At-Takafulia,2023,0.78,%,65,"0,78"
+part_de_marche,risques_divers,at-takafulia,At-Takafulia,2024,0.88,%,65,"0,88"
+part_de_marche,risques_divers,at-takafulia,At-Takafulia,2025,0.95,%,65,"0,95"
+part_de_marche,risques_divers,bh-assurance,BH Assurance,2023,2.97,%,65,"2,97"
+part_de_marche,risques_divers,bh-assurance,BH Assurance,2024,3.54,%,65,"3,54"
+part_de_marche,risques_divers,bh-assurance,BH Assurance,2025,3.62,%,65,"3,62"
+part_de_marche,risques_divers,biat-assurances,Assurances BIAT,2023,5.79,%,65,"5,79"
+part_de_marche,risques_divers,biat-assurances,Assurances BIAT,2024,7.76,%,65,"7,76"
+part_de_marche,risques_divers,biat-assurances,Assurances BIAT,2025,5.4,%,65,"5,40"
+part_de_marche,risques_divers,bna-assurances,BNA Assurances,2023,0.99,%,65,"0,99"
+part_de_marche,risques_divers,bna-assurances,BNA Assurances,2024,0.77,%,65,"0,77"
+part_de_marche,risques_divers,bna-assurances,BNA Assurances,2025,1.31,%,65,"1,31"
+part_de_marche,risques_divers,carte,CARTE Assurances,2023,19.89,%,65,"19,89"
+part_de_marche,risques_divers,carte,CARTE Assurances,2024,14.23,%,65,"14,23"
+part_de_marche,risques_divers,carte,CARTE Assurances,2025,13.93,%,65,"13,93"
+part_de_marche,risques_divers,comar,COMAR,2023,10.38,%,65,"10,38"
+part_de_marche,risques_divers,comar,COMAR,2024,10.4,%,65,"10,40"
+part_de_marche,risques_divers,comar,COMAR,2025,10.91,%,65,"10,91"
+part_de_marche,risques_divers,ctama,CTAMA,2023,4.61,%,65,"4,61"
+part_de_marche,risques_divers,ctama,CTAMA,2024,5.44,%,65,"5,44"
+part_de_marche,risques_divers,ctama,CTAMA,2025,1.98,%,65,"1,98"
+part_de_marche,risques_divers,gat,GAT Assurances,2023,7,%,65,"7,00"
+part_de_marche,risques_divers,gat,GAT Assurances,2024,7.32,%,65,"7,32"
+part_de_marche,risques_divers,gat,GAT Assurances,2025,7.66,%,65,"7,66"
+part_de_marche,risques_divers,lloyd,Lloyd Assurances,2023,14.85,%,65,"14,85"
+part_de_marche,risques_divers,lloyd,Lloyd Assurances,2024,14.76,%,65,"14,76"
+part_de_marche,risques_divers,lloyd,Lloyd Assurances,2025,14.91,%,65,"14,91"
+part_de_marche,risques_divers,mae,MAE Assurances,2023,3.6,%,65,"3,60"
+part_de_marche,risques_divers,mae,MAE Assurances,2024,3.77,%,65,"3,77"
+part_de_marche,risques_divers,mae,MAE Assurances,2025,4.35,%,65,"4,35"
+part_de_marche,risques_divers,maghrebia,Maghrebia,2023,9.57,%,65,"9,57"
+part_de_marche,risques_divers,maghrebia,Maghrebia,2024,10.27,%,65,"10,27"
+part_de_marche,risques_divers,maghrebia,Maghrebia,2025,10.68,%,65,"10,68"
+part_de_marche,risques_divers,star,STAR,2023,7.57,%,65,"7,57"
+part_de_marche,risques_divers,star,STAR,2024,9.42,%,65,"9,42"
+part_de_marche,risques_divers,star,STAR,2025,11.43,%,65,"11,43"
+part_de_marche,risques_divers,zitouna-takaful,Zitouna Takaful,2023,3.18,%,65,"3,18"
+part_de_marche,risques_divers,zitouna-takaful,Zitouna Takaful,2024,3.49,%,65,"3,49"
+part_de_marche,risques_divers,zitouna-takaful,Zitouna Takaful,2025,3.85,%,65,"3,85"
+part_sinistres,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,0.25,%,66,"0,25"
+part_sinistres,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,0.68,%,66,"0,68"
+part_sinistres,risques_divers,astree,Astrée,2024,6.51,%,66,"6,51"
+part_sinistres,risques_divers,astree,Astrée,2025,7.46,%,66,"7,46"
+part_sinistres,risques_divers,at-takafulia,At-Takafulia,2024,0.36,%,66,"0,36"
+part_sinistres,risques_divers,at-takafulia,At-Takafulia,2025,0.36,%,66,"0,36"
+part_sinistres,risques_divers,bh-assurance,BH Assurance,2024,0.88,%,66,"0,88"
+part_sinistres,risques_divers,bh-assurance,BH Assurance,2025,1.6,%,66,"1,60"
+part_sinistres,risques_divers,biat-assurances,Assurances BIAT,2024,4.26,%,66,"4,26"
+part_sinistres,risques_divers,biat-assurances,Assurances BIAT,2025,6.23,%,66,"6,23"
+part_sinistres,risques_divers,bna-assurances,BNA Assurances,2024,0.58,%,66,"0,58"
+part_sinistres,risques_divers,bna-assurances,BNA Assurances,2025,0.36,%,66,"0,36"
+part_sinistres,risques_divers,carte,CARTE Assurances,2024,13.12,%,66,"13,12"
+part_sinistres,risques_divers,carte,CARTE Assurances,2025,6.51,%,66,"6,51"
+part_sinistres,risques_divers,comar,COMAR,2024,27.36,%,66,"27,36"
+part_sinistres,risques_divers,comar,COMAR,2025,6.29,%,66,"6,29"
+part_sinistres,risques_divers,ctama,CTAMA,2024,2.02,%,66,"2,02"
+part_sinistres,risques_divers,ctama,CTAMA,2025,1.22,%,66,"1,22"
+part_sinistres,risques_divers,gat,GAT Assurances,2024,5.62,%,66,"5,62"
+part_sinistres,risques_divers,gat,GAT Assurances,2025,16.39,%,66,"16,39"
+part_sinistres,risques_divers,lloyd,Lloyd Assurances,2024,17.64,%,66,"17,64"
+part_sinistres,risques_divers,lloyd,Lloyd Assurances,2025,24.4,%,66,"24,40"
+part_sinistres,risques_divers,mae,MAE Assurances,2024,0.73,%,66,"0,73"
+part_sinistres,risques_divers,mae,MAE Assurances,2025,1.46,%,66,"1,46"
+part_sinistres,risques_divers,maghrebia,Maghrebia,2024,9.54,%,66,"9,54"
+part_sinistres,risques_divers,maghrebia,Maghrebia,2025,9.96,%,66,"9,96"
+part_sinistres,risques_divers,marche,Marché,2023,2.83,%,37,"2,83"
+part_sinistres,risques_divers,marche,Marché,2024,3.36,%,37,"3,36"
+part_sinistres,risques_divers,marche,Marché,2025,2.35,%,37,"2,35"
+part_sinistres,risques_divers,star,STAR,2024,9.72,%,66,"9,72"
+part_sinistres,risques_divers,star,STAR,2025,15.68,%,66,"15,68"
+part_sinistres,risques_divers,zitouna-takaful,Zitouna Takaful,2024,1.4,%,66,"1,40"
+part_sinistres,risques_divers,zitouna-takaful,Zitouna Takaful,2025,1.39,%,66,"1,39"
+primes_acquises,risques_divers,marche,Marché,2023,202.638,MD,67,"202,638"
+primes_acquises,risques_divers,marche,Marché,2024,207.828,MD,67,"207,828"
+primes_acquises,risques_divers,marche,Marché,2025,209.422,MD,67,"209,422"
+primes_acquises,risques_divers,marche,Marché,2025,209422372,DT,68,209 422 372
+primes_emises,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,2940422,DT,65,2 940 422
+primes_emises,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,2028053,DT,65,2 028 053
+primes_emises,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,3548044,DT,65,3 548 044
+primes_emises,risques_divers,astree,Astrée,2023,15684735,DT,65,15 684 735
+primes_emises,risques_divers,astree,Astrée,2024,14968963,DT,65,14 968 963
+primes_emises,risques_divers,astree,Astrée,2025,16163914,DT,65,16 163 914
+primes_emises,risques_divers,at-takafulia,At-Takafulia,2023,1634748,DT,65,1 634 748
+primes_emises,risques_divers,at-takafulia,At-Takafulia,2024,1891440,DT,65,1 891 440
+primes_emises,risques_divers,at-takafulia,At-Takafulia,2025,2079001,DT,65,2 079 001
+primes_emises,risques_divers,bh-assurance,BH Assurance,2023,6247887,DT,65,6 247 887
+primes_emises,risques_divers,bh-assurance,BH Assurance,2024,7577079,DT,65,7 577 079
+primes_emises,risques_divers,bh-assurance,BH Assurance,2025,7901700,DT,65,7 901 700
+primes_emises,risques_divers,biat-assurances,Assurances BIAT,2023,12196574,DT,65,12 196 574
+primes_emises,risques_divers,biat-assurances,Assurances BIAT,2024,16597060,DT,65,16 597 060
+primes_emises,risques_divers,biat-assurances,Assurances BIAT,2025,11790552,DT,65,11 790 552
+primes_emises,risques_divers,bna-assurances,BNA Assurances,2023,2076538,DT,65,2 076 538
+primes_emises,risques_divers,bna-assurances,BNA Assurances,2024,1654038,DT,65,1 654 038
+primes_emises,risques_divers,bna-assurances,BNA Assurances,2025,2858042,DT,65,2 858 042
+primes_emises,risques_divers,carte,CARTE Assurances,2023,41897698,DT,65,41 897 698
+primes_emises,risques_divers,carte,CARTE Assurances,2024,30437419,DT,65,30 437 419
+primes_emises,risques_divers,carte,CARTE Assurances,2025,30425540,DT,65,30 425 540
+primes_emises,risques_divers,comar,COMAR,2023,21880101,DT,65,21 880 101
+primes_emises,risques_divers,comar,COMAR,2024,22242298,DT,65,22 242 298
+primes_emises,risques_divers,comar,COMAR,2025,23829168,DT,65,23 829 168
+primes_emises,risques_divers,ctama,CTAMA,2023,9709703,DT,65,9 709 703
+primes_emises,risques_divers,ctama,CTAMA,2024,11643344,DT,65,11 643 344
+primes_emises,risques_divers,ctama,CTAMA,2025,4314773,DT,65,4 314 773
+primes_emises,risques_divers,gat,GAT Assurances,2023,14758463,DT,65,14 758 463
+primes_emises,risques_divers,gat,GAT Assurances,2024,15666555,DT,65,15 666 555
+primes_emises,risques_divers,gat,GAT Assurances,2025,16719104,DT,65,16 719 104
+primes_emises,risques_divers,lloyd,Lloyd Assurances,2023,31278567,DT,65,31 278 567
+primes_emises,risques_divers,lloyd,Lloyd Assurances,2024,31574311,DT,65,31 574 311
+primes_emises,risques_divers,lloyd,Lloyd Assurances,2025,32556194,DT,65,32 556 194
+primes_emises,risques_divers,mae,MAE Assurances,2023,7578793,DT,65,7 578 793
+primes_emises,risques_divers,mae,MAE Assurances,2024,8062863,DT,65,8 062 863
+primes_emises,risques_divers,mae,MAE Assurances,2025,9495548,DT,65,9 495 548
+primes_emises,risques_divers,maghrebia,Maghrebia,2023,20159492,DT,65,20 159 492
+primes_emises,risques_divers,maghrebia,Maghrebia,2024,21964558,DT,65,21 964 558
+primes_emises,risques_divers,maghrebia,Maghrebia,2025,23316100,DT,65,23 316 100
+primes_emises,risques_divers,marche,Marché,2023,210695895,DT,36,210 695 895
+primes_emises,risques_divers,marche,Marché,2023,210.696,MD,65,"210,696 MD"
+primes_emises,risques_divers,marche,Marché,2024,213917983,DT,36,213 917 983
+primes_emises,risques_divers,marche,Marché,2024,213.918,MD,65,"213,918 MD"
+primes_emises,risques_divers,marche,Marché,2025,218351415,DT,36,218 351 415
+primes_emises,risques_divers,marche,Marché,2025,218.351,MD,65,"218,351 MD"
+primes_emises,risques_divers,star,STAR,2023,15959827,DT,65,15 959 827
+primes_emises,risques_divers,star,STAR,2024,20146244,DT,65,20 146 244
+primes_emises,risques_divers,star,STAR,2025,24947554,DT,65,24 947 554
+primes_emises,risques_divers,zitouna-takaful,Zitouna Takaful,2023,6692347,DT,65,6 692 347
+primes_emises,risques_divers,zitouna-takaful,Zitouna Takaful,2024,7463758,DT,65,7 463 758
+primes_emises,risques_divers,zitouna-takaful,Zitouna Takaful,2025,8406181,DT,65,8 406 181
+ratio_sp_avec_frais,risques_divers,marche,Marché,2023,62.84,%,68,"62,84 %"
+ratio_sp_avec_frais,risques_divers,marche,Marché,2024,61.72,%,68,"61,72%"
+ratio_sp_avec_frais,risques_divers,marche,Marché,2025,68.18,%,68,"68,18 %"
+ratio_sp_hors_frais,risques_divers,marche,Marché,2023,32.84,%,67,"32,84 %"
+ratio_sp_hors_frais,risques_divers,marche,Marché,2024,29.16,%,67,"29,16 %"
+ratio_sp_hors_frais,risques_divers,marche,Marché,2025,25.98,%,67,"25,98 %"
+resultat_technique,risques_divers,marche,Marché,2023,42.088,MD,68,"42,088 MD"
+resultat_technique,risques_divers,marche,Marché,2024,27.632,MD,68,"27,632 MD"
+resultat_technique,risques_divers,marche,Marché,2025,13.45,MD,68,"13,450 MD"
+resultat_technique,risques_divers,marche,Marché,2025,6.42,%,68,"6,42 %"
+resultat_technique,risques_divers,marche,Marché,2025,13450423,DT,68,13 450 423
+sinistres_regles,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,330420,DT,66,330 420
+sinistres_regles,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,185632,DT,66,185 632
+sinistres_regles,risques_divers,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,378739,DT,66,378 739
+sinistres_regles,risques_divers,astree,Astrée,2023,3782048,DT,66,3 782 048
+sinistres_regles,risques_divers,astree,Astrée,2024,4879602,DT,66,4 879 602
+sinistres_regles,risques_divers,astree,Astrée,2025,4132064,DT,66,4 132 064
+sinistres_regles,risques_divers,at-takafulia,At-Takafulia,2023,175561,DT,66,175 561
+sinistres_regles,risques_divers,at-takafulia,At-Takafulia,2024,269461,DT,66,269 461
+sinistres_regles,risques_divers,at-takafulia,At-Takafulia,2025,198895,DT,66,198 895
+sinistres_regles,risques_divers,bh-assurance,BH Assurance,2023,1444089,DT,66,1 444 089
+sinistres_regles,risques_divers,bh-assurance,BH Assurance,2024,660117,DT,66,660 117
+sinistres_regles,risques_divers,bh-assurance,BH Assurance,2025,887641,DT,66,887 641
+sinistres_regles,risques_divers,biat-assurances,Assurances BIAT,2023,3460350,DT,66,3 460 350
+sinistres_regles,risques_divers,biat-assurances,Assurances BIAT,2024,3190709,DT,66,3 190 709
+sinistres_regles,risques_divers,biat-assurances,Assurances BIAT,2025,3449795,DT,66,3 449 795
+sinistres_regles,risques_divers,bna-assurances,BNA Assurances,2023,587743,DT,66,587 743
+sinistres_regles,risques_divers,bna-assurances,BNA Assurances,2024,436564,DT,66,436 564
+sinistres_regles,risques_divers,bna-assurances,BNA Assurances,2025,199063,DT,66,199 063
+sinistres_regles,risques_divers,carte,CARTE Assurances,2023,6797626,DT,66,6 797 626
+sinistres_regles,risques_divers,carte,CARTE Assurances,2024,9834201,DT,66,9 834 201
+sinistres_regles,risques_divers,carte,CARTE Assurances,2025,3602152,DT,66,3 602 152
+sinistres_regles,risques_divers,comar,COMAR,2023,3294054,DT,66,3 294 054
+sinistres_regles,risques_divers,comar,COMAR,2024,20503479,DT,66,20 503 479
+sinistres_regles,risques_divers,comar,COMAR,2025,3484194,DT,66,3 484 194
+sinistres_regles,risques_divers,ctama,CTAMA,2023,476964,DT,66,476 964
+sinistres_regles,risques_divers,ctama,CTAMA,2024,1511387,DT,66,1 511 387
+sinistres_regles,risques_divers,ctama,CTAMA,2025,676323,DT,66,676 323
+sinistres_regles,risques_divers,gat,GAT Assurances,2023,6217741,DT,66,6 217 741
+sinistres_regles,risques_divers,gat,GAT Assurances,2024,4210492,DT,66,4 210 492
+sinistres_regles,risques_divers,gat,GAT Assurances,2025,9070893,DT,66,9 070 893
+sinistres_regles,risques_divers,lloyd,Lloyd Assurances,2023,10570858,DT,66,10 570 858
+sinistres_regles,risques_divers,lloyd,Lloyd Assurances,2024,13215395,DT,66,13 215 395
+sinistres_regles,risques_divers,lloyd,Lloyd Assurances,2025,13506777,DT,66,13 506 777
+sinistres_regles,risques_divers,mae,MAE Assurances,2023,593037,DT,66,593 037
+sinistres_regles,risques_divers,mae,MAE Assurances,2024,549625,DT,66,549 625
+sinistres_regles,risques_divers,mae,MAE Assurances,2025,808244,DT,66,808 244
+sinistres_regles,risques_divers,maghrebia,Maghrebia,2023,5625816,DT,66,5 625 816
+sinistres_regles,risques_divers,maghrebia,Maghrebia,2024,7145304,DT,66,7 145 304
+sinistres_regles,risques_divers,maghrebia,Maghrebia,2025,5515858,DT,66,5 515 858
+sinistres_regles,risques_divers,marche,Marché,2023,52635261,DT,37,52 635 261
+sinistres_regles,risques_divers,marche,Marché,2023,52.635,MD,66,"52,635 MD"
+sinistres_regles,risques_divers,marche,Marché,2024,74929457,DT,37,74 929 457
+sinistres_regles,risques_divers,marche,Marché,2024,74.929,MD,66,"74,929 MD"
+sinistres_regles,risques_divers,marche,Marché,2025,55360669,DT,37,55 360 669
+sinistres_regles,risques_divers,marche,Marché,2025,55.361,MD,66,"55,361 MD"
+sinistres_regles,risques_divers,star,STAR,2023,8908667,DT,66,8 908 667
+sinistres_regles,risques_divers,star,STAR,2024,7286588,DT,66,7 286 588
+sinistres_regles,risques_divers,star,STAR,2025,8681115,DT,66,8 681 115
+sinistres_regles,risques_divers,zitouna-takaful,Zitouna Takaful,2023,370287,DT,66,370 287
+sinistres_regles,risques_divers,zitouna-takaful,Zitouna Takaful,2024,1050901,DT,66,1 050 901
+sinistres_regles,risques_divers,zitouna-takaful,Zitouna Takaful,2025,768916,DT,66,768 916
+concentration_top3,toutes,marche,Marché,2023,26.59,%,35,"26,59"
+concentration_top3,toutes,marche,Marché,2024,25.7,%,35,"25,70"
+concentration_top3,toutes,marche,Marché,2025,25.81,%,35,"25,81"
+frais_gestion,toutes,marche,Marché,2024,854.599,MD,6,"854,599 MD"
+frais_gestion,toutes,marche,Marché,2025,991.77,MD,6,"991,770 MD"
+part_de_marche,toutes,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,1.46,%,34,"1,46"
+part_de_marche,toutes,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,1.51,%,34,"1,51"
+part_de_marche,toutes,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,1.8,%,34,"1,80"
+part_de_marche,toutes,astree,Astrée,2023,6.93,%,34,"6,93"
+part_de_marche,toutes,astree,Astrée,2024,6.63,%,34,"6,63"
+part_de_marche,toutes,astree,Astrée,2025,6.55,%,34,"6,55"
+part_de_marche,toutes,at-takafulia,At-Takafulia,2023,1.48,%,34,"1,48"
+part_de_marche,toutes,at-takafulia,At-Takafulia,2024,1.81,%,34,"1,81"
+part_de_marche,toutes,at-takafulia,At-Takafulia,2025,1.77,%,34,"1,77"
+part_de_marche,toutes,attijari-assurances,Attijari Assurances,2023,3.89,%,34,"3,89"
+part_de_marche,toutes,attijari-assurances,Attijari Assurances,2024,3.73,%,34,"3,73"
+part_de_marche,toutes,attijari-assurances,Attijari Assurances,2025,3.97,%,34,"3,97"
+part_de_marche,toutes,bh-assurance,BH Assurance,2023,5.12,%,34,"5,12"
+part_de_marche,toutes,bh-assurance,BH Assurance,2024,5.23,%,34,"5,23"
+part_de_marche,toutes,bh-assurance,BH Assurance,2025,4.92,%,34,"4,92"
+part_de_marche,toutes,biat-assurances,Assurances BIAT,2023,7.07,%,34,"7,07"
+part_de_marche,toutes,biat-assurances,Assurances BIAT,2024,7.32,%,34,"7,32"
+part_de_marche,toutes,biat-assurances,Assurances BIAT,2025,7.5,%,34,"7,50"
+part_de_marche,toutes,bna-assurances,BNA Assurances,2023,4.87,%,34,"4,87"
+part_de_marche,toutes,bna-assurances,BNA Assurances,2024,4.56,%,34,"4,56"
+part_de_marche,toutes,bna-assurances,BNA Assurances,2025,4.48,%,34,"4,48"
+part_de_marche,toutes,carte,CARTE Assurances,2023,4.63,%,34,"4,63"
+part_de_marche,toutes,carte,CARTE Assurances,2024,4.55,%,34,"4,55"
+part_de_marche,toutes,carte,CARTE Assurances,2025,4.49,%,34,"4,49"
+part_de_marche,toutes,carte-vie,CARTE Vie,2023,2.64,%,34,"2,64"
+part_de_marche,toutes,carte-vie,CARTE Vie,2024,2.42,%,34,"2,42"
+part_de_marche,toutes,carte-vie,CARTE Vie,2025,2.4,%,34,"2,40"
+part_de_marche,toutes,comar,COMAR,2023,7.65,%,34,"7,65"
+part_de_marche,toutes,comar,COMAR,2024,7.09,%,34,"7,09"
+part_de_marche,toutes,comar,COMAR,2025,6.65,%,34,"6,65"
+part_de_marche,toutes,cotunace,COTUNACE,2023,0.37,%,34,"0,37"
+part_de_marche,toutes,cotunace,COTUNACE,2024,0.35,%,34,"0,35"
+part_de_marche,toutes,cotunace,COTUNACE,2025,0.34,%,34,"0,34"
+part_de_marche,toutes,ctama,CTAMA,2023,5.45,%,34,"5,45"
+part_de_marche,toutes,ctama,CTAMA,2024,5.42,%,34,"5,42"
+part_de_marche,toutes,ctama,CTAMA,2025,5.52,%,34,"5,52"
+part_de_marche,toutes,gat,GAT Assurances,2023,7.65,%,34,"7,65"
+part_de_marche,toutes,gat,GAT Assurances,2024,6.8,%,34,"6,80"
+part_de_marche,toutes,gat,GAT Assurances,2025,6.83,%,34,"6,83"
+part_de_marche,toutes,gat-vie,GAT Vie,2023,1.7,%,34,"1,70"
+part_de_marche,toutes,gat-vie,GAT Vie,2024,1.89,%,34,"1,89"
+part_de_marche,toutes,gat-vie,GAT Vie,2025,2.11,%,34,"2,11"
+part_de_marche,toutes,hayett,Hayett,2023,2.75,%,34,"2,75"
+part_de_marche,toutes,hayett,Hayett,2024,2.94,%,34,"2,94"
+part_de_marche,toutes,hayett,Hayett,2025,3.16,%,34,"3,16"
+part_de_marche,toutes,lloyd,Lloyd Assurances,2023,5.71,%,34,"5,71"
+part_de_marche,toutes,lloyd,Lloyd Assurances,2024,5.67,%,34,"5,67"
+part_de_marche,toutes,lloyd,Lloyd Assurances,2025,5.82,%,34,"5,82"
+part_de_marche,toutes,lloyd-vie,Lloyd Vie,2023,0.3,%,34,"0,30"
+part_de_marche,toutes,lloyd-vie,Lloyd Vie,2024,0.6,%,34,"0,60"
+part_de_marche,toutes,lloyd-vie,Lloyd Vie,2025,0.97,%,34,"0,97"
+part_de_marche,toutes,mae,MAE Assurances,2023,5.54,%,34,"5,54"
+part_de_marche,toutes,mae,MAE Assurances,2024,5.48,%,34,"5,48"
+part_de_marche,toutes,mae,MAE Assurances,2025,5.09,%,34,"5,09"
+part_de_marche,toutes,maghrebia,Maghrebia,2023,7.25,%,34,"7,25"
+part_de_marche,toutes,maghrebia,Maghrebia,2024,7.03,%,34,"7,03"
+part_de_marche,toutes,maghrebia,Maghrebia,2025,6.93,%,34,"6,93"
+part_de_marche,toutes,maghrebia-vie,Maghrebia Vie,2023,3.24,%,34,"3,24"
+part_de_marche,toutes,maghrebia-vie,Maghrebia Vie,2024,3.36,%,34,"3,36"
+part_de_marche,toutes,maghrebia-vie,Maghrebia Vie,2025,3.37,%,34,"3,37"
+part_de_marche,toutes,star,STAR,2023,11.29,%,34,"11,29"
+part_de_marche,toutes,star,STAR,2024,11.29,%,34,"11,29"
+part_de_marche,toutes,star,STAR,2025,11.38,%,34,"11,38"
+part_de_marche,toutes,uib-assurances,UIB Assurances,2024,1.02,%,34,"1,02"
+part_de_marche,toutes,uib-assurances,UIB Assurances,2025,0.25,%,34,"0,25"
+part_de_marche,toutes,zitouna-takaful,Zitouna Takaful,2023,3,%,34,"3,00"
+part_de_marche,toutes,zitouna-takaful,Zitouna Takaful,2024,3.3,%,34,"3,30"
+part_de_marche,toutes,zitouna-takaful,Zitouna Takaful,2025,3.7,%,34,"3,70"
+placements,toutes,marche,Marché,2024,10033.811,MD,6,"10 033,811 MD"
+placements,toutes,marche,Marché,2025,11152.683,MD,6,"11 152,683 MD"
+prime_par_habitant,toutes,marche,Marché,2023,287,DT,35,287 DT
+prime_par_habitant,toutes,marche,Marché,2024,320,DT,35,320 DT
+prime_par_habitant,toutes,marche,Marché,2025,354,DT,35,354 DT
+primes_emises,toutes,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,50207415,DT,34,50 207 415
+primes_emises,toutes,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,57733324,DT,34,57 733 324
+primes_emises,toutes,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,76250493,DT,34,76 250 493
+primes_emises,toutes,astree,Astrée,2023,238917382,DT,34,238 917 382
+primes_emises,toutes,astree,Astrée,2024,253411100,DT,34,253 411 100
+primes_emises,toutes,astree,Astrée,2025,277714869,DT,34,277 714 869
+primes_emises,toutes,at-takafulia,At-Takafulia,2023,51130773,DT,34,51 130 773
+primes_emises,toutes,at-takafulia,At-Takafulia,2024,69107409,DT,34,69 107 409
+primes_emises,toutes,at-takafulia,At-Takafulia,2025,75005931,DT,34,75 005 931
+primes_emises,toutes,attijari-assurances,Attijari Assurances,2023,133936267,DT,34,133 936 267
+primes_emises,toutes,attijari-assurances,Attijari Assurances,2024,142364241,DT,34,142 364 241
+primes_emises,toutes,attijari-assurances,Attijari Assurances,2025,168582816,DT,34,168 582 816
+primes_emises,toutes,bh-assurance,BH Assurance,2023,176569645,DT,34,176 569 645
+primes_emises,toutes,bh-assurance,BH Assurance,2024,199622813,DT,34,199 622 813
+primes_emises,toutes,bh-assurance,BH Assurance,2025,208711288,DT,34,208 711 288
+primes_emises,toutes,biat-assurances,Assurances BIAT,2023,243643350,DT,34,243 643 350
+primes_emises,toutes,biat-assurances,Assurances BIAT,2024,279570917,DT,34,279 570 917
+primes_emises,toutes,biat-assurances,Assurances BIAT,2025,318181523,DT,34,318 181 523
+primes_emises,toutes,bna-assurances,BNA Assurances,2023,167680984,DT,34,167 680 984
+primes_emises,toutes,bna-assurances,BNA Assurances,2024,174131449,DT,34,174 131 449
+primes_emises,toutes,bna-assurances,BNA Assurances,2025,190026686,DT,34,190 026 686
+primes_emises,toutes,carte,CARTE Assurances,2023,159654080,DT,34,159 654 080
+primes_emises,toutes,carte,CARTE Assurances,2024,173703726,DT,34,173 703 726
+primes_emises,toutes,carte,CARTE Assurances,2025,190616101,DT,34,190 616 101
+primes_emises,toutes,carte-vie,CARTE Vie,2023,90815718,DT,34,90 815 718
+primes_emises,toutes,carte-vie,CARTE Vie,2024,92326571,DT,34,92 326 571
+primes_emises,toutes,carte-vie,CARTE Vie,2025,101619682,DT,34,101 619 682
+primes_emises,toutes,comar,COMAR,2023,263638651,DT,34,263 638 651
+primes_emises,toutes,comar,COMAR,2024,270631794,DT,34,270 631 794
+primes_emises,toutes,comar,COMAR,2025,282257692,DT,34,282 257 692
+primes_emises,toutes,cotunace,COTUNACE,2023,12823217,DT,34,12 823 217
+primes_emises,toutes,cotunace,COTUNACE,2024,13428244,DT,34,13 428 244
+primes_emises,toutes,cotunace,COTUNACE,2025,14579683,DT,34,14 579 683
+primes_emises,toutes,ctama,CTAMA,2023,187709626,DT,34,187 709 626
+primes_emises,toutes,ctama,CTAMA,2024,207098344,DT,34,207 098 344
+primes_emises,toutes,ctama,CTAMA,2025,234039851,DT,34,234 039 851
+primes_emises,toutes,gat,GAT Assurances,2023,263760931,DT,34,263 760 931
+primes_emises,toutes,gat,GAT Assurances,2024,259771391,DT,34,259 771 391
+primes_emises,toutes,gat,GAT Assurances,2025,289904137,DT,34,289 904 137
+primes_emises,toutes,gat-vie,GAT Vie,2023,58703594,DT,34,58 703 594
+primes_emises,toutes,gat-vie,GAT Vie,2024,72354649,DT,34,72 354 649
+primes_emises,toutes,gat-vie,GAT Vie,2025,89649225,DT,34,89 649 225
+primes_emises,toutes,hayett,Hayett,2023,94739323,DT,34,94 739 323
+primes_emises,toutes,hayett,Hayett,2024,112349958,DT,34,112 349 958
+primes_emises,toutes,hayett,Hayett,2025,134206304,DT,34,134 206 304
+primes_emises,toutes,lloyd,Lloyd Assurances,2023,196724659,DT,34,196 724 659
+primes_emises,toutes,lloyd,Lloyd Assurances,2024,216433741,DT,34,216 433 741
+primes_emises,toutes,lloyd,Lloyd Assurances,2025,246778822,DT,34,246 778 822
+primes_emises,toutes,lloyd-vie,Lloyd Vie,2023,10368381,DT,34,10 368 381
+primes_emises,toutes,lloyd-vie,Lloyd Vie,2024,22783185,DT,34,22 783 185
+primes_emises,toutes,lloyd-vie,Lloyd Vie,2025,41165714,DT,34,41 165 714
+primes_emises,toutes,mae,MAE Assurances,2023,190952546,DT,34,190 952 546
+primes_emises,toutes,mae,MAE Assurances,2024,209496752,DT,34,209 496 752
+primes_emises,toutes,mae,MAE Assurances,2025,215884805,DT,34,215 884 805
+primes_emises,toutes,maghrebia,Maghrebia,2023,249971964,DT,34,249 971 964
+primes_emises,toutes,maghrebia,Maghrebia,2024,268629716,DT,34,268 629 716
+primes_emises,toutes,maghrebia,Maghrebia,2025,294047649,DT,34,294 047 649
+primes_emises,toutes,maghrebia-vie,Maghrebia Vie,2023,111592669,DT,34,111 592 669
+primes_emises,toutes,maghrebia-vie,Maghrebia Vie,2024,128371243,DT,34,128 371 243
+primes_emises,toutes,maghrebia-vie,Maghrebia Vie,2025,143039441,DT,34,143 039 441
+primes_emises,toutes,marche,Marché,2023,3445888426,DT,34,3 445 888 426
+primes_emises,toutes,marche,Marché,2024,3819.632,MD,6,"3 819,632 MD"
+primes_emises,toutes,marche,Marché,2024,3819632343,DT,34,3 819 632 343
+primes_emises,toutes,marche,Marché,2025,4242.598,MD,6,"4 242,598 MD"
+primes_emises,toutes,marche,Marché,2025,4242597614,DT,34,4 242 597 614
+primes_emises,toutes,star,STAR,2023,388870732,DT,34,388 870 732
+primes_emises,toutes,star,STAR,2024,431209545,DT,34,431 209 545
+primes_emises,toutes,star,STAR,2025,482755066,DT,34,482 755 066
+primes_emises,toutes,uib-assurances,UIB Assurances,2023,526,DT,34,526
+primes_emises,toutes,uib-assurances,UIB Assurances,2024,39016229,DT,34,39 016 229
+primes_emises,toutes,uib-assurances,UIB Assurances,2025,10422205,DT,34,10 422 205
+primes_emises,toutes,zitouna-takaful,Zitouna Takaful,2023,103475993,DT,34,103 475 993
+primes_emises,toutes,zitouna-takaful,Zitouna Takaful,2024,126086002,DT,34,126 086 002
+primes_emises,toutes,zitouna-takaful,Zitouna Takaful,2025,157157631,DT,34,157 157 631
+provisions_techniques,toutes,marche,Marché,2023,8105.462,MD,37,"8 105,462 MD"
+provisions_techniques,toutes,marche,Marché,2024,8860.244,MD,6,"8 860,244 MD"
+provisions_techniques,toutes,marche,Marché,2025,9757.283,MD,6,"9 757,283 MD"
+resultat_net,toutes,marche,Marché,2024,319.165,MD,6,"319,165 MD"
+resultat_net,toutes,marche,Marché,2025,404.295,MD,6,"404,295 MD"
+resultat_technique,toutes,marche,Marché,2024,338.657,MD,6,"338,657 MD"
+resultat_technique,toutes,marche,Marché,2025,424.434,MD,6,"424,434 MD"
+sinistres_regles,toutes,marche,Marché,2023,1856785182,DT,37,1 856 785 182
+sinistres_regles,toutes,marche,Marché,2024,2227.096,MD,6,"2 227 ,096 MD"
+sinistres_regles,toutes,marche,Marché,2024,2227095754,DT,37,2 227 095 754
+sinistres_regles,toutes,marche,Marché,2025,2355.501,MD,6,"2 355,501 MD"
+sinistres_regles,toutes,marche,Marché,2025,2355500590,DT,37,2 355 500 590
+taux_commissionnement,toutes,marche,Marché,2023,14.54,%,26,"14,54 %"
+taux_commissionnement,toutes,marche,Marché,2024,14.04,%,26,"14,04 %"
+taux_commissionnement,toutes,marche,Marché,2025,14.47,%,26,"14,47 %"
+taux_penetration,toutes,marche,Marché,2023,2.4,%,35,"2,40%"
+taux_penetration,toutes,marche,Marché,2024,2.45,%,35,"2,45%"
+taux_penetration,toutes,marche,Marché,2025,2.47,%,35,"2,47 %"
+charge_sinistres,transport,marche,Marché,2023,16.808,MD,59,"16,808"
+charge_sinistres,transport,marche,Marché,2024,19.742,MD,59,"19,742"
+charge_sinistres,transport,marche,Marché,2025,26.42,MD,59,"26,420"
+concentration_top3,transport,marche,Marché,2023,42.45,%,58,"42,45 %"
+concentration_top3,transport,marche,Marché,2024,39.42,%,58,"39,42 %"
+concentration_top3,transport,marche,Marché,2025,42.82,%,58,"42,82 %"
+croissance_primes,transport,marche,Marché,2023,4.17,%,57,"4,17"
+croissance_primes,transport,marche,Marché,2024,6.32,%,57,"6,32"
+croissance_primes,transport,marche,Marché,2025,-3.38,%,57,"-3,38"
+frais_gestion,transport,marche,Marché,2023,26.057,MD,59,"26,057 MD"
+frais_gestion,transport,marche,Marché,2023,24.45,%,59,"24,45 %"
+frais_gestion,transport,marche,Marché,2024,30.733,MD,59,"30,733 MD"
+frais_gestion,transport,marche,Marché,2024,27.6,%,59,"27,60 %"
+frais_gestion,transport,marche,Marché,2025,36.944,MD,59,"36,944 MD"
+frais_gestion,transport,marche,Marché,2025,33.71,%,59,"33,71 %"
+part_branche,transport,marche,Marché,2023,3.07,%,57,"3,07 %"
+part_branche,transport,marche,Marché,2024,2.95,%,57,"2,95 %"
+part_branche,transport,marche,Marché,2025,2.56,%,57,"2,56 %"
+part_de_marche,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,1.61,%,57,"1,61"
+part_de_marche,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,1.73,%,57,"1,73"
+part_de_marche,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,1.73,%,57,"1,73"
+part_de_marche,transport,astree,Astrée,2023,12.88,%,57,"12,88"
+part_de_marche,transport,astree,Astrée,2024,10.69,%,57,"10,69"
+part_de_marche,transport,astree,Astrée,2025,12.63,%,57,"12,63"
+part_de_marche,transport,at-takafulia,At-Takafulia,2023,1.56,%,57,"1,56"
+part_de_marche,transport,at-takafulia,At-Takafulia,2024,1.47,%,57,"1,47"
+part_de_marche,transport,at-takafulia,At-Takafulia,2025,1.17,%,57,"1,17"
+part_de_marche,transport,bh-assurance,BH Assurance,2023,4.83,%,57,"4,83"
+part_de_marche,transport,bh-assurance,BH Assurance,2024,5.35,%,57,"5,35"
+part_de_marche,transport,bh-assurance,BH Assurance,2025,5.53,%,57,"5,53"
+part_de_marche,transport,biat-assurances,Assurances BIAT,2023,7.76,%,57,"7,76"
+part_de_marche,transport,biat-assurances,Assurances BIAT,2024,8.76,%,57,"8,76"
+part_de_marche,transport,biat-assurances,Assurances BIAT,2025,4.17,%,57,"4,17"
+part_de_marche,transport,bna-assurances,BNA Assurances,2023,2.34,%,57,"2,34"
+part_de_marche,transport,bna-assurances,BNA Assurances,2024,2.07,%,57,"2,07"
+part_de_marche,transport,bna-assurances,BNA Assurances,2025,2.24,%,57,"2,24"
+part_de_marche,transport,carte,CARTE Assurances,2023,10.2,%,57,"10,20"
+part_de_marche,transport,carte,CARTE Assurances,2024,12.35,%,57,"12,35"
+part_de_marche,transport,carte,CARTE Assurances,2025,15.23,%,57,"15,23"
+part_de_marche,transport,comar,COMAR,2023,9.69,%,57,"9,69"
+part_de_marche,transport,comar,COMAR,2024,8.61,%,57,"8,61"
+part_de_marche,transport,comar,COMAR,2025,9.01,%,57,"9,01"
+part_de_marche,transport,ctama,CTAMA,2023,1.02,%,57,"1,02"
+part_de_marche,transport,ctama,CTAMA,2024,0.41,%,57,"0,41"
+part_de_marche,transport,ctama,CTAMA,2025,1.41,%,57,"1,41"
+part_de_marche,transport,gat,GAT Assurances,2023,16.62,%,57,"16,62"
+part_de_marche,transport,gat,GAT Assurances,2024,14.21,%,57,"14,21"
+part_de_marche,transport,gat,GAT Assurances,2025,14.09,%,57,"14,09"
+part_de_marche,transport,lloyd,Lloyd Assurances,2023,8.49,%,57,"8,49"
+part_de_marche,transport,lloyd,Lloyd Assurances,2024,11.55,%,57,"11,55"
+part_de_marche,transport,lloyd,Lloyd Assurances,2025,10.01,%,57,"10,01"
+part_de_marche,transport,mae,MAE Assurances,2023,3.08,%,57,"3,08"
+part_de_marche,transport,mae,MAE Assurances,2024,3.4,%,57,"3,40"
+part_de_marche,transport,mae,MAE Assurances,2025,3.37,%,57,"3,37"
+part_de_marche,transport,maghrebia,Maghrebia,2023,4.78,%,57,"4,78"
+part_de_marche,transport,maghrebia,Maghrebia,2024,4.47,%,57,"4,47"
+part_de_marche,transport,maghrebia,Maghrebia,2025,3.5,%,57,"3,50"
+part_de_marche,transport,star,STAR,2023,12.95,%,57,"12,95"
+part_de_marche,transport,star,STAR,2024,12.86,%,57,"12,86"
+part_de_marche,transport,star,STAR,2025,13.5,%,57,"13,50"
+part_de_marche,transport,zitouna-takaful,Zitouna Takaful,2023,2.19,%,57,"2,19"
+part_de_marche,transport,zitouna-takaful,Zitouna Takaful,2024,2.07,%,57,"2,07"
+part_de_marche,transport,zitouna-takaful,Zitouna Takaful,2025,2.4,%,57,"2,40"
+part_sinistres,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,2.49,%,58,"2,49"
+part_sinistres,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,4.48,%,58,"4,48"
+part_sinistres,transport,astree,Astrée,2024,10.54,%,58,"10,54"
+part_sinistres,transport,astree,Astrée,2025,7.18,%,58,"7,18"
+part_sinistres,transport,at-takafulia,At-Takafulia,2024,1.35,%,58,"1,35"
+part_sinistres,transport,at-takafulia,At-Takafulia,2025,1.78,%,58,"1,78"
+part_sinistres,transport,bh-assurance,BH Assurance,2024,3.59,%,58,"3,59"
+part_sinistres,transport,bh-assurance,BH Assurance,2025,6.85,%,58,"6,85"
+part_sinistres,transport,biat-assurances,Assurances BIAT,2024,7.74,%,58,"7,74"
+part_sinistres,transport,biat-assurances,Assurances BIAT,2025,4.17,%,58,"4,17"
+part_sinistres,transport,bna-assurances,BNA Assurances,2024,0.53,%,58,"0,53"
+part_sinistres,transport,bna-assurances,BNA Assurances,2025,-0.96,%,58,"-0,96"
+part_sinistres,transport,carte,CARTE Assurances,2024,29.64,%,58,"29,64"
+part_sinistres,transport,carte,CARTE Assurances,2025,11.44,%,58,"11,44"
+part_sinistres,transport,comar,COMAR,2024,-5.63,%,58,"-5,63"
+part_sinistres,transport,comar,COMAR,2025,9.78,%,58,"9,78"
+part_sinistres,transport,ctama,CTAMA,2024,0.51,%,58,"0,51"
+part_sinistres,transport,ctama,CTAMA,2025,0.23,%,58,"0,23"
+part_sinistres,transport,gat,GAT Assurances,2024,23.17,%,58,"23,17"
+part_sinistres,transport,gat,GAT Assurances,2025,18.81,%,58,"18,81"
+part_sinistres,transport,lloyd,Lloyd Assurances,2024,6.27,%,58,"6,27"
+part_sinistres,transport,lloyd,Lloyd Assurances,2025,14.4,%,58,"14,40"
+part_sinistres,transport,mae,MAE Assurances,2024,0.05,%,58,"0,05"
+part_sinistres,transport,mae,MAE Assurances,2025,0.12,%,58,"0,12"
+part_sinistres,transport,maghrebia,Maghrebia,2024,-1.18,%,58,"-1,18"
+part_sinistres,transport,maghrebia,Maghrebia,2025,8.35,%,58,"8,35"
+part_sinistres,transport,marche,Marché,2023,0.78,%,37,"0,78"
+part_sinistres,transport,marche,Marché,2024,0.97,%,37,"0,97"
+part_sinistres,transport,marche,Marché,2025,0.78,%,37,"0,78"
+part_sinistres,transport,star,STAR,2024,19.18,%,58,"19,18"
+part_sinistres,transport,star,STAR,2025,10.94,%,58,"10,94"
+part_sinistres,transport,zitouna-takaful,Zitouna Takaful,2024,1.74,%,58,"1,74"
+part_sinistres,transport,zitouna-takaful,Zitouna Takaful,2025,2.43,%,58,"2,43"
+primes_acquises,transport,marche,Marché,2023,106.575,MD,59,"106,575"
+primes_acquises,transport,marche,Marché,2024,111.349,MD,59,"111,349"
+primes_acquises,transport,marche,Marché,2025,109.588,MD,59,"109,588"
+primes_acquises,transport,marche,Marché,2025,109588286,DT,60,109 588 286
+primes_emises,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,1709643,DT,57,1 709 643
+primes_emises,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,1945827,DT,57,1 945 827
+primes_emises,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,1884970,DT,57,1 884 970
+primes_emises,transport,astree,Astrée,2023,13634640,DT,57,13 634 640
+primes_emises,transport,astree,Astrée,2024,12034945,DT,57,12 034 945
+primes_emises,transport,astree,Astrée,2025,13738309,DT,57,13 738 309
+primes_emises,transport,at-takafulia,At-Takafulia,2023,1651821,DT,57,1 651 821
+primes_emises,transport,at-takafulia,At-Takafulia,2024,1655611,DT,57,1 655 611
+primes_emises,transport,at-takafulia,At-Takafulia,2025,1271744,DT,57,1 271 744
+primes_emises,transport,bh-assurance,BH Assurance,2023,5111402,DT,57,5 111 402
+primes_emises,transport,bh-assurance,BH Assurance,2024,6020490,DT,57,6 020 490
+primes_emises,transport,bh-assurance,BH Assurance,2025,6019346,DT,57,6 019 346
+primes_emises,transport,biat-assurances,Assurances BIAT,2023,8222400,DT,57,8 222 400
+primes_emises,transport,biat-assurances,Assurances BIAT,2024,9865764,DT,57,9 865 764
+primes_emises,transport,biat-assurances,Assurances BIAT,2025,4538827,DT,57,4 538 827
+primes_emises,transport,bna-assurances,BNA Assurances,2023,2479999,DT,57,2 479 999
+primes_emises,transport,bna-assurances,BNA Assurances,2024,2328214,DT,57,2 328 214
+primes_emises,transport,bna-assurances,BNA Assurances,2025,2438803,DT,57,2 438 803
+primes_emises,transport,carte,CARTE Assurances,2023,10800139,DT,57,10 800 139
+primes_emises,transport,carte,CARTE Assurances,2024,13910881,DT,57,13 910 881
+primes_emises,transport,carte,CARTE Assurances,2025,16565029,DT,57,16 565 029
+primes_emises,transport,comar,COMAR,2023,10258516,DT,57,10 258 516
+primes_emises,transport,comar,COMAR,2024,9696934,DT,57,9 696 934
+primes_emises,transport,comar,COMAR,2025,9798500,DT,57,9 798 500
+primes_emises,transport,ctama,CTAMA,2023,1078244,DT,57,1 078 244
+primes_emises,transport,ctama,CTAMA,2024,456339,DT,57,456 339
+primes_emises,transport,ctama,CTAMA,2025,1531865,DT,57,1 531 865
+primes_emises,transport,gat,GAT Assurances,2023,17597701,DT,57,17 597 701
+primes_emises,transport,gat,GAT Assurances,2024,16000764,DT,57,16 000 764
+primes_emises,transport,gat,GAT Assurances,2025,15333581,DT,57,15 333 581
+primes_emises,transport,lloyd,Lloyd Assurances,2023,8987373,DT,57,8 987 373
+primes_emises,transport,lloyd,Lloyd Assurances,2024,13008091,DT,57,13 008 091
+primes_emises,transport,lloyd,Lloyd Assurances,2025,10890526,DT,57,10 890 526
+primes_emises,transport,mae,MAE Assurances,2023,3264905,DT,57,3 264 905
+primes_emises,transport,mae,MAE Assurances,2024,3823105,DT,57,3 823 105
+primes_emises,transport,mae,MAE Assurances,2025,3664168,DT,57,3 664 168
+primes_emises,transport,maghrebia,Maghrebia,2023,5061179,DT,57,5 061 179
+primes_emises,transport,maghrebia,Maghrebia,2024,5027756,DT,57,5 027 756
+primes_emises,transport,maghrebia,Maghrebia,2025,3810057,DT,57,3 810 057
+primes_emises,transport,marche,Marché,2023,105.898,MD,57,"105,898 MD"
+primes_emises,transport,marche,Marché,2023,105898481,DT,57,105 898 481
+primes_emises,transport,marche,Marché,2024,112.596,MD,57,"112,596 MD"
+primes_emises,transport,marche,Marché,2024,112595750,DT,57,112 595 750
+primes_emises,transport,marche,Marché,2025,108.79,MD,57,"108,790 MD"
+primes_emises,transport,marche,Marché,2025,108789958,DT,57,108 789 958
+primes_emises,transport,star,STAR,2023,13716935,DT,57,13 716 935
+primes_emises,transport,star,STAR,2024,14485340,DT,57,14 485 340
+primes_emises,transport,star,STAR,2025,14690371,DT,57,14 690 371
+primes_emises,transport,zitouna-takaful,Zitouna Takaful,2023,2323584,DT,57,2 323 584
+primes_emises,transport,zitouna-takaful,Zitouna Takaful,2024,2335689,DT,57,2 335 689
+primes_emises,transport,zitouna-takaful,Zitouna Takaful,2025,2613862,DT,57,2 613 862
+ratio_sp_avec_frais,transport,marche,Marché,2023,40.22,%,60,"40,22 %"
+ratio_sp_avec_frais,transport,marche,Marché,2024,45.33,%,60,"45,33 %"
+ratio_sp_avec_frais,transport,marche,Marché,2025,57.82,%,60,"57,82 %"
+ratio_sp_hors_frais,transport,marche,Marché,2023,15.77,%,59,"15,77 %"
+ratio_sp_hors_frais,transport,marche,Marché,2024,17.73,%,59,"17,73 %"
+ratio_sp_hors_frais,transport,marche,Marché,2025,24.11,%,59,"24,11 %"
+resultat_technique,transport,marche,Marché,2023,23.185,MD,60,"23,185 MD"
+resultat_technique,transport,marche,Marché,2024,5.964,MD,60,"5,964 MD"
+resultat_technique,transport,marche,Marché,2025,1.238,MD,60,"1,238 MD"
+resultat_technique,transport,marche,Marché,2025,1237858,DT,60,1 237 858
+sinistres_regles,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,91331,DT,58,91 331
+sinistres_regles,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,540927,DT,58,540 927
+sinistres_regles,transport,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,820065,DT,58,820 065
+sinistres_regles,transport,astree,Astrée,2023,1065076,DT,58,1 065 076
+sinistres_regles,transport,astree,Astrée,2024,2286399,DT,58,2 286 399
+sinistres_regles,transport,astree,Astrée,2025,1312571,DT,58,1 312 571
+sinistres_regles,transport,at-takafulia,At-Takafulia,2023,138605,DT,58,138 605
+sinistres_regles,transport,at-takafulia,At-Takafulia,2024,293158,DT,58,293 158
+sinistres_regles,transport,at-takafulia,At-Takafulia,2025,326429,DT,58,326 429
+sinistres_regles,transport,bh-assurance,BH Assurance,2023,1042543,DT,58,1 042 543
+sinistres_regles,transport,bh-assurance,BH Assurance,2024,779010,DT,58,779 010
+sinistres_regles,transport,bh-assurance,BH Assurance,2025,1252548,DT,58,1 252 548
+sinistres_regles,transport,biat-assurances,Assurances BIAT,2023,514162,DT,58,514 162
+sinistres_regles,transport,biat-assurances,Assurances BIAT,2024,1678799,DT,58,1 678 799
+sinistres_regles,transport,biat-assurances,Assurances BIAT,2025,762642,DT,58,762 642
+sinistres_regles,transport,bna-assurances,BNA Assurances,2023,416384,DT,58,416 384
+sinistres_regles,transport,bna-assurances,BNA Assurances,2024,116043,DT,58,116 043
+sinistres_regles,transport,bna-assurances,BNA Assurances,2025,-175844,DT,58,-175 844
+sinistres_regles,transport,carte,CARTE Assurances,2023,1149893,DT,58,1 149 893
+sinistres_regles,transport,carte,CARTE Assurances,2024,6431162,DT,58,6 431 162
+sinistres_regles,transport,carte,CARTE Assurances,2025,2091466,DT,58,2 091 466
+sinistres_regles,transport,comar,COMAR,2023,1857097,DT,58,1 857 097
+sinistres_regles,transport,comar,COMAR,2024,-1220883,DT,58,-1 220 883
+sinistres_regles,transport,comar,COMAR,2025,1788172,DT,58,1 788 172
+sinistres_regles,transport,ctama,CTAMA,2023,411514,DT,58,411 514
+sinistres_regles,transport,ctama,CTAMA,2024,109667,DT,58,109 667
+sinistres_regles,transport,ctama,CTAMA,2025,42155,DT,58,42 155
+sinistres_regles,transport,gat,GAT Assurances,2023,1036641,DT,58,1 036 641
+sinistres_regles,transport,gat,GAT Assurances,2024,5027380,DT,58,5 027 380
+sinistres_regles,transport,gat,GAT Assurances,2025,3439995,DT,58,3 439 995
+sinistres_regles,transport,lloyd,Lloyd Assurances,2023,2052624,DT,58,2 052 624
+sinistres_regles,transport,lloyd,Lloyd Assurances,2024,1361235,DT,58,1 361 235
+sinistres_regles,transport,lloyd,Lloyd Assurances,2025,2633984,DT,58,2 633 984
+sinistres_regles,transport,mae,MAE Assurances,2023,19952,DT,58,19 952
+sinistres_regles,transport,mae,MAE Assurances,2024,11205,DT,58,11 205
+sinistres_regles,transport,mae,MAE Assurances,2025,22172,DT,58,22 172
+sinistres_regles,transport,maghrebia,Maghrebia,2023,1833898,DT,58,1 833 898
+sinistres_regles,transport,maghrebia,Maghrebia,2024,-255890,DT,58,-255 890
+sinistres_regles,transport,maghrebia,Maghrebia,2025,1527550,DT,58,1 527 550
+sinistres_regles,transport,marche,Marché,2023,14.474,MD,58,"14,474 MD"
+sinistres_regles,transport,marche,Marché,2023,14474420,DT,58,14 474 420
+sinistres_regles,transport,marche,Marché,2024,21.696,MD,58,"21,696 MD"
+sinistres_regles,transport,marche,Marché,2024,21695769,DT,58,21 695 769
+sinistres_regles,transport,marche,Marché,2025,18.288,MD,58,"18,288 MD"
+sinistres_regles,transport,marche,Marché,2025,18288474,DT,58,18 288 474
+sinistres_regles,transport,star,STAR,2023,2809721,DT,58,2 809 721
+sinistres_regles,transport,star,STAR,2024,4160295,DT,58,4 160 295
+sinistres_regles,transport,star,STAR,2025,2000225,DT,58,2 000 225
+sinistres_regles,transport,zitouna-takaful,Zitouna Takaful,2023,34979,DT,58,34 979
+sinistres_regles,transport,zitouna-takaful,Zitouna Takaful,2024,377262,DT,58,377 262
+sinistres_regles,transport,zitouna-takaful,Zitouna Takaful,2025,444344,DT,58,444 344
+concentration_top3,vie,marche,Marché,2023,41.01,%,77,"41,01"
+concentration_top3,vie,marche,Marché,2024,38.28,%,77,"38,28"
+concentration_top3,vie,marche,Marché,2025,38.9,%,77,"38,90"
+croissance_primes,vie,marche,Marché,2023,5.74,%,76,"5,74"
+croissance_primes,vie,marche,Marché,2024,20.23,%,76,"20,23"
+croissance_primes,vie,marche,Marché,2025,16.4,%,76,"16,40"
+frais_gestion,vie,marche,Marché,2023,158.33,MD,78,"158,330 MD"
+frais_gestion,vie,marche,Marché,2023,16.58,%,78,"16,58%"
+frais_gestion,vie,marche,Marché,2024,168.983,MD,78,"168,983 MD"
+frais_gestion,vie,marche,Marché,2024,14.72,%,78,"14,72 %"
+frais_gestion,vie,marche,Marché,2025,196.243,MD,78,"196,243 MD"
+frais_gestion,vie,marche,Marché,2025,14.68,%,78,"14,68%"
+part_branche,vie,marche,Marché,2023,27.71,%,36,"27,71"
+part_branche,vie,marche,Marché,2024,30.06,%,36,"30,06"
+part_branche,vie,marche,Marché,2025,31.5,%,36,"31,50"
+part_de_marche,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,0.97,%,76,"0,97"
+part_de_marche,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,1.04,%,76,"1,04"
+part_de_marche,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,1.11,%,76,"1,11"
+part_de_marche,vie,astree,Astrée,2023,7.44,%,76,"7,44"
+part_de_marche,vie,astree,Astrée,2024,6.72,%,76,"6,72"
+part_de_marche,vie,astree,Astrée,2025,6.49,%,76,"6,49"
+part_de_marche,vie,at-takafulia,At-Takafulia,2023,1.29,%,76,"1,29"
+part_de_marche,vie,at-takafulia,At-Takafulia,2024,2.5,%,76,"2,50"
+part_de_marche,vie,at-takafulia,At-Takafulia,2025,2.19,%,76,"2,19"
+part_de_marche,vie,attijari-assurances,Attijari Assurances,2023,14.02,%,76,"14,02"
+part_de_marche,vie,attijari-assurances,Attijari Assurances,2024,12.4,%,76,"12,40"
+part_de_marche,vie,attijari-assurances,Attijari Assurances,2025,12.61,%,76,"12,61"
+part_de_marche,vie,bh-assurance,BH Assurance,2023,7.69,%,76,"7,69"
+part_de_marche,vie,bh-assurance,BH Assurance,2024,7.72,%,76,"7,72"
+part_de_marche,vie,bh-assurance,BH Assurance,2025,6.6,%,76,"6,60"
+part_de_marche,vie,biat-assurances,Assurances BIAT,2023,15.31,%,76,"15,31"
+part_de_marche,vie,biat-assurances,Assurances BIAT,2024,14.7,%,76,"14,70"
+part_de_marche,vie,biat-assurances,Assurances BIAT,2025,15.59,%,76,"15,59"
+part_de_marche,vie,bna-assurances,BNA Assurances,2023,2.29,%,76,"2,29"
+part_de_marche,vie,bna-assurances,BNA Assurances,2024,2.39,%,76,"2,39"
+part_de_marche,vie,bna-assurances,BNA Assurances,2025,3.27,%,76,"3,27"
+part_de_marche,vie,carte-vie,CARTE Vie,2023,9.51,%,76,"9,51"
+part_de_marche,vie,carte-vie,CARTE Vie,2024,8.04,%,76,"8,04"
+part_de_marche,vie,carte-vie,CARTE Vie,2025,7.6,%,76,"7,60"
+part_de_marche,vie,comar,COMAR,2023,0.76,%,76,"0,76"
+part_de_marche,vie,comar,COMAR,2024,0.69,%,76,"0,69"
+part_de_marche,vie,comar,COMAR,2025,0.67,%,76,"0,67"
+part_de_marche,vie,ctama,CTAMA,2023,1.73,%,76,"1,73"
+part_de_marche,vie,ctama,CTAMA,2024,1.41,%,76,"1,41"
+part_de_marche,vie,ctama,CTAMA,2025,1.2,%,76,"1,20"
+part_de_marche,vie,gat,GAT Assurances,2023,0.49,%,76,"0,49"
+part_de_marche,vie,gat,GAT Assurances,2024,0.26,%,76,"0,26"
+part_de_marche,vie,gat,GAT Assurances,2025,0.28,%,76,"0,28"
+part_de_marche,vie,gat-vie,GAT Vie,2023,6.15,%,76,"6,15"
+part_de_marche,vie,gat-vie,GAT Vie,2024,6.3,%,76,"6,30"
+part_de_marche,vie,gat-vie,GAT Vie,2025,6.71,%,76,"6,71"
+part_de_marche,vie,hayett,Hayett,2023,9.92,%,76,"9,92"
+part_de_marche,vie,hayett,Hayett,2024,9.78,%,76,"9,78"
+part_de_marche,vie,hayett,Hayett,2025,10.04,%,76,"10,04"
+part_de_marche,vie,lloyd,Lloyd Assurances,2023,0.25,%,76,"0,25"
+part_de_marche,vie,lloyd,Lloyd Assurances,2024,0.21,%,76,"0,21"
+part_de_marche,vie,lloyd,Lloyd Assurances,2025,0.22,%,76,"0,22"
+part_de_marche,vie,lloyd-vie,Lloyd Vie,2023,1.09,%,76,"1,09"
+part_de_marche,vie,lloyd-vie,Lloyd Vie,2024,1.98,%,76,"1,98"
+part_de_marche,vie,lloyd-vie,Lloyd Vie,2025,3.08,%,76,"3,08"
+part_de_marche,vie,mae,MAE Assurances,2023,1.74,%,76,"1,74"
+part_de_marche,vie,mae,MAE Assurances,2024,1.48,%,76,"1,48"
+part_de_marche,vie,mae,MAE Assurances,2025,1.28,%,76,"1,28"
+part_de_marche,vie,maghrebia-vie,Maghrebia Vie,2023,11.68,%,76,"11,68"
+part_de_marche,vie,maghrebia-vie,Maghrebia Vie,2024,11.18,%,76,"11,18"
+part_de_marche,vie,maghrebia-vie,Maghrebia Vie,2025,10.7,%,76,"10,70"
+part_de_marche,vie,star,STAR,2023,4.46,%,76,"4,46"
+part_de_marche,vie,star,STAR,2024,4.74,%,76,"4,74"
+part_de_marche,vie,star,STAR,2025,4.92,%,76,"4,92"
+part_de_marche,vie,uib-assurances,UIB Assurances,2024,3.4,%,76,"3,40"
+part_de_marche,vie,uib-assurances,UIB Assurances,2025,0.78,%,76,"0,78"
+part_de_marche,vie,zitouna-takaful,Zitouna Takaful,2023,3.21,%,76,"3,21"
+part_de_marche,vie,zitouna-takaful,Zitouna Takaful,2024,3.04,%,76,"3,04"
+part_de_marche,vie,zitouna-takaful,Zitouna Takaful,2025,4.62,%,76,"4,62"
+part_sinistres,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,0.43,%,77,"0,43"
+part_sinistres,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,0.69,%,77,"0,69"
+part_sinistres,vie,astree,Astrée,2024,28.93,%,77,"28,93"
+part_sinistres,vie,astree,Astrée,2025,7.58,%,77,"7,58"
+part_sinistres,vie,at-takafulia,At-Takafulia,2024,0.27,%,77,"0,27"
+part_sinistres,vie,at-takafulia,At-Takafulia,2025,0.64,%,77,"0,64"
+part_sinistres,vie,attijari-assurances,Attijari Assurances,2024,15.94,%,77,"15,94"
+part_sinistres,vie,attijari-assurances,Attijari Assurances,2025,17.76,%,77,"17,76"
+part_sinistres,vie,bh-assurance,BH Assurance,2024,5.36,%,77,"5,36"
+part_sinistres,vie,bh-assurance,BH Assurance,2025,8.72,%,77,"8,72"
+part_sinistres,vie,biat-assurances,Assurances BIAT,2024,8.1,%,77,"8,10"
+part_sinistres,vie,biat-assurances,Assurances BIAT,2025,9.5,%,77,"9,50"
+part_sinistres,vie,bna-assurances,BNA Assurances,2024,1.81,%,77,"1,81"
+part_sinistres,vie,bna-assurances,BNA Assurances,2025,1.86,%,77,"1,86"
+part_sinistres,vie,carte-vie,CARTE Vie,2024,6.26,%,77,"6,26"
+part_sinistres,vie,carte-vie,CARTE Vie,2025,7.09,%,77,"7,09"
+part_sinistres,vie,comar,COMAR,2024,0.26,%,77,"0,26"
+part_sinistres,vie,comar,COMAR,2025,0.3,%,77,"0,30"
+part_sinistres,vie,ctama,CTAMA,2024,2.42,%,77,"2,42"
+part_sinistres,vie,ctama,CTAMA,2025,2.71,%,77,"2,71"
+part_sinistres,vie,gat,GAT Assurances,2024,0.33,%,77,"0,33"
+part_sinistres,vie,gat,GAT Assurances,2025,0.33,%,77,"0,33"
+part_sinistres,vie,gat-vie,GAT Vie,2024,4.71,%,77,"4,71"
+part_sinistres,vie,gat-vie,GAT Vie,2025,9.19,%,77,"9,19"
+part_sinistres,vie,hayett,Hayett,2024,8.74,%,77,"8,74"
+part_sinistres,vie,hayett,Hayett,2025,11.3,%,77,"11,30"
+part_sinistres,vie,lloyd,Lloyd Assurances,2024,0.11,%,77,"0,11"
+part_sinistres,vie,lloyd,Lloyd Assurances,2025,0.2,%,77,"0,20"
+part_sinistres,vie,lloyd-vie,Lloyd Vie,2024,0.96,%,77,"0,96"
+part_sinistres,vie,lloyd-vie,Lloyd Vie,2025,1.41,%,77,"1,41"
+part_sinistres,vie,mae,MAE Assurances,2024,0.43,%,77,"0,43"
+part_sinistres,vie,mae,MAE Assurances,2025,0.57,%,77,"0,57"
+part_sinistres,vie,maghrebia-vie,Maghrebia Vie,2024,11.23,%,77,"11,23"
+part_sinistres,vie,maghrebia-vie,Maghrebia Vie,2025,12.62,%,77,"12,62"
+part_sinistres,vie,marche,Marché,2023,18.15,%,37,"18,15"
+part_sinistres,vie,marche,Marché,2024,25.41,%,37,"25,41"
+part_sinistres,vie,marche,Marché,2025,24.23,%,37,"24,23"
+part_sinistres,vie,star,STAR,2024,2.47,%,77,"2,47"
+part_sinistres,vie,star,STAR,2025,3.79,%,77,"3,79"
+part_sinistres,vie,uib-assurances,UIB Assurances,2024,0.13,%,77,"0,13"
+part_sinistres,vie,uib-assurances,UIB Assurances,2025,0.51,%,77,"0,51"
+part_sinistres,vie,zitouna-takaful,Zitouna Takaful,2024,1.1,%,77,"1,10"
+part_sinistres,vie,zitouna-takaful,Zitouna Takaful,2025,3.23,%,77,"3,23"
+prime_par_habitant,vie,marche,Marché,2023,79,DT,35,79 DT
+prime_par_habitant,vie,marche,Marché,2024,97,DT,35,97 DT
+prime_par_habitant,vie,marche,Marché,2025,112,DT,35,112 DT
+primes_acquises,vie,marche,Marché,2025,1336459297,DT,79,1 336 459 297
+primes_emises,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,9260060,DT,76,9 260 060
+primes_emises,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,11891047,DT,76,11 891 047
+primes_emises,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,14854317,DT,76,14 854 317
+primes_emises,vie,astree,Astrée,2023,71047193,DT,76,71 047 193
+primes_emises,vie,astree,Astrée,2024,77194873,DT,76,77 194 873
+primes_emises,vie,astree,Astrée,2025,86777149,DT,76,86 777 149
+primes_emises,vie,at-takafulia,At-Takafulia,2023,12364927,DT,76,12 364 927
+primes_emises,vie,at-takafulia,At-Takafulia,2024,28711500,DT,76,28 711 500
+primes_emises,vie,at-takafulia,At-Takafulia,2025,29315258,DT,76,29 315 258
+primes_emises,vie,attijari-assurances,Attijari Assurances,2023,133936267,DT,76,133 936 267
+primes_emises,vie,attijari-assurances,Attijari Assurances,2024,142364241,DT,76,142 364 241
+primes_emises,vie,attijari-assurances,Attijari Assurances,2025,168582816,DT,76,168 582 816
+primes_emises,vie,bh-assurance,BH Assurance,2023,73399176,DT,76,73 399 176
+primes_emises,vie,bh-assurance,BH Assurance,2024,88651909,DT,76,88 651 909
+primes_emises,vie,bh-assurance,BH Assurance,2025,88233532,DT,76,88 233 532
+primes_emises,vie,biat-assurances,Assurances BIAT,2023,146257601,DT,76,146 257 601
+primes_emises,vie,biat-assurances,Assurances BIAT,2024,168830836,DT,76,168 830 836
+primes_emises,vie,biat-assurances,Assurances BIAT,2025,208416161,DT,76,208 416 161
+primes_emises,vie,bna-assurances,BNA Assurances,2023,21857717,DT,76,21 857 717
+primes_emises,vie,bna-assurances,BNA Assurances,2024,27467792,DT,76,27 467 792
+primes_emises,vie,bna-assurances,BNA Assurances,2025,43762588,DT,76,43 762 588
+primes_emises,vie,carte-vie,CARTE Vie,2023,90815718,DT,76,90 815 718
+primes_emises,vie,carte-vie,CARTE Vie,2024,92326571,DT,76,92 326 571
+primes_emises,vie,carte-vie,CARTE Vie,2025,101619682,DT,76,101 619 682
+primes_emises,vie,comar,COMAR,2023,7300469,DT,76,7 300 469
+primes_emises,vie,comar,COMAR,2024,7945517,DT,76,7 945 517
+primes_emises,vie,comar,COMAR,2025,8911710,DT,76,8 911 710
+primes_emises,vie,ctama,CTAMA,2023,16495752,DT,76,16 495 752
+primes_emises,vie,ctama,CTAMA,2024,16134704,DT,76,16 134 704
+primes_emises,vie,ctama,CTAMA,2025,16050810,DT,76,16 050 810
+primes_emises,vie,gat,GAT Assurances,2023,4652574,DT,76,4 652 574
+primes_emises,vie,gat,GAT Assurances,2024,2962630,DT,76,2 962 630
+primes_emises,vie,gat,GAT Assurances,2025,3797616,DT,76,3 797 616
+primes_emises,vie,gat-vie,GAT Vie,2023,58703594,DT,76,58 703 594
+primes_emises,vie,gat-vie,GAT Vie,2024,72354649,DT,76,72 354 649
+primes_emises,vie,gat-vie,GAT Vie,2025,89649225,DT,76,89 649 225
+primes_emises,vie,hayett,Hayett,2023,94739323,DT,76,94 739 323
+primes_emises,vie,hayett,Hayett,2024,112349958,DT,76,112 349 958
+primes_emises,vie,hayett,Hayett,2025,134206304,DT,76,134 206 304
+primes_emises,vie,lloyd,Lloyd Assurances,2023,2357316,DT,76,2 357 316
+primes_emises,vie,lloyd,Lloyd Assurances,2024,2463778,DT,76,2 463 778
+primes_emises,vie,lloyd,Lloyd Assurances,2025,2989760,DT,76,2 989 760
+primes_emises,vie,lloyd-vie,Lloyd Vie,2023,10368381,DT,76,10 368 381
+primes_emises,vie,lloyd-vie,Lloyd Vie,2024,22783185,DT,76,22 783 185
+primes_emises,vie,lloyd-vie,Lloyd Vie,2025,41165714,DT,76,41 165 714
+primes_emises,vie,mae,MAE Assurances,2023,16594796,DT,76,16 594 796
+primes_emises,vie,mae,MAE Assurances,2024,17034657,DT,76,17 034 657
+primes_emises,vie,mae,MAE Assurances,2025,17161452,DT,76,17 161 452
+primes_emises,vie,maghrebia-vie,Maghrebia Vie,2023,111592669,DT,76,111 592 669
+primes_emises,vie,maghrebia-vie,Maghrebia Vie,2024,128371243,DT,76,128 371 243
+primes_emises,vie,maghrebia-vie,Maghrebia Vie,2025,143039441,DT,76,143 039 441
+primes_emises,vie,marche,Marché,2023,955018389,DT,36,955 018 389
+primes_emises,vie,marche,Marché,2023,955.018,MD,44,"955,018 MD"
+primes_emises,vie,marche,Marché,2024,1148186491,DT,36,1 148 186 491
+primes_emises,vie,marche,Marché,2024,1148.186,MD,44,"1 148,186 MD"
+primes_emises,vie,marche,Marché,2025,1336459297,DT,36,1 336 459 297
+primes_emises,vie,marche,Marché,2025,1336.459,MD,44,"1 336,459 MD"
+primes_emises,vie,star,STAR,2023,42593745,DT,76,42 593 745
+primes_emises,vie,star,STAR,2024,54434452,DT,76,54 434 452
+primes_emises,vie,star,STAR,2025,65808795,DT,76,65 808 795
+primes_emises,vie,uib-assurances,UIB Assurances,2023,526,DT,76,526
+primes_emises,vie,uib-assurances,UIB Assurances,2024,39016229,DT,76,39 016 229
+primes_emises,vie,uib-assurances,UIB Assurances,2025,10422205,DT,76,10 422 205
+primes_emises,vie,zitouna-takaful,Zitouna Takaful,2023,30680585,DT,76,30 680 585
+primes_emises,vie,zitouna-takaful,Zitouna Takaful,2024,34896720,DT,76,34 896 720
+primes_emises,vie,zitouna-takaful,Zitouna Takaful,2025,61694762,DT,76,61 694 762
+provisions_techniques,vie,marche,Marché,2023,3647.683,MD,78,"3 647,683 MD"
+provisions_techniques,vie,marche,Marché,2024,4199.404,MD,78,"4 199,404 MD"
+provisions_techniques,vie,marche,Marché,2025,4932.617,MD,78,"4 932,617 MD"
+resultat_technique,vie,marche,Marché,2023,148.553,MD,79,"148,553 MD"
+resultat_technique,vie,marche,Marché,2024,149.103,MD,79,"149,103 MD"
+resultat_technique,vie,marche,Marché,2025,169.932,MD,79,"169,932 MD"
+resultat_technique,vie,marche,Marché,2025,169931686,DT,79,169 931 686
+sinistres_regles,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2023,2352161,DT,77,2 352 161
+sinistres_regles,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2024,2416738,DT,77,2 416 738
+sinistres_regles,vie,al-baraka-assurances,Al Baraka Assurances (ex-El Amana Takaful),2025,3949126,DT,77,3 949 126
+sinistres_regles,vie,astree,Astrée,2023,34088799,DT,77,34 088 799
+sinistres_regles,vie,astree,Astrée,2024,163680855,DT,77,163 680 855
+sinistres_regles,vie,astree,Astrée,2025,43283588,DT,77,43 283 588
+sinistres_regles,vie,at-takafulia,At-Takafulia,2023,831629,DT,77,831 629
+sinistres_regles,vie,at-takafulia,At-Takafulia,2024,1552498,DT,77,1 552 498
+sinistres_regles,vie,at-takafulia,At-Takafulia,2025,3653654,DT,77,3 653 654
+sinistres_regles,vie,attijari-assurances,Attijari Assurances,2023,53000096,DT,77,53 000 096
+sinistres_regles,vie,attijari-assurances,Attijari Assurances,2024,90173303,DT,77,90 173 303
+sinistres_regles,vie,attijari-assurances,Attijari Assurances,2025,101370879,DT,77,101 370 879
+sinistres_regles,vie,bh-assurance,BH Assurance,2023,22011512,DT,77,22 011 512
+sinistres_regles,vie,bh-assurance,BH Assurance,2024,30332331,DT,77,30 332 331
+sinistres_regles,vie,bh-assurance,BH Assurance,2025,49803406,DT,77,49 803 406
+sinistres_regles,vie,biat-assurances,Assurances BIAT,2023,42298641,DT,77,42 298 641
+sinistres_regles,vie,biat-assurances,Assurances BIAT,2024,45852318,DT,77,45 852 318
+sinistres_regles,vie,biat-assurances,Assurances BIAT,2025,54215387,DT,77,54 215 387
+sinistres_regles,vie,bna-assurances,BNA Assurances,2023,7944399,DT,77,7 944 399
+sinistres_regles,vie,bna-assurances,BNA Assurances,2024,10237947,DT,77,10 237 947
+sinistres_regles,vie,bna-assurances,BNA Assurances,2025,10633706,DT,77,10 633 706
+sinistres_regles,vie,carte-vie,CARTE Vie,2023,31753755,DT,77,31 753 755
+sinistres_regles,vie,carte-vie,CARTE Vie,2024,35445988,DT,77,35 445 988
+sinistres_regles,vie,carte-vie,CARTE Vie,2025,40474284,DT,77,40 474 284
+sinistres_regles,vie,comar,COMAR,2023,2013535,DT,77,2 013 535
+sinistres_regles,vie,comar,COMAR,2024,1455698,DT,77,1 455 698
+sinistres_regles,vie,comar,COMAR,2025,1692183,DT,77,1 692 183
+sinistres_regles,vie,ctama,CTAMA,2023,11332383,DT,77,11 332 383
+sinistres_regles,vie,ctama,CTAMA,2024,13683334,DT,77,13 683 334
+sinistres_regles,vie,ctama,CTAMA,2025,15476695,DT,77,15 476 695
+sinistres_regles,vie,gat,GAT Assurances,2023,1766006,DT,77,1 766 006
+sinistres_regles,vie,gat,GAT Assurances,2024,1891690,DT,77,1 891 690
+sinistres_regles,vie,gat,GAT Assurances,2025,1891265,DT,77,1 891 265
+sinistres_regles,vie,gat-vie,GAT Vie,2023,17791453,DT,77,17 791 453
+sinistres_regles,vie,gat-vie,GAT Vie,2024,26622549,DT,77,26 622 549
+sinistres_regles,vie,gat-vie,GAT Vie,2025,52487712,DT,77,52 487 712
+sinistres_regles,vie,hayett,Hayett,2023,38727599,DT,77,38 727 599
+sinistres_regles,vie,hayett,Hayett,2024,49466399,DT,77,49 466 399
+sinistres_regles,vie,hayett,Hayett,2025,64530849,DT,77,64 530 849
+sinistres_regles,vie,lloyd,Lloyd Assurances,2023,578980,DT,77,578 980
+sinistres_regles,vie,lloyd,Lloyd Assurances,2024,627964,DT,77,627 964
+sinistres_regles,vie,lloyd,Lloyd Assurances,2025,1115347,DT,77,1 115 347
+sinistres_regles,vie,lloyd-vie,Lloyd Vie,2023,4540225,DT,77,4 540 225
+sinistres_regles,vie,lloyd-vie,Lloyd Vie,2024,5441975,DT,77,5 441 975
+sinistres_regles,vie,lloyd-vie,Lloyd Vie,2025,8056881,DT,77,8 056 881
+sinistres_regles,vie,mae,MAE Assurances,2023,2886094,DT,77,2 886 094
+sinistres_regles,vie,mae,MAE Assurances,2024,2439901,DT,77,2 439 901
+sinistres_regles,vie,mae,MAE Assurances,2025,3231848,DT,77,3 231 848
+sinistres_regles,vie,maghrebia-vie,Maghrebia Vie,2023,45643354,DT,77,45 643 354
+sinistres_regles,vie,maghrebia-vie,Maghrebia Vie,2024,63561444,DT,77,63 561 444
+sinistres_regles,vie,maghrebia-vie,Maghrebia Vie,2025,72053109,DT,77,72 053 109
+sinistres_regles,vie,marche,Marché,2023,336998146,DT,37,336 998 146
+sinistres_regles,vie,marche,Marché,2023,336.998,MD,44,"336,998 MD"
+sinistres_regles,vie,marche,Marché,2024,565826111,DT,37,565 826 111
+sinistres_regles,vie,marche,Marché,2024,565.826,MD,44,"565,826MD"
+sinistres_regles,vie,marche,Marché,2025,570855164,DT,37,570 855 164
+sinistres_regles,vie,marche,Marché,2025,570.855,MD,44,"570,855 MD"
+sinistres_regles,vie,star,STAR,2023,14623793,DT,77,14 623 793
+sinistres_regles,vie,star,STAR,2024,14001264,DT,77,14 001 264
+sinistres_regles,vie,star,STAR,2025,21607513,DT,77,21 607 513
+sinistres_regles,vie,uib-assurances,UIB Assurances,2023,79643,DT,77,79 643
+sinistres_regles,vie,uib-assurances,UIB Assurances,2024,742774,DT,77,742 774
+sinistres_regles,vie,uib-assurances,UIB Assurances,2025,2912633,DT,77,2 912 633
+sinistres_regles,vie,zitouna-takaful,Zitouna Takaful,2023,2734089,DT,77,2 734 089
+sinistres_regles,vie,zitouna-takaful,Zitouna Takaful,2024,6199141,DT,77,6 199 141
+sinistres_regles,vie,zitouna-takaful,Zitouna Takaful,2025,18415099,DT,77,18 415 099
