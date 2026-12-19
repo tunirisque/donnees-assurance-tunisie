@@ -1,0 +1,197 @@
+﻿branche,branche_libelle,serie,annee,valeur,unite,rapport_exercice,page,texte_source,source_url,nb_editions,revision
+incendie,Incendie,charge_sinistres,2018,92.566,MD,2020,63,"92,566",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+incendie,Incendie,charge_sinistres,2019,84.316,MD,2021,63,"84,316",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+incendie,Incendie,charge_sinistres,2020,101.704,MD,2022,63,"101,704",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+incendie,Incendie,charge_sinistres,2021,175.948,MD,2023,63,"175,948",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+incendie,Incendie,charge_sinistres,2022,73.295,MD,2024,63,"73,295",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+incendie,Incendie,charge_sinistres,2023,132.119,MD,2025,63,"132,119",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+incendie,Incendie,charge_sinistres,2024,71.033,MD,2025,63,"71,033",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+incendie,Incendie,charge_sinistres,2025,83.453,MD,2025,63,"83,453",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+incendie,Incendie,frais_gestion,2018,38.183,MD,2020,63,"38,183 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+incendie,Incendie,frais_gestion,2020,44.458,MD,2022,63,"44,458 MD",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+incendie,Incendie,frais_gestion,2021,44.457,MD,2023,63,"44,457 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+incendie,Incendie,frais_gestion,2022,50.321,MD,2024,63,"50,321 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+incendie,Incendie,frais_gestion,2023,52.113,MD,2025,63,"52,113 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+incendie,Incendie,frais_gestion,2024,56.094,MD,2025,63,"56,094 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+incendie,Incendie,frais_gestion,2025,67.234,MD,2025,63,"67,234 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+incendie,Incendie,primes_acquises,2018,132.729,MD,2020,63,"132,729",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+incendie,Incendie,primes_acquises,2019,137.371,MD,2021,63,"137,371",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+incendie,Incendie,primes_acquises,2020,145.203,MD,2022,63,"145,203",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+incendie,Incendie,primes_acquises,2021,154.583,MD,2023,63,"154,583",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+incendie,Incendie,primes_acquises,2022,170.572,MD,2024,63,"170,572",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+incendie,Incendie,primes_acquises,2023,187.824,MD,2025,63,"187,824",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+incendie,Incendie,primes_acquises,2024,203.568,MD,2025,63,"203,568",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+incendie,Incendie,primes_acquises,2025,219.416,MD,2025,63,"219,416",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+incendie,Incendie,primes_emises,2018,137.083,MD,2020,61,"137,083 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+incendie,Incendie,primes_emises,2019,135.404,MD,2021,61,"135,404 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+incendie,Incendie,primes_emises,2020,145.823,MD,2022,61,"145,823 MD",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+incendie,Incendie,primes_emises,2021,161.827,MD,2023,61,"161,827 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+incendie,Incendie,primes_emises,2022,173.402,MD,2024,61,"173,402 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+incendie,Incendie,primes_emises,2023,191.211,MD,2025,61,"191,211 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+incendie,Incendie,primes_emises,2024,204.114,MD,2025,61,"204,114 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+incendie,Incendie,primes_emises,2025,222.271,MD,2025,61,"222,271 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+incendie,Incendie,ratio_sp_avec_frais,2018,98.51,%,2020,64,"98,51 %",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+incendie,Incendie,ratio_sp_avec_frais,2019,90.93,%,2021,64,"90,93 %",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+incendie,Incendie,ratio_sp_avec_frais,2020,100.66,%,2022,64,"100,66 %",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+incendie,Incendie,ratio_sp_avec_frais,2021,142.58,%,2023,64,"142,58 %",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+incendie,Incendie,ratio_sp_avec_frais,2022,72.47,%,2024,64,"72,47 %",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+incendie,Incendie,ratio_sp_avec_frais,2023,98.09,%,2025,64,"98,09 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+incendie,Incendie,ratio_sp_avec_frais,2024,62.45,%,2025,64,"62,45%",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+incendie,Incendie,ratio_sp_avec_frais,2025,68.68,%,2025,64,"68,68 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+incendie,Incendie,ratio_sp_hors_frais,2018,69.74,%,2020,63,"69,74 %",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,2,false
+incendie,Incendie,ratio_sp_hors_frais,2019,61.38,%,2021,63,"61,38 %",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+incendie,Incendie,ratio_sp_hors_frais,2020,70.04,%,2022,63,"70,04 %",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+incendie,Incendie,ratio_sp_hors_frais,2021,113.82,%,2023,63,"113,82 %",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+incendie,Incendie,ratio_sp_hors_frais,2022,42.97,%,2024,63,"42,97%",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+incendie,Incendie,ratio_sp_hors_frais,2023,70.34,%,2025,63,"70,34",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+incendie,Incendie,ratio_sp_hors_frais,2024,34.89,%,2025,63,"34,89",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+incendie,Incendie,ratio_sp_hors_frais,2025,38.03,%,2025,63,"38,03",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+incendie,Incendie,resultat_technique,2018,11.636,MD,2020,64,"11,636 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+incendie,Incendie,resultat_technique,2019,11.087,MD,2021,64,"11,087 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+incendie,Incendie,resultat_technique,2020,9.907,MD,2022,64,"9,907 MD",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+incendie,Incendie,resultat_technique,2021,11.344,MD,2023,64,"11,344 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+incendie,Incendie,resultat_technique,2022,17.629,MD,2024,64,"17,629 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+incendie,Incendie,resultat_technique,2023,6.504,MD,2024,64,"6,504 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,2,false
+incendie,Incendie,resultat_technique,2024,22.344,MD,2024,64,"22,344 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,1,false
+incendie,Incendie,resultat_technique,2025,12.964818,MD,2025,64,12 964 818,https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+incendie,Incendie,sinistres_regles,2018,58.64,MD,2020,62,"58,640 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+incendie,Incendie,sinistres_regles,2019,90.253,MD,2021,62,"90,253 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+incendie,Incendie,sinistres_regles,2020,107.16,MD,2022,62,"107,160 MD",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+incendie,Incendie,sinistres_regles,2021,103.539,MD,2023,62,"103,539 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+incendie,Incendie,sinistres_regles,2022,120.433,MD,2024,62,"120,433 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+incendie,Incendie,sinistres_regles,2023,104.328,MD,2025,62,"104,328 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+incendie,Incendie,sinistres_regles,2024,107.394,MD,2025,62,"107,394 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+incendie,Incendie,sinistres_regles,2025,92.772,MD,2025,62,"92,772 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+risques_divers,Risques techniques et divers,charge_sinistres,2018,73.964,MD,2020,67,"73,964",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,true
+risques_divers,Risques techniques et divers,charge_sinistres,2019,91.38,MD,2021,67,"91,380",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+risques_divers,Risques techniques et divers,charge_sinistres,2020,81.408,MD,2022,67,"81,408",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+risques_divers,Risques techniques et divers,charge_sinistres,2021,45.162,MD,2023,67,"45,162",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+risques_divers,Risques techniques et divers,charge_sinistres,2022,59.086,MD,2024,67,"59,086",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+risques_divers,Risques techniques et divers,charge_sinistres,2023,66.542,MD,2025,67,"66,542",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+risques_divers,Risques techniques et divers,charge_sinistres,2024,60.609,MD,2025,67,"60,609",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+risques_divers,Risques techniques et divers,charge_sinistres,2025,54.402,MD,2025,67,"54,402",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+risques_divers,Risques techniques et divers,frais_gestion,2018,51.343,MD,2020,67,"51,343 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,true
+risques_divers,Risques techniques et divers,frais_gestion,2019,48.408,MD,2021,67,"48,408 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+risques_divers,Risques techniques et divers,frais_gestion,2020,47.409,MD,2021,67,"47,409 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,2,false
+risques_divers,Risques techniques et divers,frais_gestion,2021,57.285,MD,2023,67,"57,285 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+risques_divers,Risques techniques et divers,frais_gestion,2022,59.05,MD,2024,67,"59,050 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+risques_divers,Risques techniques et divers,frais_gestion,2023,60.8,MD,2023,67,"60,800 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,1,false
+risques_divers,Risques techniques et divers,frais_gestion,2024,67.66,MD,2025,67,"67,660 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+risques_divers,Risques techniques et divers,frais_gestion,2025,88.391,MD,2025,67,"88,391 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+risques_divers,Risques techniques et divers,primes_acquises,2018,175.278,MD,2020,67,"175,278",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,true
+risques_divers,Risques techniques et divers,primes_acquises,2019,173.606,MD,2021,67,"173,606",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+risques_divers,Risques techniques et divers,primes_acquises,2020,197.95,MD,2022,67,"197,950",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+risques_divers,Risques techniques et divers,primes_acquises,2021,198.283,MD,2023,67,"198,283",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+risques_divers,Risques techniques et divers,primes_acquises,2022,214.564,MD,2024,67,"214,564",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+risques_divers,Risques techniques et divers,primes_acquises,2023,202.638,MD,2025,67,"202,638",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+risques_divers,Risques techniques et divers,primes_acquises,2024,207.828,MD,2025,67,"207,828",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+risques_divers,Risques techniques et divers,primes_acquises,2025,209.422,MD,2025,67,"209,422",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+risques_divers,Risques techniques et divers,primes_emises,2018,179.812,MD,2020,65,"179,812 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,true
+risques_divers,Risques techniques et divers,primes_emises,2019,176.938,MD,2021,65,"176,938 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+risques_divers,Risques techniques et divers,primes_emises,2020,193.98,MD,2022,65,"193,980 MD",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+risques_divers,Risques techniques et divers,primes_emises,2021,199.548,MD,2023,65,"199,548 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+risques_divers,Risques techniques et divers,primes_emises,2022,209.613,MD,2024,65,"209,613 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+risques_divers,Risques techniques et divers,primes_emises,2023,210.696,MD,2025,65,"210,696 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+risques_divers,Risques techniques et divers,primes_emises,2024,213.918,MD,2025,65,"213,918 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+risques_divers,Risques techniques et divers,primes_emises,2025,218.351,MD,2025,65,"218,351 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+risques_divers,Risques techniques et divers,ratio_sp_avec_frais,2018,71.49,%,2020,68,"71,49 %",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,true
+risques_divers,Risques techniques et divers,ratio_sp_avec_frais,2019,80.52,%,2021,68,"80,52 %",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+risques_divers,Risques techniques et divers,ratio_sp_avec_frais,2020,65.08,%,2022,68,"65,08 %",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+risques_divers,Risques techniques et divers,ratio_sp_avec_frais,2021,51.67,%,2023,68,"51,67 %",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+risques_divers,Risques techniques et divers,ratio_sp_avec_frais,2022,55.06,%,2024,68,"55,06 %",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+risques_divers,Risques techniques et divers,ratio_sp_avec_frais,2023,62.84,%,2025,68,"62,84 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+risques_divers,Risques techniques et divers,ratio_sp_avec_frais,2024,61.72,%,2025,68,"61,72%",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+risques_divers,Risques techniques et divers,ratio_sp_avec_frais,2025,68.18,%,2025,68,"68,18 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+risques_divers,Risques techniques et divers,ratio_sp_hors_frais,2018,42.2,%,2020,67,"42,20 %",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,true
+risques_divers,Risques techniques et divers,ratio_sp_hors_frais,2019,52.64,%,2021,67,"52,64 %",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+risques_divers,Risques techniques et divers,ratio_sp_hors_frais,2020,41.13,%,2022,67,"41,13 %",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+risques_divers,Risques techniques et divers,ratio_sp_hors_frais,2021,22.78,%,2023,67,"22,78 %",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+risques_divers,Risques techniques et divers,ratio_sp_hors_frais,2022,27.54,%,2024,67,"27,54%",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+risques_divers,Risques techniques et divers,ratio_sp_hors_frais,2023,32.84,%,2025,67,"32,84 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+risques_divers,Risques techniques et divers,ratio_sp_hors_frais,2024,29.16,%,2025,67,"29,16 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+risques_divers,Risques techniques et divers,ratio_sp_hors_frais,2025,25.98,%,2025,67,"25,98 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+risques_divers,Risques techniques et divers,resultat_technique,2018,24.052,MD,2020,68,"24,052 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,true
+risques_divers,Risques techniques et divers,resultat_technique,2019,12.121,MD,2021,68,"12,121 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+risques_divers,Risques techniques et divers,resultat_technique,2020,36.122,MD,2022,68,"36,122 MD",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,2,true
+risques_divers,Risques techniques et divers,resultat_technique,2021,56.733,MD,2023,68,"56,733 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+risques_divers,Risques techniques et divers,resultat_technique,2022,49.643,MD,2024,68,"49,643 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+risques_divers,Risques techniques et divers,resultat_technique,2023,42.088,MD,2025,68,"42,088 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+risques_divers,Risques techniques et divers,resultat_technique,2024,27.632,MD,2025,68,"27,632 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+risques_divers,Risques techniques et divers,resultat_technique,2025,13.45,MD,2025,68,"13,450 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+risques_divers,Risques techniques et divers,sinistres_regles,2018,43.697,MD,2020,66,"43,697 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,true
+risques_divers,Risques techniques et divers,sinistres_regles,2019,58.718,MD,2021,66,"58,718 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+risques_divers,Risques techniques et divers,sinistres_regles,2020,54.03,MD,2022,66,"54,030 MD",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+risques_divers,Risques techniques et divers,sinistres_regles,2021,59.306,MD,2023,66,"59,306 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+risques_divers,Risques techniques et divers,sinistres_regles,2022,51.113,MD,2024,66,"51,113 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+risques_divers,Risques techniques et divers,sinistres_regles,2023,52.635,MD,2025,66,"52,635 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+risques_divers,Risques techniques et divers,sinistres_regles,2024,74.929,MD,2025,66,"74,929 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+risques_divers,Risques techniques et divers,sinistres_regles,2025,55.361,MD,2025,66,"55,361 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,charge_sinistres,2018,57.2,MD,2020,59,"57,200",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+transport,Transport,charge_sinistres,2019,24.058,MD,2021,59,"24,058",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+transport,Transport,charge_sinistres,2020,15.393,MD,2022,59,"15,393",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,true
+transport,Transport,charge_sinistres,2021,21.078,MD,2023,59,"21,078",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+transport,Transport,charge_sinistres,2022,21.558,MD,2024,59,"21,558",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+transport,Transport,charge_sinistres,2023,16.808,MD,2025,59,"16,808",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+transport,Transport,charge_sinistres,2024,19.742,MD,2025,59,"19,742",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+transport,Transport,charge_sinistres,2025,26.42,MD,2025,59,"26,420",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,frais_gestion,2018,19.427,MD,2020,59,"19,427 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+transport,Transport,frais_gestion,2019,19.293,MD,2021,59,"19,293 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+transport,Transport,frais_gestion,2020,22.114,MD,2022,59,"22,114 MD",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+transport,Transport,frais_gestion,2021,23.317,MD,2023,59,"23,317 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+transport,Transport,frais_gestion,2022,23.884,MD,2024,59,"23,884 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+transport,Transport,frais_gestion,2023,26.057,MD,2025,59,"26,057 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+transport,Transport,frais_gestion,2024,30.733,MD,2025,59,"30,733 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+transport,Transport,frais_gestion,2025,36.944,MD,2025,59,"36,944 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,part_branche,2018,3.38,%,2019,58,"3,38%",https://www.ftusanet.org/wp-content/uploads/2021/01/LASSURANCE-TUNISIENNE-EN-2019.pdf,1,false
+transport,Transport,part_branche,2019,3.51,%,2019,58,"3,51 %",https://www.ftusanet.org/wp-content/uploads/2021/01/LASSURANCE-TUNISIENNE-EN-2019.pdf,1,false
+transport,Transport,part_branche,2023,3.07,%,2025,57,"3,07 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,part_branche,2024,2.95,%,2025,57,"2,95 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,part_branche,2025,2.56,%,2025,57,"2,56 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,primes_acquises,2018,73.958,MD,2020,59,"73,958",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+transport,Transport,primes_acquises,2019,81.755,MD,2021,59,"81,755",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+transport,Transport,primes_acquises,2020,77.754,MD,2022,59,"77,754",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+transport,Transport,primes_acquises,2021,86.493,MD,2023,59,"86,493",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+transport,Transport,primes_acquises,2022,98.533,MD,2024,59,"98,533",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+transport,Transport,primes_acquises,2023,106.575,MD,2025,59,"106,575",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+transport,Transport,primes_acquises,2024,111.349,MD,2025,59,"111,349",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+transport,Transport,primes_acquises,2025,109.588,MD,2025,59,"109,588",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,primes_emises,2018,76.164,MD,2020,57,"76,164 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+transport,Transport,primes_emises,2019,84.658,MD,2021,57,"84,658 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+transport,Transport,primes_emises,2020,75.752,MD,2021,57,"75,752 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,2,false
+transport,Transport,primes_emises,2021,88.693,MD,2023,57,"88,693 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,2,false
+transport,Transport,primes_emises,2022,101.662,MD,2024,57,"101,662 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+transport,Transport,primes_emises,2023,105.898,MD,2025,57,"105,898 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+transport,Transport,primes_emises,2024,112.596,MD,2025,57,"112,596 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+transport,Transport,primes_emises,2025,108.79,MD,2025,57,"108,790 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,ratio_sp_avec_frais,2018,103.61,%,2020,60,"103,61 %",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+transport,Transport,ratio_sp_avec_frais,2019,53.03,%,2021,60,"53,03 %",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+transport,Transport,ratio_sp_avec_frais,2020,48.23,%,2022,60,"48,23 %",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+transport,Transport,ratio_sp_avec_frais,2021,51.33,%,2023,60,"51,33 %",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+transport,Transport,ratio_sp_avec_frais,2022,46.12,%,2024,60,"46,12 %",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+transport,Transport,ratio_sp_avec_frais,2023,40.22,%,2025,60,"40,22 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+transport,Transport,ratio_sp_avec_frais,2024,45.33,%,2025,60,"45,33 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+transport,Transport,ratio_sp_avec_frais,2025,57.82,%,2025,60,"57,82 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,ratio_sp_hors_frais,2018,77.34,%,2020,59,"77,34 %",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+transport,Transport,ratio_sp_hors_frais,2019,29.43,%,2021,59,"29,43 %",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+transport,Transport,ratio_sp_hors_frais,2020,19.8,%,2022,59,"19,80 %",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+transport,Transport,ratio_sp_hors_frais,2021,24.37,%,2023,59,"24,37 %",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+transport,Transport,ratio_sp_hors_frais,2022,21.88,%,2024,59,"21,88 %",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+transport,Transport,ratio_sp_hors_frais,2023,15.77,%,2025,59,"15,77 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+transport,Transport,ratio_sp_hors_frais,2024,17.73,%,2025,59,"17,73 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+transport,Transport,ratio_sp_hors_frais,2025,24.11,%,2025,59,"24,11 %",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,resultat_technique,2018,11.504,MD,2020,60,"11,504 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+transport,Transport,resultat_technique,2019,19.538,MD,2021,60,"19,538 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+transport,Transport,resultat_technique,2020,4.187,MD,2022,60,"4,187 MD",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,false
+transport,Transport,resultat_technique,2021,9.164,MD,2023,60,"9,164 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+transport,Transport,resultat_technique,2022,12.749,MD,2024,60,"12,749 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+transport,Transport,resultat_technique,2023,23.185,MD,2025,60,"23,185 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+transport,Transport,resultat_technique,2024,5.964,MD,2025,60,"5,964 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+transport,Transport,resultat_technique,2025,1.238,MD,2025,60,"1,238 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false
+transport,Transport,sinistres_regles,2018,21.951,MD,2020,58,"21,951 MD",https://www.ftusanet.org/wp-content/uploads/2022/04/Rapport-FTUSA-2020.pdf,3,false
+transport,Transport,sinistres_regles,2019,26.718,MD,2021,58,"26,718 MD",https://www.ftusanet.org/wp-content/uploads/2023/10/Rapport-FTUSA-2021-DEF.pdf,3,false
+transport,Transport,sinistres_regles,2020,13.805,MD,2022,58,"13,805 MD",https://www.ftusanet.org/wp-content/uploads/2023/09/Rapport-FTUSA-2022-1.pdf,3,true
+transport,Transport,sinistres_regles,2021,28.161,MD,2023,58,"28,161 MD",https://www.ftusanet.org/wp-content/uploads/2024/10/Rapport-FTUSA-2023.pdf,3,false
+transport,Transport,sinistres_regles,2022,14.992,MD,2024,58,"14,992 MD",https://www.ftusanet.org/wp-content/uploads/2025/12/Rapport-FTUSA-02122025.pdf,3,false
+transport,Transport,sinistres_regles,2023,14.474,MD,2025,58,"14,474 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,3,false
+transport,Transport,sinistres_regles,2024,21.696,MD,2025,58,"21,696 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,2,false
+transport,Transport,sinistres_regles,2025,18.288,MD,2025,58,"18,288 MD",https://www.ftusanet.org/wp-content/uploads/2026/12/Rapport-FTUSA-2025.pdf,1,false

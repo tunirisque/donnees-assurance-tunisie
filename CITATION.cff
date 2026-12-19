@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Pour citer ces données, merci d'utiliser les métadonnées ci-dessous et de mentionner https://tunirisque.com."
+type: dataset
+title: "Données ouvertes sur l'assurance en Tunisie"
+abstract: "Primes, sinistres, ratios et résultats du marché tunisien de l'assurance (rapports de la FTUSA), branches hors santé depuis 2018, et appels d'offres publics d'assurance. Chaque valeur renvoie à sa source primaire."
+authors:
+  - name: "TuniRisque"
+    website: "https://tunirisque.com"
+url: "https://tunirisque.com/methodologie-sources/"
+repository-code: "https://github.com/tunirisque/donnees-assurance-tunisie"
+license: CC-BY-NC-4.0
+keywords:
+  - assurance
+  - Tunisie
+  - FTUSA
+  - CGA
+  - marchés publics
+  - données ouvertes

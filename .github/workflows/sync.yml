@@ -1,0 +1,35 @@
+name: Synchronisation depuis tunirisque.com
+
+# Chaque mardi, après la collecte hebdomadaire des appels d'offres du lundi.
+# Recopie les fichiers publiés sur le site, sans les modifier, et enregistre un commit s'ils ont changé.
+on:
+  schedule:
+    - cron: '0 6 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Télécharger les fichiers publiés
+        run: bash scripts/sync.sh
+      - name: Enregistrer les changements
+        run: |
+          if git diff --quiet; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add donnees graphiques
+          git commit -m "données : synchronisation depuis tunirisque.com du $(date -u +%Y-%m-%d)"
+          git push
