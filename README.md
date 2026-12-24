@@ -77,11 +77,11 @@ Ce fichier ne permet pas de compter les marchés par compagnie : une attribution
 
 ## Licence et réutilisation
 
-Les données sont diffusées sous licence [Creative Commons Attribution - Pas d'utilisation commerciale 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.fr) (voir [`LICENSE.md`](LICENSE.md)). Toute réutilisation doit citer la source, avec un lien :
+Les données et les graphiques sont diffusés sous licence [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fr) (voir [`LICENSE.md`](LICENSE.md)). Un média, un analyste ou une entreprise peut les reprendre gratuitement, y compris à des fins commerciales, en citant la source primaire et TuniRisque, avec un lien vers la page d'origine :
 
-> Source : TuniRisque (https://tunirisque.com), d'après la FTUSA.
+> Source : FTUSA, calculs TuniRisque (https://tunirisque.com)
 
-Remplacez « la FTUSA » par la source primaire du fichier utilisé (CGA, portail des marchés publics). Pour une réutilisation commerciale, écrivez à la rédaction (adresse indiquée sur [tunirisque.com/qui-edite](https://tunirisque.com/qui-edite/)).
+Pour les marchés publics : « Source : Portail national de la commande publique (HAICOP), traitement TuniRisque ». Signalez toute modification apportée aux données. La licence couvre le travail de TuniRisque ; les documents sources restent soumis aux droits de leurs producteurs.
 
 Pour citer le jeu de données dans un travail universitaire, utilisez le bouton « Cite this repository » (fichier [`CITATION.cff`](CITATION.cff)).
 
