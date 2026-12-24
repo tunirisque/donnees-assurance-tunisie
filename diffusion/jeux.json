@@ -1,0 +1,314 @@
+{
+  "titre": "Données ouvertes sur l'assurance en Tunisie",
+  "jeux": [
+    {
+      "fichier": "marche_tunisie.csv",
+      "config": "marche",
+      "titre": "Marché tunisien de l'assurance",
+      "contenu": "Primes émises, parts de marché, sinistres, ratios, frais et résultats : marché, branches et sociétés, sur les trois derniers exercices.",
+      "source": "Rapport annuel de la FTUSA",
+      "page": "https://tunirisque.com/assurance-tunisienne-en-chiffres/",
+      "mention": "Source : FTUSA, calculs TuniRisque",
+      "limites": [
+        "Les unités d'origine sont conservées (dinars, millions de dinars ou %) : vérifiez la colonne `unite` avant toute somme.",
+        "Les noms de sociétés sont normalisés ; un changement de dénomination est rattaché à la même entité.",
+        "La FTUSA ne publie par société ni rapport sinistres/primes, ni frais de gestion, ni provisions techniques : ces séries sont données pour le marché ou par branche."
+      ],
+      "colonnes": [
+        {
+          "nom": "serie",
+          "type": "string",
+          "description": "Indicateur : primes_emises, part_de_marche, sinistres_regles, part_sinistres, charge_sinistres, primes_acquises, ratio_sp_hors_frais, ratio_sp_avec_frais, frais_gestion, provisions_techniques, variation_provisions_sinistres, etc. frais_gestion est un montant en MD ou, en %, la part des frais dans les primes acquises (dans les primes émises pour la branche vie). provisions_techniques est un stock en fin d’exercice (provision mathématique pour la branche vie) ; variation_provisions_sinistres est la variation, sur l’exercice, de la provision pour sinistres à payer."
+        },
+        {
+          "nom": "branche",
+          "type": "string",
+          "description": "Branche d’assurance : toutes, non_vie, vie, automobile, groupe_maladie, incendie, risques_divers, transport, credit, risques_agricoles."
+        },
+        {
+          "nom": "entite_slug",
+          "type": "string",
+          "description": "Identifiant stable de la société ; « marche » pour un total du marché ou d’une branche."
+        },
+        {
+          "nom": "entite_libelle",
+          "type": "string",
+          "description": "Nom de la société, écriture normalisée d’après le rapport FTUSA."
+        },
+        {
+          "nom": "annee",
+          "type": "integer",
+          "description": "Exercice auquel la valeur se rapporte."
+        },
+        {
+          "nom": "valeur",
+          "type": "decimal",
+          "description": "Valeur dans l’unité indiquée, sans conversion."
+        },
+        {
+          "nom": "unite",
+          "type": "string",
+          "description": "DT ou dinars (dinars tunisiens), MD (millions de dinars) ou %."
+        },
+        {
+          "nom": "page",
+          "type": "integer",
+          "description": "Page imprimée du rapport annuel FTUSA où figure la valeur."
+        },
+        {
+          "nom": "texte_source",
+          "type": "string",
+          "description": "Nombre tel qu’il est imprimé sur la page citée."
+        }
+      ]
+    },
+    {
+      "fichier": "societes_historique.csv",
+      "config": "societes_historique",
+      "titre": "Primes et sinistres réglés par société, depuis 2017",
+      "contenu": "Primes émises et sinistres réglés par société et par branche, avec le statut de chaque valeur après comparaison des rapports successifs.",
+      "source": "Rapports annuels de la FTUSA, confrontés entre eux",
+      "page": "https://tunirisque.com/observatoire-assureurs-tunisie/#historique",
+      "mention": "Source : FTUSA, calculs TuniRisque",
+      "limites": [
+        "Les montants que les rapports ne permettent pas de départager ne figurent pas dans le fichier ; ils sont listés sur la page du site avec les montants imprimés.",
+        "La FTUSA ne publie pas les sinistres « toutes branches » par société.",
+        "Diviser les sinistres réglés par les primes émises ne donne pas un ratio S/P : il y manque les provisions et les primes acquises.",
+        "Le dernier exercice n'est connu que par un seul rapport (`edition_unique`) ; il sera recoupé avec le rapport suivant."
+      ],
+      "colonnes": [
+        {
+          "nom": "societe",
+          "type": "string",
+          "description": "Identifiant stable de la société, commun à tous les jeux ; « marche » pour la ligne TOTAL du tableau."
+        },
+        {
+          "nom": "societe_libelle",
+          "type": "string",
+          "description": "Dénomination actuelle de la société. Un ancien nom (AMI, Salim, El Amana Takaful…) est rattaché à la même entité."
+        },
+        {
+          "nom": "branche",
+          "type": "string",
+          "description": "toutes, automobile, groupe_maladie, transport, incendie, risques_divers, credit, risques_agricoles ou vie."
+        },
+        {
+          "nom": "branche_libelle",
+          "type": "string",
+          "description": "Nom de la branche en toutes lettres."
+        },
+        {
+          "nom": "serie",
+          "type": "string",
+          "description": "primes_emises ou sinistres_regles."
+        },
+        {
+          "nom": "annee",
+          "type": "integer",
+          "description": "Exercice auquel la valeur se rapporte."
+        },
+        {
+          "nom": "valeur",
+          "type": "integer",
+          "description": "Montant en dinars courants. Un montant négatif est imprimé comme tel par la FTUSA."
+        },
+        {
+          "nom": "unite",
+          "type": "string",
+          "description": "DT (dinars tunisiens)."
+        },
+        {
+          "nom": "statut",
+          "type": "string",
+          "description": "concordant (au moins deux rapports, aucun désaccord), tranche (désaccord départagé par un recoupement), revision_mineure (écart inférieur à 0,1 %, montant le plus récent) ou edition_unique (dernier exercice, un seul rapport)."
+        },
+        {
+          "nom": "reserve",
+          "type": "boolean",
+          "description": "true si le montant est imprimé sans désaccord, mais qu’un taux de croissance, une somme de branches ou un total du même rapport ne se recalcule pas."
+        },
+        {
+          "nom": "nb_editions",
+          "type": "integer",
+          "description": "Nombre de rapports annuels qui impriment un montant pour cette ligne et cet exercice."
+        },
+        {
+          "nom": "nb_editions_concordantes",
+          "type": "integer",
+          "description": "Nombre de ces rapports qui impriment le montant retenu."
+        },
+        {
+          "nom": "rapport_exercice",
+          "type": "integer",
+          "description": "Exercice du rapport FTUSA cité pour la valeur."
+        },
+        {
+          "nom": "page",
+          "type": "integer",
+          "description": "Page de ce rapport où figure la valeur."
+        },
+        {
+          "nom": "texte_source",
+          "type": "string",
+          "description": "Nombre tel qu’il est imprimé sur la page citée."
+        },
+        {
+          "nom": "source_url",
+          "type": "url",
+          "description": "Adresse du rapport FTUSA (PDF)."
+        }
+      ]
+    },
+    {
+      "fichier": "branches_hors_sante.csv",
+      "config": "branches_hors_sante",
+      "titre": "Branches hors santé, depuis 2018",
+      "contenu": "Incendie, risques techniques et divers, transport : primes, sinistres, ratios, frais et résultat technique, totaux du marché.",
+      "source": "Rapports annuels de la FTUSA, contrôlés par le rapport annuel du CGA",
+      "page": "https://tunirisque.com/assurance-tunisienne-en-chiffres/#branches-hors-sante",
+      "mention": "Source : FTUSA, calculs TuniRisque",
+      "limites": [
+        "La responsabilité civile n'est pas isolée par la FTUSA : elle est incluse dans « risques techniques et divers ».",
+        "Une valeur révisée d'une édition à l'autre est signalée par la colonne `revision` ; la plus récente est retenue."
+      ],
+      "colonnes": [
+        {
+          "nom": "branche",
+          "type": "string",
+          "description": "incendie, risques_divers ou transport."
+        },
+        {
+          "nom": "branche_libelle",
+          "type": "string",
+          "description": "Nom de la branche en toutes lettres."
+        },
+        {
+          "nom": "serie",
+          "type": "string",
+          "description": "Indicateur : primes_emises, part_branche, sinistres_regles, charge_sinistres, primes_acquises, ratio_sp_hors_frais, ratio_sp_avec_frais, frais_gestion, resultat_technique."
+        },
+        {
+          "nom": "annee",
+          "type": "integer",
+          "description": "Exercice auquel la valeur se rapporte."
+        },
+        {
+          "nom": "valeur",
+          "type": "decimal",
+          "description": "Valeur dans l’unité indiquée."
+        },
+        {
+          "nom": "unite",
+          "type": "string",
+          "description": "MD (millions de dinars) ou %."
+        },
+        {
+          "nom": "rapport_exercice",
+          "type": "integer",
+          "description": "Exercice du rapport FTUSA d’où vient la valeur retenue (le plus récent qui couvre l’année)."
+        },
+        {
+          "nom": "page",
+          "type": "integer",
+          "description": "Page imprimée de ce rapport où figure la valeur."
+        },
+        {
+          "nom": "texte_source",
+          "type": "string",
+          "description": "Nombre tel qu’il est imprimé sur la page citée."
+        },
+        {
+          "nom": "source_url",
+          "type": "url",
+          "description": "Adresse du rapport FTUSA (PDF)."
+        },
+        {
+          "nom": "nb_editions",
+          "type": "integer",
+          "description": "Nombre de rapports annuels où la valeur a été relevée."
+        },
+        {
+          "nom": "revision",
+          "type": "boolean",
+          "description": "true si la valeur diffère de celle d’une édition antérieure."
+        }
+      ]
+    },
+    {
+      "fichier": "marches_publics_assurance.csv",
+      "config": "marches_publics",
+      "titre": "Appels d'offres publics d'assurance",
+      "contenu": "Avis et résultats des appels d'offres publics dont l'objet porte sur l'assurance.",
+      "source": "Portail national de la commande publique (HAICOP), marchespublics.gov.tn",
+      "page": "https://tunirisque.com/marches-publics-assurance/",
+      "mention": "Source : Portail national de la commande publique (HAICOP), traitement TuniRisque",
+      "limites": [
+        "Un lot d'assurance inclus dans un marché plus large peut manquer.",
+        "Les intitulés sont dans la langue du portail, en français ou en arabe.",
+        "Le fichier ne permet pas de compter les marchés par société : une attribution reflète l'offre retenue pour un cahier des charges donné, pas une appréciation de l'assureur."
+      ],
+      "colonnes": [
+        {
+          "nom": "type",
+          "type": "string",
+          "description": "avis (appel d’offres) ou resultat (attribution ou autre issue publiée)."
+        },
+        {
+          "nom": "id",
+          "type": "string",
+          "description": "Identifiant de la fiche sur le portail."
+        },
+        {
+          "nom": "avis_id",
+          "type": "string",
+          "description": "Identifiant de l’avis auquel se rattache la ligne ; vide si le résultat n’est rattaché à aucun avis."
+        },
+        {
+          "nom": "publie_le",
+          "type": "datetime",
+          "description": "Date de publication sur le portail."
+        },
+        {
+          "nom": "acheteur",
+          "type": "string",
+          "description": "Acheteur public."
+        },
+        {
+          "nom": "objet",
+          "type": "string",
+          "description": "Intitulé publié ; pour un résultat, intitulé du lot quand il existe."
+        },
+        {
+          "nom": "date_limite",
+          "type": "datetime",
+          "description": "Date limite de remise des offres."
+        },
+        {
+          "nom": "etat_ou_categorie",
+          "type": "string",
+          "description": "État de l’avis sur le portail, ou catégorie du résultat."
+        },
+        {
+          "nom": "montant_ht_tnd",
+          "type": "decimal",
+          "description": "Montant hors taxes publié, en dinars tunisiens (résultats)."
+        },
+        {
+          "nom": "montant_ttc_tnd",
+          "type": "decimal",
+          "description": "Montant toutes taxes comprises publié, en dinars tunisiens (résultats)."
+        },
+        {
+          "nom": "attributaire",
+          "type": "string",
+          "description": "Société attributaire quand elle est identifiée sans ambiguïté."
+        },
+        {
+          "nom": "url_source",
+          "type": "url",
+          "description": "Adresse de la fiche officielle."
+        }
+      ]
+    }
+  ]
+}

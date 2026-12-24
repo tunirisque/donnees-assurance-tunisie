@@ -26,7 +26,7 @@ Une ligne par observation : une série, pour une branche, une entité et un exer
 
 | Colonne | Description |
 |---|---|
-| `serie` | Indicateur : `primes_emises`, `part_de_marche`, `sinistres_regles`, `part_sinistres`, `charge_sinistres`, `primes_acquises`, `ratio_sp_hors_frais`, `ratio_sp_avec_frais`, `frais_gestion`, `resultat_technique`, etc. |
+| `serie` | Indicateur : primes_emises, part_de_marche, sinistres_regles, part_sinistres, charge_sinistres, primes_acquises, ratio_sp_hors_frais, ratio_sp_avec_frais, frais_gestion, provisions_techniques, variation_provisions_sinistres, etc. frais_gestion est un montant en MD ou, en %, la part des frais dans les primes acquises (dans les primes émises pour la branche vie). provisions_techniques est un stock en fin d’exercice (provision mathématique pour la branche vie) ; variation_provisions_sinistres est la variation, sur l’exercice, de la provision pour sinistres à payer. |
 | `branche` | Branche d'assurance (`automobile`, `groupe_maladie`, `incendie`, `transport`, `vie`, `risques_divers`, `risques_agricoles`, `credit`…). `toutes` désigne l'ensemble des branches. |
 | `entite_slug` | Identifiant de l'entité. `marche` désigne le total du marché ; les autres valeurs désignent une société d'assurance. |
 | `entite_libelle` | Nom de l'entité, normalisé. |
@@ -121,5 +121,7 @@ Pour citer le jeu de données dans un travail universitaire, utilisez le bouton 
 ## Mise à jour
 
 Une [tâche automatique](.github/workflows/sync.yml) recopie chaque mardi les fichiers publiés sur tunirisque.com et enregistre un commit lorsqu'ils ont changé. Elle ne modifie jamais une valeur : toute publication ou correction passe d'abord par le site, après relecture humaine. Les corrections sont listées dans le [journal des modifications](https://tunirisque.com/journal/).
+
+La même tâche prépare les copies destinées à Hugging Face et à Kaggle ([`scripts/publier.py`](scripts/publier.py)) à partir de ces fichiers et des fiches décrites dans [`diffusion/jeux.json`](diffusion/jeux.json). Le registre des intermédiaires n'est pas diffusé ici : il se télécharge uniquement sur le site.
 
 Vous avez repéré une erreur ? Ouvrez une *issue* en indiquant le fichier, la ligne et la source qui la contredit.
