@@ -8,6 +8,7 @@ FICHIERS=(
   "marche_tunisie.csv"
   "branches_hors_sante.csv"
   "marches_publics_assurance.csv"
+  "societes_historique.csv"
 )
 GRAPHIQUES=(incendie risques-divers transport)
 

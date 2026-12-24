@@ -12,6 +12,7 @@ Ce dépôt est le miroir des jeux de données ouverts publiés par [TuniRisque](
 |---|---|---|---|
 | [`donnees/marche_tunisie.csv`](donnees/marche_tunisie.csv) | Primes émises, parts de marché, sinistres, ratios, frais et résultats : marché, branches et sociétés, sur les trois derniers exercices | Rapport annuel de la FTUSA | [L'assurance tunisienne en chiffres](https://tunirisque.com/assurance-tunisienne-en-chiffres/) |
 | [`donnees/branches_hors_sante.csv`](donnees/branches_hors_sante.csv) | Incendie, risques techniques et divers, transport : totaux du marché depuis 2018 | Rapports annuels de la FTUSA, contrôlés par le rapport du CGA | [Branches hors santé](https://tunirisque.com/assurance-tunisienne-en-chiffres/#branches-hors-sante) |
+| [`donnees/societes_historique.csv`](donnees/societes_historique.csv) | Primes émises et sinistres réglés par société et par branche, exercices 2017 à 2025 | Rapports annuels de la FTUSA, confrontés entre eux | [Observatoire, historique par société](https://tunirisque.com/observatoire-assureurs-tunisie/#historique) |
 | [`donnees/marches_publics_assurance.csv`](donnees/marches_publics_assurance.csv) | Avis et résultats des appels d'offres publics dont l'objet porte sur l'assurance | Portail national des marchés publics (HAICOP) | [Marchés publics d'assurance](https://tunirisque.com/marches-publics-assurance/) |
 | [`graphiques/`](graphiques/) | Primes émises et sinistres payés depuis 2018, par branche hors santé (SVG, données lisibles dans la balise `<desc>`) | Rapports annuels de la FTUSA | [Branches hors santé](https://tunirisque.com/assurance-tunisienne-en-chiffres/#branches-hors-sante) |
 
@@ -54,6 +55,38 @@ Une ligne par branche, série et exercice, pour le total du marché uniquement.
 | `revision` | `true` si la valeur a été révisée d'une édition à l'autre. |
 
 Les montants sont en dinars courants, sans correction de l'inflation. La responsabilité civile n'est pas isolée par la FTUSA : elle est incluse dans « risques techniques et divers ».
+
+### `societes_historique.csv`
+
+Une ligne par société (ou total du marché), branche, série et exercice. Un même exercice figure dans un à trois rapports de la FTUSA : les montants imprimés ont été confrontés, et chaque valeur porte un statut.
+
+| Colonne | Description |
+|---|---|
+| `societe` | Identifiant stable de la société, commun à tous les jeux ; « marche » pour la ligne TOTAL du tableau. |
+| `societe_libelle` | Dénomination actuelle de la société. Un ancien nom (AMI, Salim, El Amana Takaful…) est rattaché à la même entité. |
+| `branche` | toutes, automobile, groupe_maladie, transport, incendie, risques_divers, credit, risques_agricoles ou vie. |
+| `branche_libelle` | Nom de la branche en toutes lettres. |
+| `serie` | primes_emises ou sinistres_regles. |
+| `annee` | Exercice auquel la valeur se rapporte. |
+| `valeur` | Montant en dinars courants. Un montant négatif est imprimé comme tel par la FTUSA. |
+| `unite` | DT (dinars tunisiens). |
+| `statut` | `concordant` (au moins deux rapports, aucun désaccord), `tranche` (désaccord départagé par un recoupement), `revision_mineure` (écart inférieur à 0,1 %, montant le plus récent) ou `edition_unique` (dernier exercice, un seul rapport). |
+| `reserve` | true si le montant est imprimé sans désaccord, mais qu’un taux de croissance, une somme de branches ou un total du même rapport ne se recalcule pas. |
+| `nb_editions` | Nombre de rapports annuels qui impriment un montant pour cette ligne et cet exercice. |
+| `nb_editions_concordantes` | Nombre de ces rapports qui impriment le montant retenu. |
+| `rapport_exercice` | Exercice du rapport FTUSA cité pour la valeur. |
+| `page` | Page de ce rapport où figure la valeur. |
+| `texte_source` | Nombre tel qu’il est imprimé sur la page citée. |
+| `source_url` | Adresse du rapport FTUSA (PDF). |
+
+Limites :
+
+- les montants que les rapports ne permettent pas de départager ne figurent pas dans le fichier ; ils sont listés [sur le site](https://tunirisque.com/observatoire-assureurs-tunisie/#historique) avec les montants imprimés ;
+- la FTUSA ne publie pas les sinistres « toutes branches » par société ;
+- diviser les sinistres réglés par les primes émises ne donne pas un ratio S/P : il y manque les provisions et les primes acquises ;
+- les montants sont en dinars courants, sans correction de l'inflation.
+
+L'ordre des lignes n'exprime aucun classement.
 
 ### `marches_publics_assurance.csv`
 
