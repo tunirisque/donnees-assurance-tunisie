@@ -68,6 +68,12 @@ class Fiches(Base):
             self.assertIn("(CC BY 4.0)", texte)
             self.assertNotRegex(texte, r"(?i)by-nc")
 
+    def test_colonnes_decrites_dans_les_deux_fiches(self):
+        for j in preparer.charger()["jeux"]:
+            for c in j["colonnes"]:
+                for texte in (self.hf, self.kaggle["description"]):
+                    self.assertIn(f"| `{c['nom']}` | {c['description']} |", texte)
+
     def test_aucune_adresse_electronique(self):
         for p in self.tmp.rglob("*"):
             if p.is_file():

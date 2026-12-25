@@ -57,8 +57,8 @@ def charger(racine: Path = RACINE) -> dict:
     return desc
 
 
-def corps(desc: dict, dossier: str, dictionnaire: bool) -> str:
-    """Texte commun aux deux fiches. Le dictionnaire est omis pour Kaggle, qui l'affiche colonne par colonne."""
+def corps(desc: dict, dossier: str) -> str:
+    """Texte commun aux deux fiches. Kaggle n'affiche pas les descriptions de colonnes de « resources » : elles sont donc aussi ici."""
     t = [
         f"Jeux de données ouverts publiés par [TuniRisque]({SITE}/), un média indépendant consacré à l'assurance des entreprises en "
         "Tunisie. Chaque valeur provient d'une source primaire (rapports annuels de la FTUSA, portail des marchés publics) et renvoie "
@@ -72,12 +72,11 @@ def corps(desc: dict, dossier: str, dictionnaire: bool) -> str:
         + "\n".join(f"| `{dossier}{j['fichier']}` | {j['contenu']} | {j['source']} | [Voir]({j['page']}) |" for j in desc["jeux"]),
         "Encodage UTF-8 avec BOM, séparateur virgule, point décimal. L'ordre des lignes n'exprime aucun classement. Une part de marché ou "
         "un montant est une donnée publiée, pas une appréciation de la société.",
-        "## Limites" if not dictionnaire else "## Colonnes et limites",
+        "## Colonnes et limites",
     ]
     for j in desc["jeux"]:
         t.append(f"### {j['titre']} (`{j['fichier']}`)")
-        if dictionnaire:
-            t.append("| Colonne | Description |\n|---|---|\n" + "\n".join(f"| `{c['nom']}` | {c['description']} |" for c in j["colonnes"]))
+        t.append("| Colonne | Description |\n|---|---|\n" + "\n".join(f"| `{c['nom']}` | {c['description']} |" for c in j["colonnes"]))
         t.append("\n".join(f"- {x}" for x in j["limites"]))
     t.append("Les montants sont en monnaie courante, sans correction de l'inflation.")
     mentions: dict[str, list[str]] = {}
@@ -119,14 +118,14 @@ def preparer(racine: Path = RACINE, sortie: Path = SORTIE, kaggle_id: str = f"tu
         for i, j in enumerate(desc["jeux"])
     )
     (hf / "README.md").write_text(
-        ENTETE_HF.format(titre=desc["titre"], configs=configs) + f"\n# {desc['titre']}\n\n" + corps(desc, "donnees/", True), encoding="utf-8"
+        ENTETE_HF.format(titre=desc["titre"], configs=configs) + f"\n# {desc['titre']}\n\n" + corps(desc, "donnees/"), encoding="utf-8"
     )
 
     meta = {
         "id": kaggle_id,
         "title": desc["titre"],
         "subtitle": "Primes, sinistres, ratios et marchés publics d'assurance (FTUSA, HAICOP)",
-        "description": corps(desc, "", False),
+        "description": corps(desc, ""),
         "licenses": [{"name": "CC-BY-4.0"}],
         "keywords": ["insurance", "finance", "africa"],
         "resources": [
