@@ -12,6 +12,7 @@ Ce dépôt est le miroir des jeux de données ouverts publiés par [TuniRisque](
 |---|---|---|---|
 | [`donnees/marche_tunisie.csv`](donnees/marche_tunisie.csv) | Primes émises, parts de marché, sinistres, ratios, frais et résultats : marché, branches et sociétés, sur les trois derniers exercices | Rapport annuel de la FTUSA | [L'assurance tunisienne en chiffres](https://tunirisque.com/assurance-tunisienne-en-chiffres/) |
 | [`donnees/branches_hors_sante.csv`](donnees/branches_hors_sante.csv) | Incendie, risques techniques et divers, transport : totaux du marché depuis 2018 | Rapports annuels de la FTUSA, contrôlés par le rapport du CGA | [Branches hors santé](https://tunirisque.com/assurance-tunisienne-en-chiffres/#branches-hors-sante) |
+| [`donnees/societes_historique.csv`](donnees/societes_historique.csv) | Primes émises et sinistres réglés par société et par branche, exercices 2017 à 2025 | Rapports annuels de la FTUSA, confrontés entre eux | [Observatoire, historique par société](https://tunirisque.com/observatoire-assureurs-tunisie/#historique) |
 | [`donnees/marches_publics_assurance.csv`](donnees/marches_publics_assurance.csv) | Avis et résultats des appels d'offres publics dont l'objet porte sur l'assurance | Portail national des marchés publics (HAICOP) | [Marchés publics d'assurance](https://tunirisque.com/marches-publics-assurance/) |
 | [`graphiques/`](graphiques/) | Primes émises et sinistres payés depuis 2018, par branche hors santé (SVG, données lisibles dans la balise `<desc>`) | Rapports annuels de la FTUSA | [Branches hors santé](https://tunirisque.com/assurance-tunisienne-en-chiffres/#branches-hors-sante) |
 
@@ -25,7 +26,7 @@ Une ligne par observation : une série, pour une branche, une entité et un exer
 
 | Colonne | Description |
 |---|---|
-| `serie` | Indicateur : `primes_emises`, `part_de_marche`, `sinistres_regles`, `part_sinistres`, `charge_sinistres`, `primes_acquises`, `ratio_sp_hors_frais`, `ratio_sp_avec_frais`, `frais_gestion`, `resultat_technique`, etc. |
+| `serie` | Indicateur : primes_emises, part_de_marche, sinistres_regles, part_sinistres, charge_sinistres, primes_acquises, ratio_sp_hors_frais, ratio_sp_avec_frais, frais_gestion, provisions_techniques, variation_provisions_sinistres, etc. frais_gestion est un montant en MD ou, en %, la part des frais dans les primes acquises (dans les primes émises pour la branche vie). provisions_techniques est un stock en fin d’exercice (provision mathématique pour la branche vie) ; variation_provisions_sinistres est la variation, sur l’exercice, de la provision pour sinistres à payer. |
 | `branche` | Branche d'assurance (`automobile`, `groupe_maladie`, `incendie`, `transport`, `vie`, `risques_divers`, `risques_agricoles`, `credit`…). `toutes` désigne l'ensemble des branches. |
 | `entite_slug` | Identifiant de l'entité. `marche` désigne le total du marché ; les autres valeurs désignent une société d'assurance. |
 | `entite_libelle` | Nom de l'entité, normalisé. |
@@ -55,6 +56,38 @@ Une ligne par branche, série et exercice, pour le total du marché uniquement.
 
 Les montants sont en dinars courants, sans correction de l'inflation. La responsabilité civile n'est pas isolée par la FTUSA : elle est incluse dans « risques techniques et divers ».
 
+### `societes_historique.csv`
+
+Une ligne par société (ou total du marché), branche, série et exercice. Un même exercice figure dans un à trois rapports de la FTUSA : les montants imprimés ont été confrontés, et chaque valeur porte un statut.
+
+| Colonne | Description |
+|---|---|
+| `societe` | Identifiant stable de la société, commun à tous les jeux ; « marche » pour la ligne TOTAL du tableau. |
+| `societe_libelle` | Dénomination actuelle de la société. Un ancien nom (AMI, Salim, El Amana Takaful…) est rattaché à la même entité. |
+| `branche` | toutes, automobile, groupe_maladie, transport, incendie, risques_divers, credit, risques_agricoles ou vie. |
+| `branche_libelle` | Nom de la branche en toutes lettres. |
+| `serie` | primes_emises ou sinistres_regles. |
+| `annee` | Exercice auquel la valeur se rapporte. |
+| `valeur` | Montant en dinars courants. Un montant négatif est imprimé comme tel par la FTUSA. |
+| `unite` | DT (dinars tunisiens). |
+| `statut` | `concordant` (au moins deux rapports, aucun désaccord), `tranche` (désaccord départagé par un recoupement), `revision_mineure` (écart inférieur à 0,1 %, montant le plus récent) ou `edition_unique` (dernier exercice, un seul rapport). |
+| `reserve` | true si le montant est imprimé sans désaccord, mais qu’un taux de croissance, une somme de branches ou un total du même rapport ne se recalcule pas. |
+| `nb_editions` | Nombre de rapports annuels qui impriment un montant pour cette ligne et cet exercice. |
+| `nb_editions_concordantes` | Nombre de ces rapports qui impriment le montant retenu. |
+| `rapport_exercice` | Exercice du rapport FTUSA cité pour la valeur. |
+| `page` | Page de ce rapport où figure la valeur. |
+| `texte_source` | Nombre tel qu’il est imprimé sur la page citée. |
+| `source_url` | Adresse du rapport FTUSA (PDF). |
+
+Limites :
+
+- les montants que les rapports ne permettent pas de départager ne figurent pas dans le fichier ; ils sont listés [sur le site](https://tunirisque.com/observatoire-assureurs-tunisie/#historique) avec les montants imprimés ;
+- la FTUSA ne publie pas les sinistres « toutes branches » par société ;
+- diviser les sinistres réglés par les primes émises ne donne pas un ratio S/P : il y manque les provisions et les primes acquises ;
+- les montants sont en dinars courants, sans correction de l'inflation.
+
+L'ordre des lignes n'exprime aucun classement.
+
 ### `marches_publics_assurance.csv`
 
 Une ligne par avis d'appel d'offres (`type = avis`) ou par résultat (`type = resultat`). Les données sont minimisées : ni pièces jointes, ni identifiant RNE, ni coordonnées.
@@ -77,16 +110,18 @@ Ce fichier ne permet pas de compter les marchés par compagnie : une attribution
 
 ## Licence et réutilisation
 
-Les données sont diffusées sous licence [Creative Commons Attribution - Pas d'utilisation commerciale 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.fr) (voir [`LICENSE.md`](LICENSE.md)). Toute réutilisation doit citer la source, avec un lien :
+Les données et les graphiques sont diffusés sous licence [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fr) (voir [`LICENSE.md`](LICENSE.md)). Un média, un analyste ou une entreprise peut les reprendre gratuitement, y compris à des fins commerciales, en citant la source primaire et TuniRisque, avec un lien vers la page d'origine :
 
-> Source : TuniRisque (https://tunirisque.com), d'après la FTUSA.
+> Source : FTUSA, calculs TuniRisque (https://tunirisque.com)
 
-Remplacez « la FTUSA » par la source primaire du fichier utilisé (CGA, portail des marchés publics). Pour une réutilisation commerciale, écrivez à la rédaction (adresse indiquée sur [tunirisque.com/qui-edite](https://tunirisque.com/qui-edite/)).
+Pour les marchés publics : « Source : Portail national de la commande publique (HAICOP), traitement TuniRisque ». Signalez toute modification apportée aux données. La licence couvre le travail de TuniRisque ; les documents sources restent soumis aux droits de leurs producteurs.
 
 Pour citer le jeu de données dans un travail universitaire, utilisez le bouton « Cite this repository » (fichier [`CITATION.cff`](CITATION.cff)).
 
 ## Mise à jour
 
 Une [tâche automatique](.github/workflows/sync.yml) recopie chaque mardi les fichiers publiés sur tunirisque.com et enregistre un commit lorsqu'ils ont changé. Elle ne modifie jamais une valeur : toute publication ou correction passe d'abord par le site, après relecture humaine. Les corrections sont listées dans le [journal des modifications](https://tunirisque.com/journal/).
+
+La même tâche prépare les copies destinées à Hugging Face et à Kaggle ([`scripts/publier.py`](scripts/publier.py)) à partir de ces fichiers et des fiches décrites dans [`diffusion/jeux.json`](diffusion/jeux.json). Le registre des intermédiaires n'est pas diffusé ici : il se télécharge uniquement sur le site.
 
 Vous avez repéré une erreur ? Ouvrez une *issue* en indiquant le fichier, la ligne et la source qui la contredit.

@@ -2,10 +2,16 @@ name: Synchronisation depuis tunirisque.com
 
 # Chaque mardi, après la collecte hebdomadaire des appels d'offres du lundi.
 # Recopie les fichiers publiés sur le site, sans les modifier, et enregistre un commit s'ils ont changé.
+# Met ensuite à jour les copies Hugging Face et Kaggle, si leurs secrets sont configurés (sinon, rien n'est envoyé).
 on:
   schedule:
     - cron: '0 6 * * 2'
   workflow_dispatch:
+    inputs:
+      a_blanc:
+        description: 'Hugging Face et Kaggle : contrôler sans rien envoyer'
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -33,3 +39,34 @@ jobs:
           git add donnees graphiques
           git commit -m "données : synchronisation depuis tunirisque.com du $(date -u +%Y-%m-%d)"
           git push
+
+  publier:
+    needs: sync
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    env:
+      OPTION: ${{ inputs.a_blanc && '--a-blanc' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }} # la branche, donc le commit que la synchronisation vient d'ajouter
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Installer les bibliothèques de publication
+        run: pip install --quiet -r scripts/requirements-publication.txt
+      - name: Contrôler les fiches et les fichiers
+        run: python -m unittest discover -s tests
+      - name: Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python scripts/publier.py hf $OPTION
+      - name: Kaggle
+        if: ${{ !cancelled() }}
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: python scripts/publier.py kaggle $OPTION
