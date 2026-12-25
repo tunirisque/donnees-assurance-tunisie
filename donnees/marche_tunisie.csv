@@ -152,9 +152,6 @@ primes_emises,automobile,star,STAR,2025,221060965,DT,48,221 060 965
 primes_emises,automobile,zitouna-takaful,Zitouna Takaful,2023,54353439,DT,48,54 353 439
 primes_emises,automobile,zitouna-takaful,Zitouna Takaful,2024,67352465,DT,48,67 352 465
 primes_emises,automobile,zitouna-takaful,Zitouna Takaful,2025,68646707,DT,48,68 646 707
-provisions_techniques,automobile,marche,Marché,2023,177.866,MD,50,"177,866 MD"
-provisions_techniques,automobile,marche,Marché,2024,149.917,MD,50,"149,917 MD"
-provisions_techniques,automobile,marche,Marché,2025,48.262,MD,50,"48,262 MD"
 ratio_sp_avec_frais,automobile,marche,Marché,2023,104.59,%,51,"104,59 %"
 ratio_sp_avec_frais,automobile,marche,Marché,2024,100.85,%,51,"100,85%"
 ratio_sp_avec_frais,automobile,marche,Marché,2025,97.45,%,51,"97,45 %"
@@ -215,6 +212,9 @@ sinistres_regles,automobile,star,STAR,2025,148749522,DT,50,148 749 522
 sinistres_regles,automobile,zitouna-takaful,Zitouna Takaful,2023,23319875,DT,50,23 319 875
 sinistres_regles,automobile,zitouna-takaful,Zitouna Takaful,2024,23428194,DT,50,23 428 194
 sinistres_regles,automobile,zitouna-takaful,Zitouna Takaful,2025,29423746,DT,50,29 423 746
+variation_provisions_sinistres,automobile,marche,Marché,2023,177.866,MD,50,"177,866 MD"
+variation_provisions_sinistres,automobile,marche,Marché,2024,149.917,MD,50,"149,917 MD"
+variation_provisions_sinistres,automobile,marche,Marché,2025,48.262,MD,50,"48,262 MD"
 charge_sinistres,credit,marche,Marché,2023,13.896,MD,70,"13,896"
 charge_sinistres,credit,marche,Marché,2024,4.284,MD,70,"4,284"
 charge_sinistres,credit,marche,Marché,2025,9.511,MD,70,"9,511"
@@ -222,8 +222,11 @@ croissance_primes,credit,marche,Marché,2023,-4.98,%,69,"- 4,98"
 croissance_primes,credit,marche,Marché,2024,3.58,%,69,"3,58"
 croissance_primes,credit,marche,Marché,2025,11.64,%,69,"11,64 %"
 frais_gestion,credit,marche,Marché,2023,6.916,MD,70,"6,916 MD"
+frais_gestion,credit,marche,Marché,2023,35.77,%,70,"35,77 %"
 frais_gestion,credit,marche,Marché,2024,6.492,MD,70,"6,492 MD"
+frais_gestion,credit,marche,Marché,2024,32.66,%,70,"32,66 %"
 frais_gestion,credit,marche,Marché,2025,10.903,MD,70,"10,903 MD"
+frais_gestion,credit,marche,Marché,2025,49.07,%,70,"49,07 %"
 part_branche,credit,marche,Marché,2023,0.57,%,69,"0,57%"
 part_branche,credit,marche,Marché,2024,0.53,%,69,"0,53 %"
 part_branche,credit,marche,Marché,2025,0.53,%,69,"0,53 %"
@@ -271,9 +274,6 @@ primes_emises,credit,marche,Marché,2024,20.176,MD,69,"20 ,176 MD"
 primes_emises,credit,marche,Marché,2024,20176250,DT,69,20 176 250
 primes_emises,credit,marche,Marché,2025,22.525,MD,69,"22,525 MD"
 primes_emises,credit,marche,Marché,2025,22524699,DT,69,22 524 699
-ratio_sp_avec_frais,credit,marche,Marché,2023,35.77,%,70,"35,77 %"
-ratio_sp_avec_frais,credit,marche,Marché,2024,32.66,%,70,"32,66 %"
-ratio_sp_avec_frais,credit,marche,Marché,2025,49.07,%,70,"49,07 %"
 ratio_sp_hors_frais,credit,marche,Marché,2023,71.87,%,70,"71,87"
 ratio_sp_hors_frais,credit,marche,Marché,2024,21.55,%,70,"21,55"
 ratio_sp_hors_frais,credit,marche,Marché,2025,42.8,%,70,"42,80"
